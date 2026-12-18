@@ -1,0 +1,23 @@
+{
+  "index": 262,
+  "formula": "Zn",
+  "phase": "hcp",
+  "species": [
+    "Zn",
+    "Zn"
+  ],
+  "experimental_magmoms": [
+    0.0,
+    0.0
+  ],
+  "magndata_id": null,
+  "doi": null,
+  "reference": "https://dbc.wroc.pl/Content/31834/PDF/34618.pdf#page=3",
+  "source": "mp-79",
+  "notes": "Single-crystal principal-axis susceptibility (Nature, 10 March 1928)",
+  "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+  "references": [
+    "https://dbc.wroc.pl/Content/31834/PDF/34618.pdf#page=3"
+  ],
+  "max_canting_deg": null
+}

@@ -1,0 +1,8 @@
+6
+Lattice="0 4.02942 4.420188 2.370067 0 4.420188 2.370067 4.02942 0" Properties=species:S:1:pos:R:3:magmom:R:1:experimental_magmom:R:1 material=benchmark_00233 formula=RuAl2 structure=structure_01 spin=NM ionic_step=0 energy=-37.84211901 pbc="T T T" benchmark_case_id=233 benchmark_group=RuAl2 energy_reference=NM_static_reference energy_source=static49/009_RuAl2/state_000_NM
+Al 3.5551005 4.66664053764 6.630282 0.0 0
+Al 3.5551005 7.42161946236 6.630282 0.0 0
+Al 2.370067 5.40690946236 4.420188 0.0 0
+Al 2.370067 2.65193053764 4.420188 0.0 0
+Ru 1.1850335 2.01471 2.210094 0.0 0
+Ru 0 0 0 0.0 0

@@ -1,0 +1,117 @@
+{
+  "global_index": 260,
+  "material": "benchmark_260",
+  "formula": "Au",
+  "structure_label": "nm49_common_cell",
+  "spin_label": "NM",
+  "source_frame": 141,
+  "input_ionic_step": 0,
+  "natoms": 2,
+  "mp_id": "mp-81",
+  "parent_state_id": 141,
+  "parent_structure_id": 141,
+  "source_state_structure_id": 141,
+  "sample_role": "nm49_relax",
+  "parent_magnetic_order": "NM",
+  "vasp_exit": 0,
+  "success": true,
+  "converged_electronic": true,
+  "converged_ionic": true,
+  "pymatgen_converged_ionic": true,
+  "normal_termination": true,
+  "ionic_steps": 2,
+  "last_electronic_steps": 5,
+  "reached_nsw_limit": false,
+  "energy_eV": -6.55905054,
+  "final_structure": {
+    "@module": "pymatgen.core.structure",
+    "@class": "Structure",
+    "charge": 0.0,
+    "lattice": {
+      "matrix": [
+        [
+          -4.18930669,
+          -4.18930669,
+          0.02462752
+        ],
+        [
+          -2.08233958,
+          0.0,
+          -2.08233958
+        ],
+        [
+          0.0,
+          -2.08233958,
+          -2.08233958
+        ]
+      ],
+      "pbc": [
+        true,
+        true,
+        true
+      ],
+      "a": 5.924625524073135,
+      "b": 2.944872875502295,
+      "c": 2.944872875502295,
+      "alpha": 59.99999999999999,
+      "beta": 60.194558361525885,
+      "gamma": 60.194558361525885,
+      "volume": 36.43761325210441
+    },
+    "properties": {},
+    "sites": [
+      {
+        "species": [
+          {
+            "element": "Au",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "properties": {},
+        "label": "Au",
+        "xyz": [
+          -6.271646270000001,
+          -6.271646270000001,
+          -4.14005164
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Au",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.5,
+          0.0,
+          0.0
+        ],
+        "properties": {},
+        "label": "Au",
+        "xyz": [
+          -2.094653345,
+          -2.094653345,
+          0.01231376
+        ]
+      }
+    ]
+  },
+  "final_magmom_poscar_order": [
+    0.0,
+    0.0
+  ],
+  "energy_source": "static49/036_Au/state_000_NM",
+  "energy_reference": "NM_static_reference",
+  "label_sources": {
+    "structure": "nm49_relax_20261218_mp/cases/141/relax_01",
+    "magmom": "nm49_relax_20261218_mp/cases/141/relax_01",
+    "energy": "static49/036_Au/state_000_NM"
+  },
+  "exported_record_is_single_calculation": false
+}

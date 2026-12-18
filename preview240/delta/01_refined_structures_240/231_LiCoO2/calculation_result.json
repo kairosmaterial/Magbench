@@ -1,0 +1,243 @@
+{
+  "global_index": 231,
+  "material": "benchmark_231",
+  "formula": "LiCoO2",
+  "structure_label": "nm49_common_cell",
+  "spin_label": "NM",
+  "source_frame": 25,
+  "input_ionic_step": 0,
+  "natoms": 8,
+  "mp_id": "mp-22526",
+  "parent_state_id": 25,
+  "parent_structure_id": 25,
+  "source_state_structure_id": 25,
+  "sample_role": "nm49_relax",
+  "parent_magnetic_order": "NM",
+  "vasp_exit": 0,
+  "success": true,
+  "converged_electronic": true,
+  "converged_ionic": true,
+  "pymatgen_converged_ionic": true,
+  "normal_termination": true,
+  "ionic_steps": 1,
+  "last_electronic_steps": 16,
+  "reached_nsw_limit": false,
+  "energy_eV": -45.81777181,
+  "final_structure": {
+    "@module": "pymatgen.core.structure",
+    "@class": "Structure",
+    "charge": 0.0,
+    "lattice": {
+      "matrix": [
+        [
+          0.84433,
+          2.842898,
+          -4.851116
+        ],
+        [
+          0.422165,
+          -1.421449,
+          -2.425558
+        ],
+        [
+          -4.363926,
+          0.0,
+          -2.425558
+        ]
+      ],
+      "pbc": [
+        true,
+        true,
+        true
+      ],
+      "a": 5.685797097396283,
+      "b": 2.8428985486981415,
+      "c": 4.992712864249255,
+      "alpha": 73.45880206145503,
+      "beta": 73.45880206145503,
+      "gamma": 59.999987230787504,
+      "volume": 66.0060720861137
+    },
+    "properties": {},
+    "sites": [
+      {
+        "species": [
+          {
+            "element": "Li",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "properties": {},
+        "label": "Li",
+        "xyz": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Li",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.5,
+          0.0,
+          0.0
+        ],
+        "properties": {},
+        "label": "Li",
+        "xyz": [
+          0.422165,
+          1.421449,
+          -2.425558
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Co",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.25,
+          0.5,
+          0.5
+        ],
+        "properties": {},
+        "label": "Co",
+        "xyz": [
+          -1.759798,
+          0.0,
+          -3.638337
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Co",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.75,
+          0.5,
+          0.5
+        ],
+        "properties": {},
+        "label": "Co",
+        "xyz": [
+          -1.337633,
+          1.421449,
+          -6.0638950000000005
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "O",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.3802065,
+          0.760413,
+          0.718761
+        ],
+        "properties": {},
+        "label": "O",
+        "xyz": [
+          -2.4945803073960002,
+          9.292915653702494e-17,
+          -5.432248164546
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "O",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.8802065,
+          0.760413,
+          0.718761
+        ],
+        "properties": {},
+        "label": "O",
+        "xyz": [
+          -2.072415307396,
+          1.4214489999999997,
+          -7.857806164546001
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "O",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.1197935,
+          0.239587,
+          0.281239
+        ],
+        "properties": {},
+        "label": "O",
+        "xyz": [
+          -1.0250156926040002,
+          1.8093145925490717e-17,
+          -1.8444258354540002
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "O",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.6197935,
+          0.239587,
+          0.281239
+        ],
+        "properties": {},
+        "label": "O",
+        "xyz": [
+          -0.6028506926040003,
+          1.421449,
+          -4.269983835454
+        ]
+      }
+    ]
+  },
+  "final_magmom_poscar_order": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+  ],
+  "energy_source": "static49/007_LiCoO2/state_000_NM",
+  "energy_reference": "NM_static_reference",
+  "label_sources": {
+    "structure": "nm49_relax_20261218_mp/cases/025/relax_01",
+    "magmom": "nm49_relax_20261218_mp/cases/025/relax_01",
+    "energy": "static49/007_LiCoO2/state_000_NM"
+  },
+  "exported_record_is_single_calculation": false
+}

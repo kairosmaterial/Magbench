@@ -1,0 +1,10 @@
+8
+Lattice="11.509154 -2.878744 0 5.754577 1.439372 0 5.394552 0 2.466933" Properties=species:S:1:pos:R:3:magmom:R:1:experimental_magmom:R:1 material=benchmark_00249 formula=CuAlO2 structure=structure_01 spin=NM ionic_step=0 energy=-52.07139348 pbc="T T T" benchmark_case_id=249 benchmark_group=CuAlO2 energy_reference=NM_static_reference energy_source=static49/025_CuAlO2/state_000_NM
+Al 8.451853 0 1.2334665 0.0 0
+Al 14.20643 -1.439372 1.2334665 0.0 0
+Cu 0 0 0 -0.0 0
+Cu 5.754577 -1.439372 0 -0.0 0
+O 15.04357148064 -7.018835157169e-17 2.195464291881 -0.0 0
+O 20.79814848064 -1.439372 2.195464291881 -0.0 0
+O 1.860134519358 -1.30783752752e-17 0.271468708119 -0.0 0
+O 7.614711519358 -1.439372 0.271468708119 -0.0 0

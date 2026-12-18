@@ -1,0 +1,69 @@
+{
+  "index": 246,
+  "formula": "PdSn4",
+  "phase": "orthorhombic Ccca model",
+  "directory": "246_PdSn4",
+  "mp_id": "mp-2128",
+  "supercell": [
+    1,
+    1,
+    1
+  ],
+  "original_source_dir": "nm49_relax_20261218_mp/cases/085/relax_01",
+  "natoms": 10,
+  "total_ionic_steps": 5,
+  "selected_ionic_step_zero_based": 4,
+  "final_magmom_poscar_order": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "reference": {
+    "index": 246,
+    "formula": "PdSn4",
+    "phase": "orthorhombic Ccca model",
+    "species": [
+      "Sn",
+      "Sn",
+      "Sn",
+      "Sn",
+      "Sn",
+      "Sn",
+      "Sn",
+      "Sn",
+      "Pd",
+      "Pd"
+    ],
+    "experimental_magmoms": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "magndata_id": null,
+    "doi": "10.1103/PhysRevB.96.165145",
+    "reference": "https://doi.org/10.1103/PhysRevB.96.165145",
+    "source": "mp-2128",
+    "notes": "Single crystals are diamagnetic along all measured directions",
+    "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+    "references": [
+      "https://doi.org/10.1103/PhysRevB.96.165145"
+    ],
+    "max_canting_deg": null
+  },
+  "relax_energy_eV": -44.68653905,
+  "static_checks": []
+}

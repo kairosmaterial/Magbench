@@ -1,0 +1,285 @@
+{
+  "global_index": 253,
+  "material": "benchmark_253",
+  "formula": "LaAlO3",
+  "structure_label": "nm49_common_cell",
+  "spin_label": "NM",
+  "source_frame": 113,
+  "input_ionic_step": 0,
+  "natoms": 10,
+  "mp_id": "mp-2920",
+  "parent_state_id": 113,
+  "parent_structure_id": 113,
+  "source_state_structure_id": 113,
+  "sample_role": "nm49_relax",
+  "parent_magnetic_order": "NM",
+  "vasp_exit": 0,
+  "success": true,
+  "converged_electronic": true,
+  "converged_ionic": true,
+  "pymatgen_converged_ionic": true,
+  "normal_termination": true,
+  "ionic_steps": 1,
+  "last_electronic_steps": 13,
+  "reached_nsw_limit": false,
+  "energy_eV": -80.15031356,
+  "final_structure": {
+    "@module": "pymatgen.core.structure",
+    "@class": "Structure",
+    "charge": 0.0,
+    "lattice": {
+      "matrix": [
+        [
+          4.665399,
+          -2.7057,
+          0.0
+        ],
+        [
+          4.665399,
+          2.7057,
+          0.0
+        ],
+        [
+          3.096226,
+          0.0,
+          4.415897
+        ]
+      ],
+      "pbc": [
+        true,
+        true,
+        true
+      ],
+      "a": 5.3932142845617586,
+      "b": 5.3932142845617586,
+      "c": 5.3932144179223025,
+      "alpha": 60.22322653297983,
+      "beta": 60.22322653297983,
+      "gamma": 60.223212888438866,
+      "volume": 111.48523772318231
+    },
+    "properties": {},
+    "sites": [
+      {
+        "species": [
+          {
+            "element": "La",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.25,
+          0.25,
+          0.25
+        ],
+        "properties": {},
+        "label": "La",
+        "xyz": [
+          3.106756,
+          0.0,
+          1.10397425
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "La",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.75,
+          0.75,
+          0.75
+        ],
+        "properties": {},
+        "label": "La",
+        "xyz": [
+          9.320267999999999,
+          0.0,
+          3.31192275
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Al",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "properties": {},
+        "label": "Al",
+        "xyz": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Al",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "properties": {},
+        "label": "Al",
+        "xyz": [
+          6.213512,
+          0.0,
+          2.2079485
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "O",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.25,
+          0.789219,
+          0.710781
+        ],
+        "properties": {},
+        "label": "O",
+        "xyz": [
+          7.049109895887,
+          1.4589648483000002,
+          3.138735685557
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "O",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.710781,
+          0.25,
+          0.789219
+        ],
+        "properties": {},
+        "label": "O",
+        "xyz": [
+          6.926027104113,
+          -1.2467351517,
+          3.485109814443
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "O",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.789219,
+          0.710781,
+          0.25
+        ],
+        "properties": {},
+        "label": "O",
+        "xyz": [
+          7.772155000000001,
+          -0.21222969659999985,
+          1.10397425
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "O",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.75,
+          0.210781,
+          0.289219
+        ],
+        "properties": {},
+        "label": "O",
+        "xyz": [
+          5.377914104113,
+          -1.4589648483000002,
+          1.277161314443
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "O",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.210781,
+          0.289219,
+          0.75
+        ],
+        "properties": {},
+        "label": "O",
+        "xyz": [
+          4.654869,
+          0.21222969660000007,
+          3.31192275
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "O",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.289219,
+          0.75,
+          0.210781
+        ],
+        "properties": {},
+        "label": "O",
+        "xyz": [
+          5.500996895887,
+          1.2467351517,
+          0.930787185557
+        ]
+      }
+    ]
+  },
+  "final_magmom_poscar_order": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+  ],
+  "energy_source": "static49/029_LaAlO3/state_000_NM",
+  "energy_reference": "NM_static_reference",
+  "label_sources": {
+    "structure": "nm49_relax_20261218_mp/cases/113/relax_01",
+    "magmom": "nm49_relax_20261218_mp/cases/113/relax_01",
+    "energy": "static49/029_LaAlO3/state_000_NM"
+  },
+  "exported_record_is_single_calculation": false
+}

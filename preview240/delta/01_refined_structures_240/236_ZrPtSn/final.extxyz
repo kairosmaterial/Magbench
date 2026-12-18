@@ -1,0 +1,8 @@
+6
+Lattice="0 6.422366 6.422366 3.211183 0 3.211183 3.211183 3.211183 0" Properties=species:S:1:pos:R:3:magmom:R:1:experimental_magmom:R:1 material=benchmark_00236 formula=ZrPtSn structure=structure_01 spin=NM ionic_step=0 energy=-43.3619864 pbc="T T T" benchmark_case_id=236 benchmark_group=ZrPtSn energy_reference=NM_static_reference energy_source=static49/012_ZrPtSn/state_000_NM
+Zr 3.211183 3.211183 3.211183 0.0 0
+Zr 3.211183 6.422366 6.422366 0.0 0
+Sn 0 0 0 -0.0 0
+Sn 0 3.211183 3.211183 -0.0 0
+Pt 1.6055915 1.6055915 1.6055915 -0.0 0
+Pt 1.6055915 4.8167745 4.8167745 -0.0 0

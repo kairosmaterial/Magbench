@@ -1,0 +1,31 @@
+{
+  "index": 235,
+  "formula": "TiPtSn",
+  "phase": "ordered C1b",
+  "species": [
+    "Ti",
+    "Ti",
+    "Sn",
+    "Sn",
+    "Pt",
+    "Pt"
+  ],
+  "experimental_magmoms": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "magndata_id": null,
+  "doi": null,
+  "reference": "https://www.sciencedirect.com/science/article/abs/pii/S096697950400384X",
+  "source": "mp-30847",
+  "notes": "Intrinsic diamagnetism from magnetization isotherms at 1.9–300 K up to 5 T",
+  "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+  "references": [
+    "https://www.sciencedirect.com/science/article/abs/pii/S096697950400384X"
+  ],
+  "max_canting_deg": null
+}

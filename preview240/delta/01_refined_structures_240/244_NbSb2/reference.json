@@ -1,0 +1,31 @@
+{
+  "index": 244,
+  "formula": "NbSb2",
+  "phase": "monoclinic",
+  "species": [
+    "Nb",
+    "Nb",
+    "Sb",
+    "Sb",
+    "Sb",
+    "Sb"
+  ],
+  "experimental_magmoms": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "magndata_id": null,
+  "doi": null,
+  "reference": "https://www.nature.com/articles/srep07328",
+  "source": "mp-1969",
+  "notes": "Single-crystal diamagnetism (supplementary figure 3)",
+  "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+  "references": [
+    "https://www.nature.com/articles/srep07328"
+  ],
+  "max_canting_deg": null
+}

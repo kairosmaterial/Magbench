@@ -1,0 +1,23 @@
+{
+  "index": 247,
+  "formula": "Cu",
+  "phase": "fcc",
+  "species": [
+    "Cu",
+    "Cu"
+  ],
+  "experimental_magmoms": [
+    0.0,
+    0.0
+  ],
+  "magndata_id": null,
+  "doi": "10.1103/PhysRev.102.1486",
+  "reference": "https://doi.org/10.1103/PhysRev.102.1486",
+  "source": "mp-30",
+  "notes": "High-purity copper susceptibility at 1.45–300 K",
+  "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+  "references": [
+    "https://doi.org/10.1103/PhysRev.102.1486"
+  ],
+  "max_canting_deg": null
+}

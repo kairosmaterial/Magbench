@@ -1,0 +1,45 @@
+{
+  "index": 263,
+  "formula": "Cd",
+  "phase": "hcp",
+  "directory": "263_Cd",
+  "mp_id": "mp-94",
+  "supercell": [
+    1,
+    1,
+    1
+  ],
+  "original_source_dir": "nm49_relax_20261218_mp/cases/153/relax_01",
+  "natoms": 2,
+  "total_ionic_steps": 17,
+  "selected_ionic_step_zero_based": 16,
+  "final_magmom_poscar_order": [
+    -0.0,
+    -0.0
+  ],
+  "reference": {
+    "index": 263,
+    "formula": "Cd",
+    "phase": "hcp",
+    "species": [
+      "Cd",
+      "Cd"
+    ],
+    "experimental_magmoms": [
+      0.0,
+      0.0
+    ],
+    "magndata_id": null,
+    "doi": null,
+    "reference": "https://dbc.wroc.pl/Content/31834/PDF/34618.pdf#page=3",
+    "source": "mp-94",
+    "notes": "Single-crystal principal-axis susceptibility (Nature, 10 March 1928)",
+    "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+    "references": [
+      "https://dbc.wroc.pl/Content/31834/PDF/34618.pdf#page=3"
+    ],
+    "max_canting_deg": null
+  },
+  "relax_energy_eV": -1.81434098,
+  "static_checks": []
+}

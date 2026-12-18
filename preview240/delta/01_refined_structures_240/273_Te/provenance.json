@@ -1,0 +1,57 @@
+{
+  "index": 273,
+  "formula": "Te",
+  "phase": "trigonal (one handedness)",
+  "directory": "273_Te",
+  "mp_id": "mp-19",
+  "supercell": [
+    2,
+    1,
+    1
+  ],
+  "original_source_dir": "nm49_relax_20261218_mp/cases/193/relax_01",
+  "natoms": 6,
+  "total_ionic_steps": 1,
+  "selected_ionic_step_zero_based": 0,
+  "final_magmom_poscar_order": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+  ],
+  "reference": {
+    "index": 273,
+    "formula": "Te",
+    "phase": "trigonal (one handedness)",
+    "species": [
+      "Te",
+      "Te",
+      "Te",
+      "Te",
+      "Te",
+      "Te"
+    ],
+    "experimental_magmoms": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "magndata_id": null,
+    "doi": null,
+    "reference": "https://www.jstage.jst.go.jp/article/jinstmet1952/19/2/19_2_118/_article/-char/en",
+    "source": "mp-19",
+    "notes": "Crystalline Te susceptibility from liquid-air temperatures to room temperature and single-crystal anisotropy",
+    "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+    "references": [
+      "https://www.jstage.jst.go.jp/article/jinstmet1952/19/2/19_2_118/_article/-char/en"
+    ],
+    "max_canting_deg": null
+  },
+  "relax_energy_eV": -18.86544352,
+  "static_checks": []
+}

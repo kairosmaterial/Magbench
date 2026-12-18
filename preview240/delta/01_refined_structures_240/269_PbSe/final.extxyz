@@ -1,0 +1,6 @@
+4
+Lattice="0 6.223212 6.223212 3.111606 0 3.111606 3.111606 3.111606 0" Properties=species:S:1:pos:R:3:magmom:R:1:experimental_magmom:R:1 material=benchmark_00269 formula=PbSe structure=structure_01 spin=NM ionic_step=0 energy=-16.66167424 pbc="T T T" benchmark_case_id=269 benchmark_group=PbSe energy_reference=NM_static_reference energy_source=static49/045_PbSe/state_000_NM
+Pb 3.111606 3.111606 3.111606 -0.0 0
+Pb 3.111606 6.223212 6.223212 -0.0 0
+Se 0 0 0 0.0 0
+Se 0 3.111606 3.111606 0.0 0

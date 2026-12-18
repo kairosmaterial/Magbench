@@ -1,0 +1,23 @@
+{
+  "index": 248,
+  "formula": "Ag",
+  "phase": "fcc",
+  "species": [
+    "Ag",
+    "Ag"
+  ],
+  "experimental_magmoms": [
+    0.0,
+    0.0
+  ],
+  "magndata_id": null,
+  "doi": "10.1103/PhysRev.38.1547",
+  "reference": "https://doi.org/10.1103/PhysRev.38.1547",
+  "source": "mp-124",
+  "notes": "Comparison with cold-worked specimens using the annealed bulk result",
+  "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+  "references": [
+    "https://doi.org/10.1103/PhysRev.38.1547"
+  ],
+  "max_canting_deg": null
+}

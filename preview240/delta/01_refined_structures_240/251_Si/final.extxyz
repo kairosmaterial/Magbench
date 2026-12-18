@@ -1,0 +1,4 @@
+2
+Lattice="-2.734364 -2.734364 0 -2.734364 0 -2.734364 0 -2.734364 -2.734364" Properties=species:S:1:pos:R:3:magmom:R:1:experimental_magmom:R:1 material=benchmark_00251 formula=Si structure=structure_01 spin=NM ionic_step=0 energy=-10.84131298 pbc="T T T" benchmark_case_id=251 benchmark_group=Si energy_reference=NM_static_reference energy_source=static49/027_Si/state_000_NM
+Si -4.101546 -4.101546 -4.101546 0.0 0
+Si 0 0 0 0.0 0

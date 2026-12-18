@@ -1,0 +1,47 @@
+{
+  "diagnostic": true,
+  "system": "As-Mn",
+  "materials": [
+    {
+      "id": "107",
+      "name": "Mn2As",
+      "ground_state_pass": true,
+      "hull_score": 0.9244671382404498,
+      "details": {
+        "ground_state": {
+          "seed_index": 12,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -94.53231811523438,
+          "selected_energy_eV": -94.53231811523438,
+          "max_relative_moment_error": 0.07154371481258076
+        },
+        "hull": {
+          "system": "As-Mn",
+          "selected_energy_eV": -94.53231811523438,
+          "model_hull_eV_atom": -7.846757998411682,
+          "competitors": 23,
+          "decomposition": {
+            "mp-22240-GGA": 0.6666666666666666,
+            "mp-35-GGA": 0.3333333333333333
+          },
+          "predicted_eV_atom": -0.030935177857848828,
+          "reference_eV_atom": -0.033297930143678656,
+          "absolute_error_meV_atom": 2.3627522858298278,
+          "sign_match": true,
+          "sign_contribution": 0.5,
+          "accuracy_contribution": 0.4244671382404498
+        }
+      }
+    },
+    {
+      "id": "110",
+      "name": "Mn3As2",
+      "ground_state_pass": false,
+      "hull_score": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    }
+  ],
+  "mean_hull_score": 0.4622335691202249
+}

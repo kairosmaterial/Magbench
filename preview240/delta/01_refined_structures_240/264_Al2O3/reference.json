@@ -1,0 +1,39 @@
+{
+  "index": 264,
+  "formula": "Al2O3",
+  "phase": "alpha corundum",
+  "species": [
+    "Al",
+    "Al",
+    "Al",
+    "Al",
+    "O",
+    "O",
+    "O",
+    "O",
+    "O",
+    "O"
+  ],
+  "experimental_magmoms": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "magndata_id": null,
+  "doi": "10.1088/0268-1242/26/6/064010",
+  "reference": "https://doi.org/10.1088/0268-1242/26/6/064010",
+  "source": "mp-1143",
+  "notes": "SQUID substrate study reporting sapphire anisotropy and a temperature-dependent GaAs background",
+  "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+  "references": [
+    "https://doi.org/10.1088/0268-1242/26/6/064010"
+  ],
+  "max_canting_deg": null
+}

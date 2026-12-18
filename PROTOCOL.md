@@ -1,5 +1,7 @@
 # MagBench protocol v0.2.1
 
+> **[MagBench 240 preview](https://github.com/kairosmaterial/Magbench/tree/main/preview240)** adds 49 nonmagnetic controls and builds a separate hull from each model’s predictions for 9,424 competing phases. The published 191-material leaderboard and its replay commands below remain on v0.2.1. Scores across these protocols are not interchangeable.
+
 MagBench measures magnetic ground-state search, energy relative to the Materials Project hull, phonon spectra, exchange parameters J, and volume–exchange derivatives dJ/dlnV. Each dimension contributes at most 0.20 to a total of 1.00. Larger totals rank first. Within each dimension, score each material first and average over its fixed cohort, including failures as zero. The delivered scorer and reference arrays define the numerical protocol.
 
 <!-- cohorts:start -->

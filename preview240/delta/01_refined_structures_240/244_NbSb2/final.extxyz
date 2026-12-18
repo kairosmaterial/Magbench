@@ -1,0 +1,8 @@
+6
+Lattice="-3.675362 0 0 -1.837681 -5.177301 0 -1.837681 -0.965878 7.29727" Properties=species:S:1:pos:R:3:magmom:R:1:experimental_magmom:R:1 material=benchmark_00244 formula=NbSb2 structure=structure_01 spin=NM ionic_step=0 energy=-38.33581758 pbc="T T T" benchmark_case_id=244 benchmark_group=NbSb2 energy_reference=NM_static_reference energy_source=static49/020_NbSb2/state_000_NM
+Nb -3.675362 -5.3739461719 5.90814708826 -0.0 0
+Nb -3.675362 -0.7692328281 1.38912291174 -0.0 0
+Sb -3.675362 -2.419232549539 6.48335439601 0.0 0
+Sb -3.675362 -3.723946450461 0.81391560399 0.0 0
+Sb -5.513043 -4.463650340113 3.91049753395 0.0 0
+Sb -1.837681 -1.679528659887 3.38677246605 0.0 0

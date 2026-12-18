@@ -1,0 +1,39 @@
+{
+  "index": 237,
+  "formula": "BaTiO3",
+  "phase": "low-temperature rhombohedral",
+  "species": [
+    "Ba",
+    "Ba",
+    "Ti",
+    "Ti",
+    "O",
+    "O",
+    "O",
+    "O",
+    "O",
+    "O"
+  ],
+  "experimental_magmoms": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "magndata_id": null,
+  "doi": null,
+  "reference": "https://www.sciencedirect.com/science/article/abs/pii/S0925838815317564",
+  "source": "mp-5020",
+  "notes": "Bulk diamagnetism in undoped material. Exclude Fe substitution",
+  "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+  "references": [
+    "https://www.sciencedirect.com/science/article/abs/pii/S0925838815317564"
+  ],
+  "max_canting_deg": null
+}

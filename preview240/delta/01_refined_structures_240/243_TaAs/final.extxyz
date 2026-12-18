@@ -1,0 +1,6 @@
+4
+Lattice="3.469614 0 0 0 3.469614 0 -1.734807 -1.734807 5.867445" Properties=species:S:1:pos:R:3:magmom:R:1:experimental_magmom:R:1 material=benchmark_00243 formula=TaAs structure=structure_01 spin=NM ionic_step=0 energy=-35.18005376 pbc="T T T" benchmark_case_id=243 benchmark_group=TaAs energy_reference=NM_static_reference energy_source=static49/019_TaAs/state_000_NM
+Ta 1.734807 8.391455379098e-17 5.86669396704 0.0 0
+Ta 1.734807 1.734807 2.93297146704 0.0 0
+As -8.765571033109e-17 1.734807 4.90241458596 -0.0 0
+As 8.645423402953e-18 8.645423402953e-18 1.96869208596 -0.0 0

@@ -1,0 +1,6 @@
+4
+Lattice="-6.633222 -6.633222 0 -3.316611 0 -3.316611 0 -3.316611 -3.316611" Properties=species:S:1:pos:R:3:magmom:R:1:experimental_magmom:R:1 material=benchmark_00270 formula=InSb structure=structure_01 spin=NM ionic_step=0 energy=-14.17162391 pbc="T T T" benchmark_case_id=270 benchmark_group=InSb energy_reference=NM_static_reference energy_source=static49/046_InSb/state_000_NM
+In 0 0 0 0.0 0
+In -3.316611 -3.316611 0 0.0 0
+Sb -4.9749165 -4.9749165 -4.9749165 0.0 0
+Sb -8.2915275 -8.2915275 -4.9749165 0.0 0

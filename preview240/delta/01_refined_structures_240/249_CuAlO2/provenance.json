@@ -1,0 +1,63 @@
+{
+  "index": 249,
+  "formula": "CuAlO2",
+  "phase": "3R delafossite",
+  "directory": "249_CuAlO2",
+  "mp_id": "mp-3748",
+  "supercell": [
+    2,
+    1,
+    1
+  ],
+  "original_source_dir": "nm49_relax_20261218_mp/cases/097/relax_01",
+  "natoms": 8,
+  "total_ionic_steps": 1,
+  "selected_ionic_step_zero_based": 0,
+  "final_magmom_poscar_order": [
+    0.0,
+    0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+  ],
+  "reference": {
+    "index": 249,
+    "formula": "CuAlO2",
+    "phase": "3R delafossite",
+    "species": [
+      "Al",
+      "Al",
+      "Cu",
+      "Cu",
+      "O",
+      "O",
+      "O",
+      "O"
+    ],
+    "experimental_magmoms": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "magndata_id": null,
+    "doi": "10.1088/0953-8984/24/1/016002",
+    "reference": "https://doi.org/10.1088/0953-8984/24/1/016002",
+    "source": "mp-3748",
+    "notes": "Diamagnetic end member of a solid solution. Only the Cr-free 3R phase is included",
+    "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+    "references": [
+      "https://doi.org/10.1088/0953-8984/24/1/016002"
+    ],
+    "max_canting_deg": null
+  },
+  "relax_energy_eV": -52.07139348,
+  "static_checks": []
+}

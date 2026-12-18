@@ -1,0 +1,6 @@
+4
+Lattice="3.484678 0 0 0 3.484678 0 -1.742339 -1.742339 5.880745" Properties=species:S:1:pos:R:3:magmom:R:1:experimental_magmom:R:1 material=benchmark_00241 formula=NbAs structure=structure_01 spin=NM ionic_step=0 energy=-32.19534212 pbc="T T T" benchmark_case_id=241 benchmark_group=NbAs energy_reference=NM_static_reference energy_source=static49/017_NbAs/state_000_NM
+Nb 1.742339 1.742339 2.93264520107 -0.0 0
+Nb 1.742339 9.863687439804e-17 5.87301770107 -0.0 0
+As 2.65393496548e-17 2.65393496548e-17 1.97189612893 -0.0 0
+As -8.448295280772e-17 1.742339 4.91226862893 -0.0 0

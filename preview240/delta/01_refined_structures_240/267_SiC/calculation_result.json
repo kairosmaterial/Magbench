@@ -1,0 +1,327 @@
+{
+  "global_index": 267,
+  "material": "benchmark_267",
+  "formula": "SiC",
+  "structure_label": "nm49_common_cell",
+  "spin_label": "NM",
+  "source_frame": 169,
+  "input_ionic_step": 0,
+  "natoms": 12,
+  "mp_id": "mp-7631",
+  "parent_state_id": 169,
+  "parent_structure_id": 169,
+  "source_state_structure_id": 169,
+  "sample_role": "nm49_relax",
+  "parent_magnetic_order": "NM",
+  "vasp_exit": 0,
+  "success": true,
+  "converged_electronic": true,
+  "converged_ionic": true,
+  "pymatgen_converged_ionic": true,
+  "normal_termination": true,
+  "ionic_steps": 1,
+  "last_electronic_steps": 12,
+  "reached_nsw_limit": false,
+  "energy_eV": -90.35787786,
+  "final_structure": {
+    "@module": "pymatgen.core.structure",
+    "@class": "Structure",
+    "charge": 0.0,
+    "lattice": {
+      "matrix": [
+        [
+          1.547442,
+          -2.680248,
+          0.0
+        ],
+        [
+          1.547442,
+          2.680248,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          15.184531
+        ]
+      ],
+      "pbc": [
+        true,
+        true,
+        true
+      ],
+      "a": 3.0948838564424355,
+      "b": 3.0948838564424355,
+      "c": 15.184531,
+      "alpha": 90.0,
+      "beta": 90.0,
+      "gamma": 119.99999693116364,
+      "volume": 125.9565448673885
+    },
+    "properties": {},
+    "sites": [
+      {
+        "species": [
+          {
+            "element": "Si",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.333333,
+          0.666667,
+          0.832986
+        ],
+        "properties": {},
+        "label": "Si",
+        "xyz": [
+          1.547442,
+          0.8934177868320001,
+          12.648501739565999
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Si",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.666667,
+          0.333333,
+          0.332986
+        ],
+        "properties": {},
+        "label": "Si",
+        "xyz": [
+          1.547442,
+          -0.893417786832,
+          5.056236239566
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Si",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.666667,
+          0.333333,
+          0.666509
+        ],
+        "properties": {},
+        "label": "Si",
+        "xyz": [
+          1.547442,
+          -0.893417786832,
+          10.120626572279
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Si",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.333333,
+          0.666667,
+          0.166509
+        ],
+        "properties": {},
+        "label": "Si",
+        "xyz": [
+          1.547442,
+          0.8934177868320001,
+          2.528361072279
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Si",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.0,
+          0.0,
+          0.499723
+        ],
+        "properties": {},
+        "label": "Si",
+        "xyz": [
+          0.0,
+          0.0,
+          7.588059384913
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Si",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.0,
+          0.0,
+          0.999723
+        ],
+        "properties": {},
+        "label": "Si",
+        "xyz": [
+          0.0,
+          0.0,
+          15.180324884913
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "C",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.0,
+          0.0,
+          0.874352
+        ],
+        "properties": {},
+        "label": "C",
+        "xyz": [
+          0.0,
+          0.0,
+          13.276625048912
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "C",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.0,
+          0.0,
+          0.374352
+        ],
+        "properties": {},
+        "label": "C",
+        "xyz": [
+          0.0,
+          0.0,
+          5.684359548912
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "C",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.333333,
+          0.666667,
+          0.708004
+        ],
+        "properties": {},
+        "label": "C",
+        "xyz": [
+          1.547442,
+          0.8934177868320001,
+          10.750708686124
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "C",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.666667,
+          0.333333,
+          0.208004
+        ],
+        "properties": {},
+        "label": "C",
+        "xyz": [
+          1.547442,
+          -0.893417786832,
+          3.158443186124
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "C",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.666667,
+          0.333333,
+          0.541526
+        ],
+        "properties": {},
+        "label": "C",
+        "xyz": [
+          1.547442,
+          -0.893417786832,
+          8.222818334306
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "C",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.333333,
+          0.666667,
+          0.041526
+        ],
+        "properties": {},
+        "label": "C",
+        "xyz": [
+          1.547442,
+          0.8934177868320001,
+          0.630552834306
+        ]
+      }
+    ]
+  },
+  "final_magmom_poscar_order": [
+    -0.0,
+    -0.0,
+    0.0,
+    0.0,
+    -0.0,
+    -0.0,
+    0.0,
+    0.0,
+    -0.0,
+    -0.0,
+    0.0,
+    0.0
+  ],
+  "energy_source": "static49/043_SiC/state_000_NM",
+  "energy_reference": "NM_static_reference",
+  "label_sources": {
+    "structure": "nm49_relax_20261218_mp/cases/169/relax_01",
+    "magmom": "nm49_relax_20261218_mp/cases/169/relax_01",
+    "energy": "static49/043_SiC/state_000_NM"
+  },
+  "exported_record_is_single_calculation": false
+}

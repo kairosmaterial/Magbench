@@ -1,0 +1,69 @@
+{
+  "index": 237,
+  "formula": "BaTiO3",
+  "phase": "low-temperature rhombohedral",
+  "directory": "237_BaTiO3",
+  "mp_id": "mp-5020",
+  "supercell": [
+    2,
+    1,
+    1
+  ],
+  "original_source_dir": "nm49_relax_20261218_mp/cases/049/relax_01",
+  "natoms": 10,
+  "total_ionic_steps": 1,
+  "selected_ionic_step_zero_based": 0,
+  "final_magmom_poscar_order": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "reference": {
+    "index": 237,
+    "formula": "BaTiO3",
+    "phase": "low-temperature rhombohedral",
+    "species": [
+      "Ba",
+      "Ba",
+      "Ti",
+      "Ti",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ],
+    "experimental_magmoms": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "magndata_id": null,
+    "doi": null,
+    "reference": "https://www.sciencedirect.com/science/article/abs/pii/S0925838815317564",
+    "source": "mp-5020",
+    "notes": "Bulk diamagnetism in undoped material. Exclude Fe substitution",
+    "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+    "references": [
+      "https://www.sciencedirect.com/science/article/abs/pii/S0925838815317564"
+    ],
+    "max_canting_deg": null
+  },
+  "relax_energy_eV": -80.11742188,
+  "static_checks": []
+}

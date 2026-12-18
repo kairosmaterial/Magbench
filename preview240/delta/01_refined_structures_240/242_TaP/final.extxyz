@@ -1,0 +1,6 @@
+4
+Lattice="3.340172 0 0 0 3.340172 0 -1.670086 -1.670086 5.7018" Properties=species:S:1:pos:R:3:magmom:R:1:experimental_magmom:R:1 material=benchmark_00242 formula=TaP structure=structure_01 spin=NM ionic_step=0 energy=-38.27162369 pbc="T T T" benchmark_case_id=242 benchmark_group=TaP energy_reference=NM_static_reference energy_source=static49/018_TaP/state_000_NM
+Ta -2.77419888306e-17 1.670086 2.842290282 0.0 0
+Ta 1.670086 1.670086 5.693190282 0.0 0
+P 1.670086 -2.621546855153e-18 1.901607318 -0.0 0
+P -2.621546855153e-18 -2.621546855153e-18 4.752507318 -0.0 0

@@ -1,0 +1,92 @@
+{
+  "index": 231,
+  "formula": "LiCoO2",
+  "phase": "fully occupied O3",
+  "directory": "231_LiCoO2",
+  "mp_id": "mp-22526",
+  "supercell": [
+    2,
+    1,
+    1
+  ],
+  "original_source_dir": "nm49_relax_20261218_mp/cases/025/relax_01",
+  "natoms": 8,
+  "total_ionic_steps": 1,
+  "selected_ionic_step_zero_based": 0,
+  "final_magmom_poscar_order": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+  ],
+  "reference": {
+    "index": 231,
+    "formula": "LiCoO2",
+    "phase": "fully occupied O3",
+    "species": [
+      "Li",
+      "Li",
+      "Co",
+      "Co",
+      "O",
+      "O",
+      "O",
+      "O"
+    ],
+    "experimental_magmoms": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "magndata_id": null,
+    "doi": "10.1088/1367-2630/17/10/103004",
+    "reference": "https://doi.org/10.1088/1367-2630/17/10/103004",
+    "source": "mp-22526",
+    "notes": "Fully lithiated layered phase with low-spin Co3+ and weak, nearly constant susceptibility. Exclude delithiation",
+    "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+    "references": [
+      "https://doi.org/10.1088/1367-2630/17/10/103004"
+    ],
+    "max_canting_deg": null
+  },
+  "relax_energy_eV": -45.81777181,
+  "static_checks": [
+    {
+      "seed": "FM",
+      "delta_meV_atom": 334.84528125000065,
+      "magmoms": [
+        0.023,
+        0.023,
+        3.039,
+        3.039,
+        0.386,
+        0.386,
+        0.386,
+        0.386
+      ]
+    },
+    {
+      "seed": "AFM",
+      "delta_meV_atom": 202.3582975,
+      "magmoms": [
+        0.0,
+        0.0,
+        2.975,
+        -2.975,
+        0.029,
+        -0.029,
+        0.029,
+        -0.029
+      ]
+    }
+  ]
+}

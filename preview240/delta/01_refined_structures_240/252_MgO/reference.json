@@ -1,0 +1,27 @@
+{
+  "index": 252,
+  "formula": "MgO",
+  "phase": "rock salt",
+  "species": [
+    "Mg",
+    "Mg",
+    "O",
+    "O"
+  ],
+  "experimental_magmoms": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "magndata_id": null,
+  "doi": null,
+  "reference": "https://cpb.iphy.ac.cn/fileCPB/journal/article/cpb/html/2022/1674-1056/cpb_31_8_087501.shtml",
+  "source": "mp-1265",
+  "notes": "Single-crystal SQUID separates intrinsic diamagnetism from impurities",
+  "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+  "references": [
+    "https://cpb.iphy.ac.cn/fileCPB/journal/article/cpb/html/2022/1674-1056/cpb_31_8_087501.shtml"
+  ],
+  "max_canting_deg": null
+}

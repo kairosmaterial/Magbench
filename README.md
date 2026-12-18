@@ -1,5 +1,7 @@
 # MagBench
 
+> **[MagBench 240 preview](https://github.com/kairosmaterial/Magbench/tree/main/preview240)** adds 49 nonmagnetic controls and builds a separate hull from each model’s predictions for 9,424 competing phases. The published 191-material leaderboard and its replay commands below remain on v0.2.1. Scores across these protocols are not interchangeable.
+
 MagBench is a five-dimensional benchmark for magnetic interatomic potentials. A model is evaluated on 191 magnetic materials for the magnetic ground state, MP hull with spin, Phonons with spin, exchange parameters J, and the volume dependence of J.
 
 This repository contains the evaluation code. The benchmark data (inputs, DFT reference targets, raw reference calculations and reference results) are hosted on Hugging Face: https://huggingface.co/datasets/kairosmaterial/Magbench.

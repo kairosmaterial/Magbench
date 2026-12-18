@@ -1,0 +1,39 @@
+{
+  "index": 253,
+  "formula": "LaAlO3",
+  "phase": "rhombohedral",
+  "species": [
+    "La",
+    "La",
+    "Al",
+    "Al",
+    "O",
+    "O",
+    "O",
+    "O",
+    "O",
+    "O"
+  ],
+  "experimental_magmoms": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "magndata_id": null,
+  "doi": "10.1088/1674-1056/ac70c2",
+  "reference": "https://doi.org/10.1088/1674-1056/ac70c2",
+  "source": "mp-2920",
+  "notes": "Single-crystal SQUID separates intrinsic diamagnetism from impurities",
+  "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+  "references": [
+    "https://doi.org/10.1088/1674-1056/ac70c2"
+  ],
+  "max_canting_deg": null
+}

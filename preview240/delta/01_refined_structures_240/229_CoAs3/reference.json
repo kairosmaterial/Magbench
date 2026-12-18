@@ -1,0 +1,51 @@
+{
+  "index": 229,
+  "formula": "CoAs3",
+  "phase": "skutterudite",
+  "species": [
+    "Co",
+    "Co",
+    "Co",
+    "Co",
+    "As",
+    "As",
+    "As",
+    "As",
+    "As",
+    "As",
+    "As",
+    "As",
+    "As",
+    "As",
+    "As",
+    "As"
+  ],
+  "experimental_magmoms": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "magndata_id": null,
+  "doi": "10.1016/0022-3697(77)90203-7",
+  "reference": "https://doi.org/10.1016/0022-3697(77)90203-7",
+  "source": "mp-452",
+  "notes": "Stoichiometric single crystals characterized by XRD, susceptibility and transport show diamagnetism",
+  "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+  "references": [
+    "https://doi.org/10.1016/0022-3697(77)90203-7"
+  ],
+  "max_canting_deg": null
+}

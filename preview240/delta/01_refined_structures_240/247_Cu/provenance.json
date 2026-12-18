@@ -1,0 +1,45 @@
+{
+  "index": 247,
+  "formula": "Cu",
+  "phase": "fcc",
+  "directory": "247_Cu",
+  "mp_id": "mp-30",
+  "supercell": [
+    2,
+    1,
+    1
+  ],
+  "original_source_dir": "nm49_relax_20261218_mp/cases/089/relax_01",
+  "natoms": 2,
+  "total_ionic_steps": 3,
+  "selected_ionic_step_zero_based": 2,
+  "final_magmom_poscar_order": [
+    0.0,
+    0.0
+  ],
+  "reference": {
+    "index": 247,
+    "formula": "Cu",
+    "phase": "fcc",
+    "species": [
+      "Cu",
+      "Cu"
+    ],
+    "experimental_magmoms": [
+      0.0,
+      0.0
+    ],
+    "magndata_id": null,
+    "doi": "10.1103/PhysRev.102.1486",
+    "reference": "https://doi.org/10.1103/PhysRev.102.1486",
+    "source": "mp-30",
+    "notes": "High-purity copper susceptibility at 1.45–300 K",
+    "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+    "references": [
+      "https://doi.org/10.1103/PhysRev.102.1486"
+    ],
+    "max_canting_deg": null
+  },
+  "relax_energy_eV": -8.20520716,
+  "static_checks": []
+}

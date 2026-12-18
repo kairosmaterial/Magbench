@@ -1,0 +1,6 @@
+4
+Lattice="-5.45027 -5.45027 0 -2.725135 0 -2.725135 0 -2.725135 -2.725135" Properties=species:S:1:pos:R:3:magmom:R:1:experimental_magmom:R:1 material=benchmark_00254 formula=ZnS structure=structure_01 spin=NM ionic_step=0 energy=-14.03568502 pbc="T T T" benchmark_case_id=254 benchmark_group=ZnS energy_reference=NM_static_reference energy_source=static49/030_ZnS/state_000_NM
+Zn 0 0 0 0.0 0
+Zn -2.725135 -2.725135 0 0.0 0
+S -4.0877025 -4.0877025 -4.0877025 -0.0 0
+S -6.8128375 -6.8128375 -4.0877025 -0.0 0

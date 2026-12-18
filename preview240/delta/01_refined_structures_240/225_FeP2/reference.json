@@ -1,0 +1,31 @@
+{
+  "index": 225,
+  "formula": "FeP2",
+  "phase": "marcasite",
+  "species": [
+    "Fe",
+    "Fe",
+    "P",
+    "P",
+    "P",
+    "P"
+  ],
+  "experimental_magmoms": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "magndata_id": null,
+  "doi": "10.1088/0031-8949/4/3/010",
+  "reference": "https://doi.org/10.1088/0031-8949/4/3/010",
+  "source": "mp-20027",
+  "notes": "Weakly temperature-dependent diamagnetism in a single crystal",
+  "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+  "references": [
+    "https://doi.org/10.1088/0031-8949/4/3/010"
+  ],
+  "max_canting_deg": null
+}

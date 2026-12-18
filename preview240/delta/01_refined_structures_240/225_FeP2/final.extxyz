@@ -1,0 +1,8 @@
+6
+Lattice="2.723791 0 0 0 4.9614 0 0 0 5.645405" Properties=species:S:1:pos:R:3:magmom:R:1:experimental_magmom:R:1 material=benchmark_00225 formula=FeP2 structure=structure_01 spin=NM ionic_step=0 energy=-41.81428349 pbc="T T T" benchmark_case_id=225 benchmark_group=FeP2 energy_reference=NM_static_reference energy_source=static49/001_FeP2/state_000_NM
+Fe 1.3618955 2.4807 2.8227025 -0.0 0
+Fe 0 0 0 -0.0 0
+P 1.3618955 3.3275960958 0.746305604785 -0.0 0
+P 1.3618955 1.6338039042 4.899099395215 -0.0 0
+P 0 0.8468960958 2.076396895215 -0.0 0
+P 0 4.1145039042 3.569008104785 -0.0 0
