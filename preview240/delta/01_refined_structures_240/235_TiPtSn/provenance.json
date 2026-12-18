@@ -1,0 +1,57 @@
+{
+  "index": 235,
+  "formula": "TiPtSn",
+  "phase": "ordered C1b",
+  "directory": "235_TiPtSn",
+  "mp_id": "mp-30847",
+  "supercell": [
+    2,
+    1,
+    1
+  ],
+  "original_source_dir": "nm49_relax_20261218_mp/cases/041/relax_01",
+  "natoms": 6,
+  "total_ionic_steps": 1,
+  "selected_ionic_step_zero_based": 0,
+  "final_magmom_poscar_order": [
+    -0.0,
+    -0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "reference": {
+    "index": 235,
+    "formula": "TiPtSn",
+    "phase": "ordered C1b",
+    "species": [
+      "Ti",
+      "Ti",
+      "Sn",
+      "Sn",
+      "Pt",
+      "Pt"
+    ],
+    "experimental_magmoms": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "magndata_id": null,
+    "doi": null,
+    "reference": "https://www.sciencedirect.com/science/article/abs/pii/S096697950400384X",
+    "source": "mp-30847",
+    "notes": "Intrinsic diamagnetism from magnetization isotherms at 1.9–300 K up to 5 T",
+    "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+    "references": [
+      "https://www.sciencedirect.com/science/article/abs/pii/S096697950400384X"
+    ],
+    "max_canting_deg": null
+  },
+  "relax_energy_eV": -40.9047147,
+  "static_checks": []
+}

@@ -1,0 +1,51 @@
+{
+  "index": 258,
+  "formula": "CdTe",
+  "phase": "zinc blende",
+  "directory": "258_CdTe",
+  "mp_id": "mp-406",
+  "supercell": [
+    2,
+    1,
+    1
+  ],
+  "original_source_dir": "nm49_relax_20261218_mp/cases/133/relax_01",
+  "natoms": 4,
+  "total_ionic_steps": 1,
+  "selected_ionic_step_zero_based": 0,
+  "final_magmom_poscar_order": [
+    -0.0,
+    -0.0,
+    0.0,
+    0.0
+  ],
+  "reference": {
+    "index": 258,
+    "formula": "CdTe",
+    "phase": "zinc blende",
+    "species": [
+      "Cd",
+      "Cd",
+      "Te",
+      "Te"
+    ],
+    "experimental_magmoms": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "magndata_id": null,
+    "doi": "10.1103/PhysRevB.18.2733",
+    "reference": "https://doi.org/10.1103/PhysRevB.18.2733",
+    "source": "mp-406",
+    "notes": "Measured semiconductor susceptibility and temperature coefficient",
+    "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+    "references": [
+      "https://doi.org/10.1103/PhysRevB.18.2733"
+    ],
+    "max_canting_deg": null
+  },
+  "relax_energy_eV": -9.95357943,
+  "static_checks": []
+}

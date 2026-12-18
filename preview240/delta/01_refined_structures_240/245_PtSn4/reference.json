@@ -1,0 +1,39 @@
+{
+  "index": 245,
+  "formula": "PtSn4",
+  "phase": "orthorhombic Ccca model",
+  "species": [
+    "Sn",
+    "Sn",
+    "Sn",
+    "Sn",
+    "Sn",
+    "Sn",
+    "Sn",
+    "Sn",
+    "Pt",
+    "Pt"
+  ],
+  "experimental_magmoms": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "magndata_id": null,
+  "doi": "10.1103/PhysRevB.85.035135",
+  "reference": "https://doi.org/10.1103/PhysRevB.85.035135",
+  "source": "mp-20662",
+  "notes": "Weak anisotropic diamagnetism in single crystals",
+  "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+  "references": [
+    "https://doi.org/10.1103/PhysRevB.85.035135"
+  ],
+  "max_canting_deg": null
+}

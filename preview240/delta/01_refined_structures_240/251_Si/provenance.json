@@ -1,0 +1,45 @@
+{
+  "index": 251,
+  "formula": "Si",
+  "phase": "diamond",
+  "directory": "251_Si",
+  "mp_id": "mp-149",
+  "supercell": [
+    1,
+    1,
+    1
+  ],
+  "original_source_dir": "nm49_relax_20261218_mp/cases/105/relax_01",
+  "natoms": 2,
+  "total_ionic_steps": 1,
+  "selected_ionic_step_zero_based": 0,
+  "final_magmom_poscar_order": [
+    0.0,
+    0.0
+  ],
+  "reference": {
+    "index": 251,
+    "formula": "Si",
+    "phase": "diamond",
+    "species": [
+      "Si",
+      "Si"
+    ],
+    "experimental_magmoms": [
+      0.0,
+      0.0
+    ],
+    "magndata_id": null,
+    "doi": null,
+    "reference": "https://cpb.iphy.ac.cn/fileCPB/journal/article/cpb/html/2022/1674-1056/cpb_31_8_087501.shtml",
+    "source": "mp-149",
+    "notes": "Single-crystal SQUID separates intrinsic diamagnetism from impurities",
+    "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+    "references": [
+      "https://cpb.iphy.ac.cn/fileCPB/journal/article/cpb/html/2022/1674-1056/cpb_31_8_087501.shtml"
+    ],
+    "max_canting_deg": null
+  },
+  "relax_energy_eV": -10.84131298,
+  "static_checks": []
+}

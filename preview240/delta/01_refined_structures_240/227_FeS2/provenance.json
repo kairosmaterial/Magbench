@@ -1,0 +1,75 @@
+{
+  "index": 227,
+  "formula": "FeS2",
+  "phase": "pyrite",
+  "directory": "227_FeS2",
+  "mp_id": "mp-226",
+  "supercell": [
+    1,
+    1,
+    1
+  ],
+  "original_source_dir": "nm49_relax_20261218_mp/cases/009/relax_01",
+  "natoms": 12,
+  "total_ionic_steps": 1,
+  "selected_ionic_step_zero_based": 0,
+  "final_magmom_poscar_order": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "reference": {
+    "index": 227,
+    "formula": "FeS2",
+    "phase": "pyrite",
+    "species": [
+      "Fe",
+      "Fe",
+      "Fe",
+      "Fe",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S"
+    ],
+    "experimental_magmoms": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "magndata_id": null,
+    "doi": null,
+    "reference": "https://www.sciencedirect.com/science/article/pii/0038109877904227",
+    "source": "mp-226",
+    "notes": "Pyrite single crystals at 4.2–620 K with diamagnetic and Van Vleck terms after exclusion of magnetic impurities",
+    "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+    "references": [
+      "https://www.sciencedirect.com/science/article/pii/0038109877904227"
+    ],
+    "max_canting_deg": null
+  },
+  "relax_energy_eV": -73.03496524,
+  "static_checks": []
+}

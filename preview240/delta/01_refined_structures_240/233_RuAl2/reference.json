@@ -1,0 +1,31 @@
+{
+  "index": 233,
+  "formula": "RuAl2",
+  "phase": "C54",
+  "species": [
+    "Al",
+    "Al",
+    "Al",
+    "Al",
+    "Ru",
+    "Ru"
+  ],
+  "experimental_magmoms": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "magndata_id": null,
+  "doi": "10.1103/PhysRevB.58.3712",
+  "reference": "https://doi.org/10.1103/PhysRevB.58.3712",
+  "source": "mp-10910",
+  "notes": "Large diamagnetic susceptibility over a broad temperature range",
+  "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+  "references": [
+    "https://doi.org/10.1103/PhysRevB.58.3712"
+  ],
+  "max_canting_deg": null
+}

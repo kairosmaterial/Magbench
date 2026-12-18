@@ -1,0 +1,6 @@
+4
+Lattice="-0.00162771 6.19742927 6.19742927 3.09790078 0 3.09790078 3.09790078 3.09790078 0" Properties=species:S:1:pos:R:3:magmom:R:1:experimental_magmom:R:1 material=benchmark_00271 formula=InAs structure=structure_01 spin=NM ionic_step=1 energy=-15.71749509 pbc="T T T" benchmark_case_id=271 benchmark_group=InAs energy_reference=NM_static_reference energy_source=static49/047_InAs/state_000_NM
+In 4.646277162445 4.647425146576 4.647425146576 -0.0 0
+In 4.645463307445 7.746139781576 7.746139781576 -0.0 0
+As 6.195765176305 3.097937194674 3.097937194674 0.0 0
+As 6.194951321305 6.196651829674 6.196651829674 0.0 0

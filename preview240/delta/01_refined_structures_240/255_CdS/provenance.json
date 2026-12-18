@@ -1,0 +1,51 @@
+{
+  "index": 255,
+  "formula": "CdS",
+  "phase": "wurtzite",
+  "directory": "255_CdS",
+  "mp_id": "mp-672",
+  "supercell": [
+    1,
+    1,
+    1
+  ],
+  "original_source_dir": "nm49_relax_20261218_mp/cases/121/relax_01",
+  "natoms": 4,
+  "total_ionic_steps": 1,
+  "selected_ionic_step_zero_based": 0,
+  "final_magmom_poscar_order": [
+    0.0,
+    0.0,
+    -0.0,
+    -0.0
+  ],
+  "reference": {
+    "index": 255,
+    "formula": "CdS",
+    "phase": "wurtzite",
+    "species": [
+      "Cd",
+      "Cd",
+      "S",
+      "S"
+    ],
+    "experimental_magmoms": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "magndata_id": null,
+    "doi": "10.1103/PhysRev.98.1015",
+    "reference": "https://doi.org/10.1103/PhysRev.98.1015",
+    "source": "mp-672",
+    "notes": "Gouy measurements at 77–300 K show no temperature-dependent paramagnetic component",
+    "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+    "references": [
+      "https://doi.org/10.1103/PhysRev.98.1015"
+    ],
+    "max_canting_deg": null
+  },
+  "relax_energy_eV": -12.64526502,
+  "static_checks": []
+}

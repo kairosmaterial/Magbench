@@ -1,0 +1,51 @@
+{
+  "index": 269,
+  "formula": "PbSe",
+  "phase": "rock salt",
+  "directory": "269_PbSe",
+  "mp_id": "mp-2201",
+  "supercell": [
+    2,
+    1,
+    1
+  ],
+  "original_source_dir": "nm49_relax_20261218_mp/cases/177/relax_01",
+  "natoms": 4,
+  "total_ionic_steps": 1,
+  "selected_ionic_step_zero_based": 0,
+  "final_magmom_poscar_order": [
+    -0.0,
+    -0.0,
+    0.0,
+    0.0
+  ],
+  "reference": {
+    "index": 269,
+    "formula": "PbSe",
+    "phase": "rock salt",
+    "species": [
+      "Pb",
+      "Pb",
+      "Se",
+      "Se"
+    ],
+    "experimental_magmoms": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "magndata_id": null,
+    "doi": null,
+    "reference": "https://www.scribd.com/document/356233902/muchong-com-semiconductoring-lead-chalcogenides",
+    "source": "mp-2201",
+    "notes": "Weak-field data summarized in chapter 5, p. 224, refs. 333 and 428–430. Carrier concentration affects susceptibility",
+    "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+    "references": [
+      "https://www.scribd.com/document/356233902/muchong-com-semiconductoring-lead-chalcogenides"
+    ],
+    "max_canting_deg": null
+  },
+  "relax_energy_eV": -16.66167424,
+  "static_checks": []
+}

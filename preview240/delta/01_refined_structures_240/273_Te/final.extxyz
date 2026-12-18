@@ -1,0 +1,8 @@
+6
+Lattice="-4.512374 -7.815662 0 -2.256187 3.907831 0 0 0 -5.959899" Properties=species:S:1:pos:R:3:magmom:R:1:experimental_magmom:R:1 material=benchmark_00273 formula=Te structure=structure_01 spin=NM ionic_step=0 energy=-18.86544352 pbc="T T T" benchmark_case_id=273 benchmark_group=Te energy_reference=NM_static_reference energy_source=static49/049_Te/state_000_NM
+Te -1.64938550635 2.85681985255 -3.973267986633 -0.0 0
+Te -3.90557250635 -1.05101114745 -3.973267986633 -0.0 0
+Te -1.64938550635 -2.85681985255 -1.986631013367 -0.0 0
+Te -3.90557250635 -6.76465085255 -1.986631013367 -0.0 0
+Te -1.2136029873 -8.475234629657e-17 0 -0.0 0
+Te -3.4697899873 -3.907831 0 -0.0 0

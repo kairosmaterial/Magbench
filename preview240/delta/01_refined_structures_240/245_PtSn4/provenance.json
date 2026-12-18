@@ -1,0 +1,69 @@
+{
+  "index": 245,
+  "formula": "PtSn4",
+  "phase": "orthorhombic Ccca model",
+  "directory": "245_PtSn4",
+  "mp_id": "mp-20662",
+  "supercell": [
+    1,
+    1,
+    1
+  ],
+  "original_source_dir": "nm49_relax_20261218_mp/cases/081/relax_01",
+  "natoms": 10,
+  "total_ionic_steps": 5,
+  "selected_ionic_step_zero_based": 4,
+  "final_magmom_poscar_order": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+  ],
+  "reference": {
+    "index": 245,
+    "formula": "PtSn4",
+    "phase": "orthorhombic Ccca model",
+    "species": [
+      "Sn",
+      "Sn",
+      "Sn",
+      "Sn",
+      "Sn",
+      "Sn",
+      "Sn",
+      "Sn",
+      "Pt",
+      "Pt"
+    ],
+    "experimental_magmoms": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "magndata_id": null,
+    "doi": "10.1103/PhysRevB.85.035135",
+    "reference": "https://doi.org/10.1103/PhysRevB.85.035135",
+    "source": "mp-20662",
+    "notes": "Weak anisotropic diamagnetism in single crystals",
+    "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+    "references": [
+      "https://doi.org/10.1103/PhysRevB.85.035135"
+    ],
+    "max_canting_deg": null
+  },
+  "relax_energy_eV": -46.83249609,
+  "static_checks": []
+}

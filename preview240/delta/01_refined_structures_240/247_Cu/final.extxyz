@@ -1,0 +1,4 @@
+2
+Lattice="-0.01629237 3.62186853 3.62186853 1.80278808 0 1.80278808 1.80278808 1.80278808 0" Properties=species:S:1:pos:R:3:magmom:R:1:experimental_magmom:R:1 material=benchmark_00247 formula=Cu structure=structure_01 spin=NM ionic_step=2 energy=-8.20279968 pbc="T T T" benchmark_case_id=247 benchmark_group=Cu energy_reference=NM_static_reference energy_source=static49/023_Cu/state_000_NM
+Cu 0 0 0 0.0 0
+Cu -0.008146185 1.810934265 1.810934265 0.0 0

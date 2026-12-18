@@ -1,0 +1,35 @@
+{
+  "index": 231,
+  "formula": "LiCoO2",
+  "phase": "fully occupied O3",
+  "species": [
+    "Li",
+    "Li",
+    "Co",
+    "Co",
+    "O",
+    "O",
+    "O",
+    "O"
+  ],
+  "experimental_magmoms": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "magndata_id": null,
+  "doi": "10.1088/1367-2630/17/10/103004",
+  "reference": "https://doi.org/10.1088/1367-2630/17/10/103004",
+  "source": "mp-22526",
+  "notes": "Fully lithiated layered phase with low-spin Co3+ and weak, nearly constant susceptibility. Exclude delithiation",
+  "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+  "references": [
+    "https://doi.org/10.1088/1367-2630/17/10/103004"
+  ],
+  "max_canting_deg": null
+}

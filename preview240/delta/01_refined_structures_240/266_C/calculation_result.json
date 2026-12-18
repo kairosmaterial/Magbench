@@ -1,0 +1,117 @@
+{
+  "global_index": 266,
+  "material": "benchmark_266",
+  "formula": "C",
+  "structure_label": "nm49_common_cell",
+  "spin_label": "NM",
+  "source_frame": 165,
+  "input_ionic_step": 0,
+  "natoms": 2,
+  "mp_id": "mp-66",
+  "parent_state_id": 165,
+  "parent_structure_id": 165,
+  "source_state_structure_id": 165,
+  "sample_role": "nm49_relax",
+  "parent_magnetic_order": "NM",
+  "vasp_exit": 0,
+  "success": true,
+  "converged_electronic": true,
+  "converged_ionic": true,
+  "pymatgen_converged_ionic": true,
+  "normal_termination": true,
+  "ionic_steps": 1,
+  "last_electronic_steps": 10,
+  "reached_nsw_limit": false,
+  "energy_eV": -18.18071735,
+  "final_structure": {
+    "@module": "pymatgen.core.structure",
+    "@class": "Structure",
+    "charge": 0.0,
+    "lattice": {
+      "matrix": [
+        [
+          0.0,
+          1.786855,
+          1.786855
+        ],
+        [
+          1.786855,
+          0.0,
+          1.786855
+        ],
+        [
+          1.786855,
+          1.786855,
+          0.0
+        ]
+      ],
+      "pbc": [
+        true,
+        true,
+        true
+      ],
+      "a": 2.526994574994177,
+      "b": 2.526994574994177,
+      "c": 2.526994574994177,
+      "alpha": 60.00000000000001,
+      "beta": 60.00000000000001,
+      "gamma": 60.00000000000001,
+      "volume": 11.410322800393955
+    },
+    "properties": {},
+    "sites": [
+      {
+        "species": [
+          {
+            "element": "C",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.25,
+          0.25,
+          0.25
+        ],
+        "properties": {},
+        "label": "C",
+        "xyz": [
+          0.8934275,
+          0.8934275,
+          0.8934275
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "C",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "properties": {},
+        "label": "C",
+        "xyz": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "final_magmom_poscar_order": [
+    -0.0,
+    -0.0
+  ],
+  "energy_source": "static49/042_C/state_000_NM",
+  "energy_reference": "NM_static_reference",
+  "label_sources": {
+    "structure": "nm49_relax_20261218_mp/cases/165/relax_01",
+    "magmom": "nm49_relax_20261218_mp/cases/165/relax_01",
+    "energy": "static49/042_C/state_000_NM"
+  },
+  "exported_record_is_single_calculation": false
+}

@@ -1,0 +1,10 @@
+8
+Lattice="0.801724 2.919872 -4.993414 0.400862 -1.459936 -2.496707 -4.916212 0 -2.496707" Properties=species:S:1:pos:R:3:magmom:R:1:experimental_magmom:R:1 material=benchmark_00232 formula=NaCoO2 structure=structure_01 spin=NM ionic_step=0 energy=-43.17812209 pbc="T T T" benchmark_case_id=232 benchmark_group=NaCoO2 energy_reference=NM_static_reference energy_source=static49/008_NaCoO2/state_000_NM
+Na 0 0 0 0.0 0
+Na 0.400862 1.459936 -2.496707 0.0 0
+Co -2.057244 0 -3.7450605 -0.0 0
+Co -1.656382 1.459936 -6.2417675 -0.0 0
+O -1.34085767844 -5.378926687172e-18 -1.922661629853 0.0 0
+O -0.93999567844 1.459936 -4.419368629853 0.0 0
+O -2.77363032156 -8.011179892264e-17 -5.567459370147 0.0 0
+O -2.37276832156 1.459936 -8.064166370147 0.0 0

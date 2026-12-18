@@ -1,0 +1,23 @@
+{
+  "index": 272,
+  "formula": "Sb",
+  "phase": "A7",
+  "species": [
+    "Sb",
+    "Sb"
+  ],
+  "experimental_magmoms": [
+    0.0,
+    0.0
+  ],
+  "magndata_id": null,
+  "doi": "10.1103/PhysRev.60.899",
+  "reference": "https://doi.org/10.1103/PhysRev.60.899",
+  "source": "mp-104",
+  "notes": "Principal-axis susceptibility of pure Sb crystals from 77 K to room temperature",
+  "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+  "references": [
+    "https://doi.org/10.1103/PhysRev.60.899"
+  ],
+  "max_canting_deg": null
+}

@@ -1,0 +1,45 @@
+{
+  "index": 248,
+  "formula": "Ag",
+  "phase": "fcc",
+  "directory": "248_Ag",
+  "mp_id": "mp-124",
+  "supercell": [
+    2,
+    1,
+    1
+  ],
+  "original_source_dir": "nm49_relax_20261218_mp/cases/093/relax_01",
+  "natoms": 2,
+  "total_ionic_steps": 2,
+  "selected_ionic_step_zero_based": 1,
+  "final_magmom_poscar_order": [
+    0.0,
+    0.0
+  ],
+  "reference": {
+    "index": 248,
+    "formula": "Ag",
+    "phase": "fcc",
+    "species": [
+      "Ag",
+      "Ag"
+    ],
+    "experimental_magmoms": [
+      0.0,
+      0.0
+    ],
+    "magndata_id": null,
+    "doi": "10.1103/PhysRev.38.1547",
+    "reference": "https://doi.org/10.1103/PhysRev.38.1547",
+    "source": "mp-124",
+    "notes": "Comparison with cold-worked specimens using the annealed bulk result",
+    "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+    "references": [
+      "https://doi.org/10.1103/PhysRev.38.1547"
+    ],
+    "max_canting_deg": null
+  },
+  "relax_energy_eV": -5.6760739,
+  "static_checks": []
+}

@@ -1,0 +1,57 @@
+{
+  "index": 244,
+  "formula": "NbSb2",
+  "phase": "monoclinic",
+  "directory": "244_NbSb2",
+  "mp_id": "mp-1969",
+  "supercell": [
+    1,
+    1,
+    1
+  ],
+  "original_source_dir": "nm49_relax_20261218_mp/cases/077/relax_01",
+  "natoms": 6,
+  "total_ionic_steps": 1,
+  "selected_ionic_step_zero_based": 0,
+  "final_magmom_poscar_order": [
+    -0.0,
+    -0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "reference": {
+    "index": 244,
+    "formula": "NbSb2",
+    "phase": "monoclinic",
+    "species": [
+      "Nb",
+      "Nb",
+      "Sb",
+      "Sb",
+      "Sb",
+      "Sb"
+    ],
+    "experimental_magmoms": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "magndata_id": null,
+    "doi": null,
+    "reference": "https://www.nature.com/articles/srep07328",
+    "source": "mp-1969",
+    "notes": "Single-crystal diamagnetism (supplementary figure 3)",
+    "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+    "references": [
+      "https://www.nature.com/articles/srep07328"
+    ],
+    "max_canting_deg": null
+  },
+  "relax_energy_eV": -38.33581758,
+  "static_checks": []
+}

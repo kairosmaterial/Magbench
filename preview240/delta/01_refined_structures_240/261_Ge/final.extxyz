@@ -1,0 +1,4 @@
+2
+Lattice="0 2.881431 2.881431 2.881431 0 2.881431 2.881431 2.881431 0" Properties=species:S:1:pos:R:3:magmom:R:1:experimental_magmom:R:1 material=benchmark_00261 formula=Ge structure=structure_01 spin=NM ionic_step=0 energy=-9.20235912 pbc="T T T" benchmark_case_id=261 benchmark_group=Ge energy_reference=NM_static_reference energy_source=static49/037_Ge/state_000_NM
+Ge 2.881431 2.881431 2.881431 0.0 0
+Ge 4.3221465 4.3221465 4.3221465 0.0 0

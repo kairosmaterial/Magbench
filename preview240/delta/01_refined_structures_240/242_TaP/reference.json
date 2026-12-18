@@ -1,0 +1,27 @@
+{
+  "index": 242,
+  "formula": "TaP",
+  "phase": "TaAs type",
+  "species": [
+    "Ta",
+    "Ta",
+    "P",
+    "P"
+  ],
+  "experimental_magmoms": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "magndata_id": null,
+  "doi": null,
+  "reference": "https://mediatum.ub.tum.de/doc/1486306/file.pdf#page=85",
+  "source": "mp-1067587",
+  "notes": "Quantum oscillations on a diamagnetic background in single-crystal magnetization (section 4.2)",
+  "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+  "references": [
+    "https://mediatum.ub.tum.de/doc/1486306/file.pdf#page=85"
+  ],
+  "max_canting_deg": null
+}

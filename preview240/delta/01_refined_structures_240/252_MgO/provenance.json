@@ -1,0 +1,51 @@
+{
+  "index": 252,
+  "formula": "MgO",
+  "phase": "rock salt",
+  "directory": "252_MgO",
+  "mp_id": "mp-1265",
+  "supercell": [
+    2,
+    1,
+    1
+  ],
+  "original_source_dir": "nm49_relax_20261218_mp/cases/109/relax_01",
+  "natoms": 4,
+  "total_ionic_steps": 1,
+  "selected_ionic_step_zero_based": 0,
+  "final_magmom_poscar_order": [
+    -0.0,
+    -0.0,
+    0.0,
+    0.0
+  ],
+  "reference": {
+    "index": 252,
+    "formula": "MgO",
+    "phase": "rock salt",
+    "species": [
+      "Mg",
+      "Mg",
+      "O",
+      "O"
+    ],
+    "experimental_magmoms": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "magndata_id": null,
+    "doi": null,
+    "reference": "https://cpb.iphy.ac.cn/fileCPB/journal/article/cpb/html/2022/1674-1056/cpb_31_8_087501.shtml",
+    "source": "mp-1265",
+    "notes": "Single-crystal SQUID separates intrinsic diamagnetism from impurities",
+    "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+    "references": [
+      "https://cpb.iphy.ac.cn/fileCPB/journal/article/cpb/html/2022/1674-1056/cpb_31_8_087501.shtml"
+    ],
+    "max_canting_deg": null
+  },
+  "relax_energy_eV": -23.93616368,
+  "static_checks": []
+}

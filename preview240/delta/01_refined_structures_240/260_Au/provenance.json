@@ -1,0 +1,45 @@
+{
+  "index": 260,
+  "formula": "Au",
+  "phase": "fcc",
+  "directory": "260_Au",
+  "mp_id": "mp-81",
+  "supercell": [
+    2,
+    1,
+    1
+  ],
+  "original_source_dir": "nm49_relax_20261218_mp/cases/141/relax_01",
+  "natoms": 2,
+  "total_ionic_steps": 2,
+  "selected_ionic_step_zero_based": 1,
+  "final_magmom_poscar_order": [
+    0.0,
+    0.0
+  ],
+  "reference": {
+    "index": 260,
+    "formula": "Au",
+    "phase": "fcc",
+    "species": [
+      "Au",
+      "Au"
+    ],
+    "experimental_magmoms": [
+      0.0,
+      0.0
+    ],
+    "magndata_id": null,
+    "doi": null,
+    "reference": "https://jetp.ras.ru/cgi-bin/dn/e_005_06_1301.pdf",
+    "source": "mp-81",
+    "notes": "Temperature-dependent Faraday susceptibility of gold foil",
+    "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+    "references": [
+      "https://jetp.ras.ru/cgi-bin/dn/e_005_06_1301.pdf"
+    ],
+    "max_canting_deg": null
+  },
+  "relax_energy_eV": -6.55893266,
+  "static_checks": []
+}

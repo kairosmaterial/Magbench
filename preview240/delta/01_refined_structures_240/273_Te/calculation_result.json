@@ -1,0 +1,201 @@
+{
+  "global_index": 273,
+  "material": "benchmark_273",
+  "formula": "Te",
+  "structure_label": "nm49_common_cell",
+  "spin_label": "NM",
+  "source_frame": 193,
+  "input_ionic_step": 0,
+  "natoms": 6,
+  "mp_id": "mp-19",
+  "parent_state_id": 193,
+  "parent_structure_id": 193,
+  "source_state_structure_id": 193,
+  "sample_role": "nm49_relax",
+  "parent_magnetic_order": "NM",
+  "vasp_exit": 0,
+  "success": true,
+  "converged_electronic": true,
+  "converged_ionic": true,
+  "pymatgen_converged_ionic": true,
+  "normal_termination": true,
+  "ionic_steps": 1,
+  "last_electronic_steps": 11,
+  "reached_nsw_limit": false,
+  "energy_eV": -18.86544352,
+  "final_structure": {
+    "@module": "pymatgen.core.structure",
+    "@class": "Structure",
+    "charge": 0.0,
+    "lattice": {
+      "matrix": [
+        [
+          -4.512374,
+          -7.815662,
+          0.0
+        ],
+        [
+          -2.256187,
+          3.907831,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -5.959899
+        ]
+      ],
+      "pbc": [
+        true,
+        true,
+        true
+      ],
+      "a": 9.024748839392705,
+      "b": 4.512374419696353,
+      "c": 5.959899,
+      "alpha": 90.0,
+      "beta": 90.0,
+      "gamma": 120.00000615349796,
+      "volume": 210.1888904232743
+    },
+    "properties": {},
+    "sites": [
+      {
+        "species": [
+          {
+            "element": "Te",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.0,
+          0.73105,
+          0.666667
+        ],
+        "properties": {},
+        "label": "Te",
+        "xyz": [
+          -1.64938550635,
+          2.8568198525499997,
+          -3.973267986633
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Te",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.5,
+          0.73105,
+          0.666667
+        ],
+        "properties": {},
+        "label": "Te",
+        "xyz": [
+          -3.9055725063500004,
+          -1.0510111474500001,
+          -3.973267986633
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Te",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.365525,
+          0.0,
+          0.333333
+        ],
+        "properties": {},
+        "label": "Te",
+        "xyz": [
+          -1.64938550635,
+          -2.8568198525499997,
+          -1.986631013367
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Te",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.865525,
+          0.0,
+          0.333333
+        ],
+        "properties": {},
+        "label": "Te",
+        "xyz": [
+          -3.9055725063500004,
+          -6.76465085255,
+          -1.986631013367
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Te",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.134475,
+          0.26895,
+          0.0
+        ],
+        "properties": {},
+        "label": "Te",
+        "xyz": [
+          -1.2136029873000003,
+          -8.475234629656825e-17,
+          0.0
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Te",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.634475,
+          0.26895,
+          0.0
+        ],
+        "properties": {},
+        "label": "Te",
+        "xyz": [
+          -3.4697899873,
+          -3.9078309999999994,
+          0.0
+        ]
+      }
+    ]
+  },
+  "final_magmom_poscar_order": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+  ],
+  "energy_source": "static49/049_Te/state_000_NM",
+  "energy_reference": "NM_static_reference",
+  "label_sources": {
+    "structure": "nm49_relax_20261218_mp/cases/193/relax_01",
+    "magmom": "nm49_relax_20261218_mp/cases/193/relax_01",
+    "energy": "static49/049_Te/state_000_NM"
+  },
+  "exported_record_is_single_calculation": false
+}

@@ -1,0 +1,6 @@
+4
+Lattice="-5.74234 -5.74234 0 -2.87117 0 -2.87117 0 -2.87117 -2.87117" Properties=species:S:1:pos:R:3:magmom:R:1:experimental_magmom:R:1 material=benchmark_00257 formula=ZnSe structure=structure_01 spin=NM ionic_step=0 energy=-12.36224594 pbc="T T T" benchmark_case_id=257 benchmark_group=ZnSe energy_reference=NM_static_reference energy_source=static49/033_ZnSe/state_000_NM
+Zn 0 0 0 0.0 0
+Zn -2.87117 -2.87117 0 0.0 0
+Se -4.306755 -4.306755 -4.306755 -0.0 0
+Se -7.177925 -7.177925 -4.306755 -0.0 0

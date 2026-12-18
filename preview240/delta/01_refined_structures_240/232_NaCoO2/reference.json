@@ -1,0 +1,35 @@
+{
+  "index": 232,
+  "formula": "NaCoO2",
+  "phase": "fully occupied O3",
+  "species": [
+    "Na",
+    "Na",
+    "Co",
+    "Co",
+    "O",
+    "O",
+    "O",
+    "O"
+  ],
+  "experimental_magmoms": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "magndata_id": null,
+  "doi": null,
+  "reference": "https://pubmed.ncbi.nlm.nih.gov/16383928/",
+  "source": "mp-18921",
+  "notes": "Magnetism and NMR support Co3+ S=0 at x=1 in single crystals. Exclude Na deficiency",
+  "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+  "references": [
+    "https://pubmed.ncbi.nlm.nih.gov/16383928/"
+  ],
+  "max_canting_deg": null
+}

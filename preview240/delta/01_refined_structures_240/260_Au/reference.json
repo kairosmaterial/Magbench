@@ -1,0 +1,23 @@
+{
+  "index": 260,
+  "formula": "Au",
+  "phase": "fcc",
+  "species": [
+    "Au",
+    "Au"
+  ],
+  "experimental_magmoms": [
+    0.0,
+    0.0
+  ],
+  "magndata_id": null,
+  "doi": null,
+  "reference": "https://jetp.ras.ru/cgi-bin/dn/e_005_06_1301.pdf",
+  "source": "mp-81",
+  "notes": "Temperature-dependent Faraday susceptibility of gold foil",
+  "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+  "references": [
+    "https://jetp.ras.ru/cgi-bin/dn/e_005_06_1301.pdf"
+  ],
+  "max_canting_deg": null
+}

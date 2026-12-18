@@ -1,0 +1,962 @@
+[
+  {
+    "id": "001",
+    "name": "AlFe2B2"
+  },
+  {
+    "id": "002",
+    "name": "AlCr2"
+  },
+  {
+    "id": "004",
+    "name": "BaCr2As2"
+  },
+  {
+    "id": "005",
+    "name": "BaFe2As2"
+  },
+  {
+    "id": "006",
+    "name": "BaMn2As2"
+  },
+  {
+    "id": "007",
+    "name": "BaMn2Bi2"
+  },
+  {
+    "id": "008",
+    "name": "BaMn2Ge2"
+  },
+  {
+    "id": "009",
+    "name": "BaMn2P2"
+  },
+  {
+    "id": "010",
+    "name": "BaMn2Sb2"
+  },
+  {
+    "id": "011",
+    "name": "Ba2NiWO6"
+  },
+  {
+    "id": "013",
+    "name": "BaMnO3"
+  },
+  {
+    "id": "014",
+    "name": "BaNa2V2CoO8"
+  },
+  {
+    "id": "015",
+    "name": "BaNi2As2O8"
+  },
+  {
+    "id": "016",
+    "name": "BaNi2P2O8"
+  },
+  {
+    "id": "017",
+    "name": "CaCo2P2"
+  },
+  {
+    "id": "018",
+    "name": "CaFe2As2"
+  },
+  {
+    "id": "019",
+    "name": "CaMn2Ge2"
+  },
+  {
+    "id": "021",
+    "name": "Ca2FeOsO6"
+  },
+  {
+    "id": "022",
+    "name": "Ca3Ru2O7"
+  },
+  {
+    "id": "023",
+    "name": "CaMnBi2"
+  },
+  {
+    "id": "024",
+    "name": "CaMnGe"
+  },
+  {
+    "id": "025",
+    "name": "CaMnSi"
+  },
+  {
+    "id": "027",
+    "name": "CoRh2O4"
+  },
+  {
+    "id": "028",
+    "name": "Co3O4"
+  },
+  {
+    "id": "029",
+    "name": "CoBiO3"
+  },
+  {
+    "id": "030",
+    "name": "CoBr2"
+  },
+  {
+    "id": "031",
+    "name": "CoCl2"
+  },
+  {
+    "id": "032",
+    "name": "CoF2"
+  },
+  {
+    "id": "033",
+    "name": "CoO"
+  },
+  {
+    "id": "034",
+    "name": "CoPS3"
+  },
+  {
+    "id": "035",
+    "name": "Cr2As"
+  },
+  {
+    "id": "036",
+    "name": "Cr2FeS4"
+  },
+  {
+    "id": "037",
+    "name": "Cr2MoO6"
+  },
+  {
+    "id": "038",
+    "name": "Cr2O3"
+  },
+  {
+    "id": "039",
+    "name": "Cr2TeO6"
+  },
+  {
+    "id": "040",
+    "name": "Cr2WO6"
+  },
+  {
+    "id": "041",
+    "name": "CrBr3"
+  },
+  {
+    "id": "042",
+    "name": "CrCl2"
+  },
+  {
+    "id": "043",
+    "name": "CrCl3"
+  },
+  {
+    "id": "044",
+    "name": "CrI3"
+  },
+  {
+    "id": "045",
+    "name": "CrInO3"
+  },
+  {
+    "id": "046",
+    "name": "CrN"
+  },
+  {
+    "id": "047",
+    "name": "CrPS4"
+  },
+  {
+    "id": "048",
+    "name": "CrSBr"
+  },
+  {
+    "id": "049",
+    "name": "CrSb"
+  },
+  {
+    "id": "050",
+    "name": "CrSbS3"
+  },
+  {
+    "id": "051",
+    "name": "CrSbSe3"
+  },
+  {
+    "id": "054",
+    "name": "CsMnBi"
+  },
+  {
+    "id": "055",
+    "name": "CsMnP"
+  },
+  {
+    "id": "056",
+    "name": "CsNiF3"
+  },
+  {
+    "id": "057",
+    "name": "CuBi2O4"
+  },
+  {
+    "id": "059",
+    "name": "CuO"
+  },
+  {
+    "id": "060",
+    "name": "EuO"
+  },
+  {
+    "id": "061",
+    "name": "EuS"
+  },
+  {
+    "id": "062",
+    "name": "Fe2As"
+  },
+  {
+    "id": "064",
+    "name": "Fe2O3"
+  },
+  {
+    "id": "065",
+    "name": "Fe2TeO6"
+  },
+  {
+    "id": "066",
+    "name": "FeBr2"
+  },
+  {
+    "id": "067",
+    "name": "FeCl2"
+  },
+  {
+    "id": "068",
+    "name": "FeCuO2"
+  },
+  {
+    "id": "069",
+    "name": "FeCuS2"
+  },
+  {
+    "id": "070",
+    "name": "FeF2"
+  },
+  {
+    "id": "071",
+    "name": "FeGe"
+  },
+  {
+    "id": "072",
+    "name": "FeGe2"
+  },
+  {
+    "id": "073",
+    "name": "FeHO2"
+  },
+  {
+    "id": "074",
+    "name": "FeI2"
+  },
+  {
+    "id": "075",
+    "name": "FePS3"
+  },
+  {
+    "id": "076",
+    "name": "FePSe3"
+  },
+  {
+    "id": "077",
+    "name": "FeSn"
+  },
+  {
+    "id": "078",
+    "name": "FeSn2"
+  },
+  {
+    "id": "079",
+    "name": "K2NiF4"
+  },
+  {
+    "id": "080",
+    "name": "KCoF3"
+  },
+  {
+    "id": "081",
+    "name": "KCuF3"
+  },
+  {
+    "id": "082",
+    "name": "KFeS2"
+  },
+  {
+    "id": "083",
+    "name": "KMnAs"
+  },
+  {
+    "id": "084",
+    "name": "KMnBi"
+  },
+  {
+    "id": "085",
+    "name": "KMnF3"
+  },
+  {
+    "id": "086",
+    "name": "KMnP"
+  },
+  {
+    "id": "087",
+    "name": "KMnSb"
+  },
+  {
+    "id": "088",
+    "name": "KNiF3"
+  },
+  {
+    "id": "089",
+    "name": "KV2Se2O"
+  },
+  {
+    "id": "090",
+    "name": "La2CoO4"
+  },
+  {
+    "id": "091",
+    "name": "LaCrO3"
+  },
+  {
+    "id": "093",
+    "name": "LaMnAsO"
+  },
+  {
+    "id": "094",
+    "name": "LaMnSbO"
+  },
+  {
+    "id": "096",
+    "name": "LiMn6Sn6"
+  },
+  {
+    "id": "098",
+    "name": "Li2CuW2O8"
+  },
+  {
+    "id": "099",
+    "name": "Li2CuO2"
+  },
+  {
+    "id": "101",
+    "name": "LiCrGe2O6"
+  },
+  {
+    "id": "102",
+    "name": "LiCrTe2"
+  },
+  {
+    "id": "103",
+    "name": "LiFe2F6"
+  },
+  {
+    "id": "104",
+    "name": "LiMnAs"
+  },
+  {
+    "id": "105",
+    "name": "LiMnPO4"
+  },
+  {
+    "id": "107",
+    "name": "Mn2As"
+  },
+  {
+    "id": "108",
+    "name": "Mn2Au"
+  },
+  {
+    "id": "109",
+    "name": "Mn2Sb"
+  },
+  {
+    "id": "110",
+    "name": "Mn3As2"
+  },
+  {
+    "id": "112",
+    "name": "Mn3GaC"
+  },
+  {
+    "id": "115",
+    "name": "Mn5Ge3"
+  },
+  {
+    "id": "116",
+    "name": "MnBi"
+  },
+  {
+    "id": "118",
+    "name": "MnCoGe"
+  },
+  {
+    "id": "120",
+    "name": "MnF2"
+  },
+  {
+    "id": "122",
+    "name": "MnO"
+  },
+  {
+    "id": "123",
+    "name": "MnPS3"
+  },
+  {
+    "id": "124",
+    "name": "MnPSe3"
+  },
+  {
+    "id": "125",
+    "name": "MnS"
+  },
+  {
+    "id": "126",
+    "name": "MnS2"
+  },
+  {
+    "id": "128",
+    "name": "MnWO4"
+  },
+  {
+    "id": "129",
+    "name": "NaMnAs"
+  },
+  {
+    "id": "130",
+    "name": "NaMnBi"
+  },
+  {
+    "id": "131",
+    "name": "NaMnP"
+  },
+  {
+    "id": "132",
+    "name": "NaMnSb"
+  },
+  {
+    "id": "133",
+    "name": "NaOsO3"
+  },
+  {
+    "id": "134",
+    "name": "Nb3VS6"
+  },
+  {
+    "id": "135",
+    "name": "Ni3TeO6"
+  },
+  {
+    "id": "136",
+    "name": "NiBr2"
+  },
+  {
+    "id": "137",
+    "name": "NiCl2"
+  },
+  {
+    "id": "138",
+    "name": "NiO"
+  },
+  {
+    "id": "139",
+    "name": "NiPS3"
+  },
+  {
+    "id": "140",
+    "name": "NiSO4"
+  },
+  {
+    "id": "141",
+    "name": "NiWO4"
+  },
+  {
+    "id": "142",
+    "name": "Rb2MnF4"
+  },
+  {
+    "id": "144",
+    "name": "RbFeS2"
+  },
+  {
+    "id": "145",
+    "name": "RbFeSe2"
+  },
+  {
+    "id": "146",
+    "name": "RbMnAs"
+  },
+  {
+    "id": "147",
+    "name": "RbMnBi"
+  },
+  {
+    "id": "148",
+    "name": "RbMnCl3"
+  },
+  {
+    "id": "149",
+    "name": "RbMnF3"
+  },
+  {
+    "id": "150",
+    "name": "RbMnP"
+  },
+  {
+    "id": "151",
+    "name": "RbNiF3"
+  },
+  {
+    "id": "152",
+    "name": "ScCrO3"
+  },
+  {
+    "id": "153",
+    "name": "ScFe2"
+  },
+  {
+    "id": "154",
+    "name": "SrCr2As2"
+  },
+  {
+    "id": "155",
+    "name": "SrMn2As2"
+  },
+  {
+    "id": "156",
+    "name": "SrRu2O6"
+  },
+  {
+    "id": "157",
+    "name": "Sr2CoClO3"
+  },
+  {
+    "id": "158",
+    "name": "Sr2CoTeO6"
+  },
+  {
+    "id": "160",
+    "name": "Sr2FeOsO6"
+  },
+  {
+    "id": "161",
+    "name": "Sr2MnTeO6"
+  },
+  {
+    "id": "162",
+    "name": "Sr2NiTeO6"
+  },
+  {
+    "id": "163",
+    "name": "Sr2NiWO6"
+  },
+  {
+    "id": "164",
+    "name": "Sr2ScOsO6"
+  },
+  {
+    "id": "165",
+    "name": "SrFeO2"
+  },
+  {
+    "id": "166",
+    "name": "SrMnBi2"
+  },
+  {
+    "id": "167",
+    "name": "SrRuO3"
+  },
+  {
+    "id": "168",
+    "name": "TiMnO3"
+  },
+  {
+    "id": "169",
+    "name": "TiNiO3"
+  },
+  {
+    "id": "170",
+    "name": "TlCrO3"
+  },
+  {
+    "id": "171",
+    "name": "V2CoO6"
+  },
+  {
+    "id": "172",
+    "name": "V2O3"
+  },
+  {
+    "id": "173",
+    "name": "V2WO6"
+  },
+  {
+    "id": "174",
+    "name": "VClO"
+  },
+  {
+    "id": "175",
+    "name": "VP2Pb2O9"
+  },
+  {
+    "id": "176",
+    "name": "YMn2Ge2"
+  },
+  {
+    "id": "177",
+    "name": "YMn2Si2"
+  },
+  {
+    "id": "179",
+    "name": "YVO3"
+  },
+  {
+    "id": "180",
+    "name": "YbMnBi2"
+  },
+  {
+    "id": "181",
+    "name": "YbMnSb2"
+  },
+  {
+    "id": "182",
+    "name": "MnPd2"
+  },
+  {
+    "id": "183",
+    "name": "MnTe"
+  },
+  {
+    "id": "184",
+    "name": "Ca2NiOsO6"
+  },
+  {
+    "id": "185",
+    "name": "La2NiO4"
+  },
+  {
+    "id": "187",
+    "name": "NaFeSi2O6"
+  },
+  {
+    "id": "189",
+    "name": "Ba2CoGe2O7"
+  },
+  {
+    "id": "190",
+    "name": "Ca3Mn2O7"
+  },
+  {
+    "id": "191",
+    "name": "CaIrO3"
+  },
+  {
+    "id": "192",
+    "name": "Cu2SeO4"
+  },
+  {
+    "id": "193",
+    "name": "CuF2"
+  },
+  {
+    "id": "194",
+    "name": "Gd2CuO4"
+  },
+  {
+    "id": "195",
+    "name": "K2ReI6"
+  },
+  {
+    "id": "197",
+    "name": "LaFeO3"
+  },
+  {
+    "id": "199",
+    "name": "LiCoPO4"
+  },
+  {
+    "id": "200",
+    "name": "LiFeSi2O6"
+  },
+  {
+    "id": "201",
+    "name": "LiFePO4"
+  },
+  {
+    "id": "203",
+    "name": "Mn2AlB2"
+  },
+  {
+    "id": "204",
+    "name": "Mn3Si2Te6"
+  },
+  {
+    "id": "206",
+    "name": "MnGeN2"
+  },
+  {
+    "id": "207",
+    "name": "MnSiN2"
+  },
+  {
+    "id": "208",
+    "name": "Nb2Co4O9"
+  },
+  {
+    "id": "210",
+    "name": "NdFeO3"
+  },
+  {
+    "id": "211",
+    "name": "NiF2"
+  },
+  {
+    "id": "214",
+    "name": "Sr2YRuO6"
+  },
+  {
+    "id": "215",
+    "name": "Ta2Mn4O9"
+  },
+  {
+    "id": "216",
+    "name": "TbCrO3"
+  },
+  {
+    "id": "217",
+    "name": "TbFeO3"
+  },
+  {
+    "id": "218",
+    "name": "YCrO3"
+  },
+  {
+    "id": "219",
+    "name": "YFeO3"
+  },
+  {
+    "id": "221",
+    "name": "Fe_bcc"
+  },
+  {
+    "id": "222",
+    "name": "Co_hcp"
+  },
+  {
+    "id": "223",
+    "name": "Co_fcc"
+  },
+  {
+    "id": "224",
+    "name": "Ni_fcc"
+  },
+  {
+    "id": "225",
+    "name": "FeP2"
+  },
+  {
+    "id": "226",
+    "name": "FeAs2"
+  },
+  {
+    "id": "227",
+    "name": "FeS2"
+  },
+  {
+    "id": "228",
+    "name": "CoP3"
+  },
+  {
+    "id": "229",
+    "name": "CoAs3"
+  },
+  {
+    "id": "230",
+    "name": "CoSb3"
+  },
+  {
+    "id": "231",
+    "name": "LiCoO2"
+  },
+  {
+    "id": "232",
+    "name": "NaCoO2"
+  },
+  {
+    "id": "233",
+    "name": "RuAl2"
+  },
+  {
+    "id": "234",
+    "name": "RuGa3"
+  },
+  {
+    "id": "235",
+    "name": "TiPtSn"
+  },
+  {
+    "id": "236",
+    "name": "ZrPtSn"
+  },
+  {
+    "id": "237",
+    "name": "BaTiO3"
+  },
+  {
+    "id": "238",
+    "name": "NbSi2"
+  },
+  {
+    "id": "239",
+    "name": "TaSi2"
+  },
+  {
+    "id": "240",
+    "name": "NbP"
+  },
+  {
+    "id": "241",
+    "name": "NbAs"
+  },
+  {
+    "id": "242",
+    "name": "TaP"
+  },
+  {
+    "id": "243",
+    "name": "TaAs"
+  },
+  {
+    "id": "244",
+    "name": "NbSb2"
+  },
+  {
+    "id": "245",
+    "name": "PtSn4"
+  },
+  {
+    "id": "246",
+    "name": "PdSn4"
+  },
+  {
+    "id": "247",
+    "name": "Cu"
+  },
+  {
+    "id": "248",
+    "name": "Ag"
+  },
+  {
+    "id": "249",
+    "name": "CuAlO2"
+  },
+  {
+    "id": "250",
+    "name": "SrTiO3"
+  },
+  {
+    "id": "251",
+    "name": "Si"
+  },
+  {
+    "id": "252",
+    "name": "MgO"
+  },
+  {
+    "id": "253",
+    "name": "LaAlO3"
+  },
+  {
+    "id": "254",
+    "name": "ZnS"
+  },
+  {
+    "id": "255",
+    "name": "CdS"
+  },
+  {
+    "id": "256",
+    "name": "InP"
+  },
+  {
+    "id": "257",
+    "name": "ZnSe"
+  },
+  {
+    "id": "258",
+    "name": "CdTe"
+  },
+  {
+    "id": "259",
+    "name": "MgS"
+  },
+  {
+    "id": "260",
+    "name": "Au"
+  },
+  {
+    "id": "261",
+    "name": "Ge"
+  },
+  {
+    "id": "262",
+    "name": "Zn"
+  },
+  {
+    "id": "263",
+    "name": "Cd"
+  },
+  {
+    "id": "264",
+    "name": "Al2O3"
+  },
+  {
+    "id": "265",
+    "name": "GaAs"
+  },
+  {
+    "id": "266",
+    "name": "C"
+  },
+  {
+    "id": "267",
+    "name": "SiC"
+  },
+  {
+    "id": "268",
+    "name": "PbTe"
+  },
+  {
+    "id": "269",
+    "name": "PbSe"
+  },
+  {
+    "id": "270",
+    "name": "InSb"
+  },
+  {
+    "id": "271",
+    "name": "InAs"
+  },
+  {
+    "id": "272",
+    "name": "Sb"
+  },
+  {
+    "id": "273",
+    "name": "Te"
+  }
+]

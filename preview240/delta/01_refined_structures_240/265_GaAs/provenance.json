@@ -1,0 +1,51 @@
+{
+  "index": 265,
+  "formula": "GaAs",
+  "phase": "zinc blende",
+  "directory": "265_GaAs",
+  "mp_id": "mp-2534",
+  "supercell": [
+    2,
+    1,
+    1
+  ],
+  "original_source_dir": "nm49_relax_20261218_mp/cases/161/relax_01",
+  "natoms": 4,
+  "total_ionic_steps": 1,
+  "selected_ionic_step_zero_based": 0,
+  "final_magmom_poscar_order": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+  ],
+  "reference": {
+    "index": 265,
+    "formula": "GaAs",
+    "phase": "zinc blende",
+    "species": [
+      "Ga",
+      "Ga",
+      "As",
+      "As"
+    ],
+    "experimental_magmoms": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "magndata_id": null,
+    "doi": "10.1088/0268-1242/26/6/064010",
+    "reference": "https://doi.org/10.1088/0268-1242/26/6/064010",
+    "source": "mp-2534",
+    "notes": "SQUID substrate study reporting sapphire anisotropy and a temperature-dependent GaAs background",
+    "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+    "references": [
+      "https://doi.org/10.1088/0268-1242/26/6/064010"
+    ],
+    "max_canting_deg": null
+  },
+  "relax_energy_eV": -16.73349985,
+  "static_checks": []
+}
