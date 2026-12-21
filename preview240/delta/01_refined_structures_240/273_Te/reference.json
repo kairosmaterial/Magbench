@@ -1,0 +1,31 @@
+{
+  "index": 273,
+  "formula": "Te",
+  "phase": "trigonal (one handedness)",
+  "species": [
+    "Te",
+    "Te",
+    "Te",
+    "Te",
+    "Te",
+    "Te"
+  ],
+  "experimental_magmoms": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "magndata_id": null,
+  "doi": null,
+  "reference": "https://www.jstage.jst.go.jp/article/jinstmet1952/19/2/19_2_118/_article/-char/en",
+  "source": "mp-19",
+  "notes": "Crystalline Te susceptibility from liquid-air temperatures to room temperature and single-crystal anisotropy",
+  "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+  "references": [
+    "https://www.jstage.jst.go.jp/article/jinstmet1952/19/2/19_2_118/_article/-char/en"
+  ],
+  "max_canting_deg": null
+}

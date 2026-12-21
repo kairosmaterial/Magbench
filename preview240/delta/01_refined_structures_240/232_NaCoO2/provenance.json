@@ -1,0 +1,92 @@
+{
+  "index": 232,
+  "formula": "NaCoO2",
+  "phase": "fully occupied O3",
+  "directory": "232_NaCoO2",
+  "mp_id": "mp-18921",
+  "supercell": [
+    2,
+    1,
+    1
+  ],
+  "original_source_dir": "nm49_relax_20261218_mp/cases/029/relax_01",
+  "natoms": 8,
+  "total_ionic_steps": 1,
+  "selected_ionic_step_zero_based": 0,
+  "final_magmom_poscar_order": [
+    0.0,
+    0.0,
+    -0.0,
+    -0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "reference": {
+    "index": 232,
+    "formula": "NaCoO2",
+    "phase": "fully occupied O3",
+    "species": [
+      "Na",
+      "Na",
+      "Co",
+      "Co",
+      "O",
+      "O",
+      "O",
+      "O"
+    ],
+    "experimental_magmoms": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "magndata_id": null,
+    "doi": null,
+    "reference": "https://pubmed.ncbi.nlm.nih.gov/16383928/",
+    "source": "mp-18921",
+    "notes": "Magnetism and NMR support Co3+ S=0 at x=1 in single crystals. Exclude Na deficiency",
+    "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+    "references": [
+      "https://pubmed.ncbi.nlm.nih.gov/16383928/"
+    ],
+    "max_canting_deg": null
+  },
+  "relax_energy_eV": -43.17812209,
+  "static_checks": [
+    {
+      "seed": "FM",
+      "delta_meV_atom": 191.52048375000064,
+      "magmoms": [
+        0.01,
+        0.01,
+        3.119,
+        3.119,
+        0.361,
+        0.361,
+        0.361,
+        0.361
+      ]
+    },
+    {
+      "seed": "AFM",
+      "delta_meV_atom": 173.97505250000034,
+      "magmoms": [
+        0.0,
+        0.0,
+        3.007,
+        -3.007,
+        0.044,
+        -0.044,
+        0.044,
+        -0.044
+      ]
+    }
+  ]
+}

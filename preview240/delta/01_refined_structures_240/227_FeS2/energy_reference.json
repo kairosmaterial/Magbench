@@ -1,0 +1,81 @@
+{
+  "index": 227,
+  "name": "FeS2",
+  "energy_source": "static49/003_FeS2/state_000_NM",
+  "energy_reference": "NM_static_reference",
+  "J_natoms": null,
+  "J_energy_eV": null,
+  "J_energy_per_atom_eV": null,
+  "J_species": null,
+  "electronic_converged": true,
+  "OUTCAR_sha256": "01dc6269110cf14d80943ed2636870c78ae98d86be7a3a223dcd660dc66a0a1a",
+  "INCAR": {
+    "ALGO": "Normal",
+    "EDIFF": 1e-05,
+    "EDIFFG": -0.05,
+    "ENCUT": 520.0,
+    "IBRION": -1,
+    "ISIF": 3,
+    "ISMEAR": 0,
+    "ISPIN": 2,
+    "ISTART": 0,
+    "LASPH": true,
+    "LCHARG": false,
+    "LMAXMIX": 6,
+    "LORBIT": 11,
+    "LREAL": "Auto",
+    "LWAVE": false,
+    "MAGMOM": [
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0
+    ],
+    "NELM": 100,
+    "NPAR": 4,
+    "NSW": 0,
+    "PREC": "Accurate",
+    "SIGMA": 0.05,
+    "@module": "pymatgen.io.vasp.inputs",
+    "@class": "Incar"
+  },
+  "KPOINTS": {
+    "@module": "pymatgen.io.vasp.inputs",
+    "@class": "Kpoints",
+    "comment": "pymatgen with grid density = 1207 / number of atoms",
+    "nkpoints": 0,
+    "generation_style": "Monkhorst",
+    "kpoints": [
+      [
+        4,
+        4,
+        4
+      ]
+    ],
+    "usershift": [
+      0,
+      0,
+      0
+    ],
+    "kpts_weights": null,
+    "coord_type": null,
+    "labels": null,
+    "tet_number": 0,
+    "tet_weight": 0,
+    "tet_connections": null
+  },
+  "potcar_sha256": "0c2e3ee4a9841fd8fd0627bf0c537f494c5d286181c97f3e2341c8433b06153c",
+  "exported_natoms": 12,
+  "cell_energy_scale_factor": 1,
+  "exported_energy_eV": -73.03496524,
+  "structure_source": "nm49_relax_20261218_mp/cases/009/relax_01",
+  "magmom_source": "nm49_relax_20261218_mp/cases/009/relax_01"
+}

@@ -1,0 +1,453 @@
+{
+  "global_index": 239,
+  "material": "benchmark_239",
+  "formula": "TaSi2",
+  "structure_label": "nm49_common_cell",
+  "spin_label": "NM",
+  "source_frame": 57,
+  "input_ionic_step": 0,
+  "natoms": 18,
+  "mp_id": "mp-517",
+  "parent_state_id": 57,
+  "parent_structure_id": 57,
+  "source_state_structure_id": 57,
+  "sample_role": "nm49_relax",
+  "parent_magnetic_order": "NM",
+  "vasp_exit": 0,
+  "success": true,
+  "converged_electronic": true,
+  "converged_ionic": true,
+  "pymatgen_converged_ionic": true,
+  "normal_termination": true,
+  "ionic_steps": 4,
+  "last_electronic_steps": 4,
+  "reached_nsw_limit": false,
+  "energy_eV": -144.85460165,
+  "final_structure": {
+    "@module": "pymatgen.core.structure",
+    "@class": "Structure",
+    "charge": 0.0,
+    "lattice": {
+      "matrix": [
+        [
+          4.808787,
+          -8.34140801,
+          0.0
+        ],
+        [
+          2.40973893,
+          4.17379019,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          6.58539843
+        ]
+      ],
+      "pbc": [
+        true,
+        true,
+        true
+      ],
+      "a": 9.628266718400626,
+      "b": 4.819477799606279,
+      "c": 6.58539843,
+      "alpha": 90.0,
+      "beta": 90.0,
+      "gamma": 120.03672964985378,
+      "volume": 264.5452251560601
+    },
+    "properties": {},
+    "sites": [
+      {
+        "species": [
+          {
+            "element": "Ta",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.0,
+          0.5,
+          0.166667
+        ],
+        "properties": {},
+        "label": "Ta",
+        "xyz": [
+          1.204869465,
+          2.086895095,
+          1.09756860013281
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Ta",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.5,
+          0.5,
+          0.166667
+        ],
+        "properties": {},
+        "label": "Ta",
+        "xyz": [
+          3.609262965,
+          -2.08380891,
+          1.09756860013281
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Ta",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.25,
+          0.5,
+          0.83323556
+        ],
+        "properties": {},
+        "label": "Ta",
+        "xyz": [
+          2.407066215,
+          0.001543092499999954,
+          5.4871881486441705
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Ta",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.75,
+          0.5,
+          0.83323556
+        ],
+        "properties": {},
+        "label": "Ta",
+        "xyz": [
+          4.811459715,
+          -4.1691609125,
+          5.4871881486441705
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Ta",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.25,
+          0.0,
+          0.50009744
+        ],
+        "properties": {},
+        "label": "Ta",
+        "xyz": [
+          1.20219675,
+          -2.0853520025,
+          3.293340896223019
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Ta",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.75,
+          0.0,
+          0.50009744
+        ],
+        "properties": {},
+        "label": "Ta",
+        "xyz": [
+          3.60659025,
+          -6.2560560075,
+          3.293340896223019
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Si",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.42036263,
+          0.68254622,
+          0.50010206
+        ],
+        "properties": {},
+        "label": "Si",
+        "xyz": [
+          3.6661925482881546,
+          -0.6576114917290846,
+          3.293371320763766
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Si",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.92036263,
+          0.68254622,
+          0.50010206
+        ],
+        "properties": {},
+        "label": "Si",
+        "xyz": [
+          6.0705860482881535,
+          -4.828315496729084,
+          3.293371320763766
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Si",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.07963737,
+          0.84181996,
+          0.83323094
+        ],
+        "properties": {},
+        "label": "Si",
+        "xyz": [
+          2.411525479233233,
+          2.849292094780859,
+          5.487157724103424
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Si",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.57963737,
+          0.84181996,
+          0.83323094
+        ],
+        "properties": {},
+        "label": "Si",
+        "xyz": [
+          4.815918979233233,
+          -1.3214119102191417,
+          5.487157724103424
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Si",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.34191838,
+          0.84191788,
+          0.166667
+        ],
+        "properties": {},
+        "label": "Si",
+        "xyz": [
+          3.6730149521041286,
+          0.6619078746313732,
+          1.09756860013281
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Si",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.84191838,
+          0.84191788,
+          0.166667
+        ],
+        "properties": {},
+        "label": "Si",
+        "xyz": [
+          6.077408452104128,
+          -3.508796130368627,
+          1.09756860013281
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Si",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.07963737,
+          0.31745378,
+          0.50010206
+        ],
+        "properties": {},
+        "label": "Si",
+        "xyz": [
+          1.1479398817118454,
+          0.6606976767290845,
+          3.293371320763766
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Si",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.57963737,
+          0.31745378,
+          0.50010206
+        ],
+        "properties": {},
+        "label": "Si",
+        "xyz": [
+          3.552333381711845,
+          -3.510006328270916,
+          3.293371320763766
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Si",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.42036263,
+          0.15818004,
+          0.83323094
+        ],
+        "properties": {},
+        "label": "Si",
+        "xyz": [
+          2.402606950766767,
+          -2.846205909780859,
+          5.487157724103424
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Si",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.92036263,
+          0.15818004,
+          0.83323094
+        ],
+        "properties": {},
+        "label": "Si",
+        "xyz": [
+          4.8070004507667665,
+          -7.016909914780858,
+          5.487157724103424
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Si",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.15808162,
+          0.15808212,
+          0.166667
+        ],
+        "properties": {},
+        "label": "Si",
+        "xyz": [
+          1.1411174778958715,
+          -0.6588216896313736,
+          1.09756860013281
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Si",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.65808162,
+          0.15808212,
+          0.166667
+        ],
+        "properties": {},
+        "label": "Si",
+        "xyz": [
+          3.5455109778958716,
+          -4.829525694631373,
+          1.09756860013281
+        ]
+      }
+    ]
+  },
+  "final_magmom_poscar_order": [
+    0.0,
+    0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "energy_source": "static49/015_TaSi2/state_000_NM",
+  "energy_reference": "NM_static_reference",
+  "label_sources": {
+    "structure": "nm49_relax_20261218_mp/cases/057/relax_01",
+    "magmom": "nm49_relax_20261218_mp/cases/057/relax_01",
+    "energy": "static49/015_TaSi2/state_000_NM"
+  },
+  "exported_record_is_single_calculation": false
+}

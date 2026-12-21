@@ -1,0 +1,27 @@
+{
+  "index": 271,
+  "formula": "InAs",
+  "phase": "zinc blende",
+  "species": [
+    "In",
+    "In",
+    "As",
+    "As"
+  ],
+  "experimental_magmoms": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "magndata_id": null,
+  "doi": null,
+  "reference": "https://www.researchgate.net/publication/252178115_Notizen_Das_Temperaturverhalten_der_magnetischen_Suszeptibilitat_von_InAs_und_InSb",
+  "source": "mp-20305",
+  "notes": "Temperature-dependent diamagnetism in n-type specimens with a carrier contribution",
+  "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+  "references": [
+    "https://www.researchgate.net/publication/252178115_Notizen_Das_Temperaturverhalten_der_magnetischen_Suszeptibilitat_von_InAs_und_InSb"
+  ],
+  "max_canting_deg": null
+}

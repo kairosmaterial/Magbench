@@ -1,0 +1,43 @@
+{
+  "index": 227,
+  "formula": "FeS2",
+  "phase": "pyrite",
+  "species": [
+    "Fe",
+    "Fe",
+    "Fe",
+    "Fe",
+    "S",
+    "S",
+    "S",
+    "S",
+    "S",
+    "S",
+    "S",
+    "S"
+  ],
+  "experimental_magmoms": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "magndata_id": null,
+  "doi": null,
+  "reference": "https://www.sciencedirect.com/science/article/pii/0038109877904227",
+  "source": "mp-226",
+  "notes": "Pyrite single crystals at 4.2–620 K with diamagnetic and Van Vleck terms after exclusion of magnetic impurities",
+  "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+  "references": [
+    "https://www.sciencedirect.com/science/article/pii/0038109877904227"
+  ],
+  "max_canting_deg": null
+}

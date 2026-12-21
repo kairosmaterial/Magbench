@@ -15,6 +15,7 @@ from leaderboard.cards import read
 def checkout(tmp_path):
     for name in ('models','datasets','tests','site/assets'):
         shutil.copytree(ROOT/name,tmp_path/name,ignore=shutil.ignore_patterns('__pycache__'))
+    (tmp_path/'preview240').symlink_to(ROOT/'preview240', target_is_directory=True)
     shutil.copy(ROOT/'benchmark.json',tmp_path/'benchmark.json')
     return tmp_path
 

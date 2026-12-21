@@ -1,0 +1,27 @@
+{
+  "index": 270,
+  "formula": "InSb",
+  "phase": "zinc blende",
+  "species": [
+    "In",
+    "In",
+    "Sb",
+    "Sb"
+  ],
+  "experimental_magmoms": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "magndata_id": null,
+  "doi": "10.1103/PhysRev.99.487",
+  "reference": "https://doi.org/10.1103/PhysRev.99.487",
+  "source": "mp-20012",
+  "notes": "Faraday measurements of n- and p-type specimens at 65–650 K. Carrier concentration affects susceptibility",
+  "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+  "references": [
+    "https://doi.org/10.1103/PhysRev.99.487"
+  ],
+  "max_canting_deg": null
+}

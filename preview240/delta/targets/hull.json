@@ -1,0 +1,2649 @@
+{
+  "001": {
+    "name": "AlFe2B2",
+    "natoms": 5,
+    "composition": {
+      "Al": 1,
+      "Fe": 2,
+      "B": 2
+    },
+    "reference_energy_eV": -36.05318623,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -7.210063551999999,
+    "reference_energy_above_hull_eV_atom": -0.0005736940000007351,
+    "source": "001_AlFe2B2"
+  },
+  "002": {
+    "name": "AlCr2",
+    "natoms": 6,
+    "composition": {
+      "Al": 2,
+      "Cr": 4
+    },
+    "reference_energy_eV": -46.94699662,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -7.806657390000001,
+    "reference_energy_above_hull_eV_atom": -0.017842046666666,
+    "source": "002_AlCr2"
+  },
+  "004": {
+    "name": "BaCr2As2",
+    "natoms": 5,
+    "composition": {
+      "Ba": 1,
+      "Cr": 2,
+      "As": 2
+    },
+    "reference_energy_eV": -33.07815078,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -6.580593439666664,
+    "reference_energy_above_hull_eV_atom": -0.035036716333335605,
+    "source": "004_BaCr2As2"
+  },
+  "005": {
+    "name": "BaFe2As2",
+    "natoms": 10,
+    "composition": {
+      "Ba": 2,
+      "Fe": 4,
+      "As": 4
+    },
+    "reference_energy_eV": -61.98420932,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -6.199312619,
+    "reference_energy_above_hull_eV_atom": 0.0008916870000001964,
+    "source": "005_BaFe2As2"
+  },
+  "006": {
+    "name": "BaMn2As2",
+    "natoms": 5,
+    "composition": {
+      "Ba": 1,
+      "Mn": 2,
+      "As": 2
+    },
+    "reference_energy_eV": -32.90504534,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -6.581506482,
+    "reference_energy_above_hull_eV_atom": 0.0004974139999998073,
+    "source": "006_BaMn2As2"
+  },
+  "007": {
+    "name": "BaMn2Bi2",
+    "natoms": 5,
+    "composition": {
+      "Ba": 1,
+      "Mn": 2,
+      "Bi": 2
+    },
+    "reference_energy_eV": -29.01226863,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -5.982878511494255,
+    "reference_energy_above_hull_eV_atom": 0.1804247854942549,
+    "source": "007_BaMn2Bi2"
+  },
+  "008": {
+    "name": "BaMn2Ge2",
+    "natoms": 5,
+    "composition": {
+      "Ba": 1,
+      "Mn": 2,
+      "Ge": 2
+    },
+    "reference_energy_eV": -30.89130871,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -6.228626056500001,
+    "reference_energy_above_hull_eV_atom": 0.05036431450000123,
+    "source": "008_BaMn2Ge2"
+  },
+  "009": {
+    "name": "BaMn2P2",
+    "natoms": 5,
+    "composition": {
+      "Ba": 1,
+      "Mn": 2,
+      "P": 2
+    },
+    "reference_energy_eV": -34.95604328,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -6.975920726,
+    "reference_energy_above_hull_eV_atom": -0.015287930000000394,
+    "source": "009_BaMn2P2"
+  },
+  "010": {
+    "name": "BaMn2Sb2",
+    "natoms": 5,
+    "composition": {
+      "Ba": 1,
+      "Mn": 2,
+      "Sb": 2
+    },
+    "reference_energy_eV": -30.57392199,
+    "mp2020_correction_eV": -0.384,
+    "mp_hull_energy_per_atom_eV": -6.20976984349425,
+    "reference_energy_above_hull_eV_atom": 0.018185445494250274,
+    "source": "010_BaMn2Sb2"
+  },
+  "011": {
+    "name": "Ba2NiWO6",
+    "natoms": 20,
+    "composition": {
+      "Ba": 4,
+      "Ni": 2,
+      "W": 2,
+      "O": 12
+    },
+    "reference_energy_eV": -133.60002501,
+    "mp2020_correction_eV": -22.201999999999998,
+    "mp_hull_energy_per_atom_eV": -7.7900572445,
+    "reference_energy_above_hull_eV_atom": -4.4005999999541245e-05,
+    "source": "011_Ba2NiWO6"
+  },
+  "013": {
+    "name": "BaMnO3",
+    "natoms": 30,
+    "composition": {
+      "Ba": 6,
+      "Mn": 6,
+      "O": 18
+    },
+    "reference_energy_eV": -207.63965808,
+    "mp2020_correction_eV": -22.374000000000002,
+    "mp_hull_energy_per_atom_eV": -7.667293149,
+    "reference_energy_above_hull_eV_atom": 0.00017121299999978135,
+    "source": "013_BaMnO3"
+  },
+  "014": {
+    "name": "BaNa2V2CoO8",
+    "natoms": 14,
+    "composition": {
+      "Ba": 1,
+      "Na": 2,
+      "V": 2,
+      "Co": 1,
+      "O": 8
+    },
+    "reference_energy_eV": -91.9589915,
+    "mp2020_correction_eV": -10.534,
+    "mp_hull_energy_per_atom_eV": -7.3710512263392935,
+    "reference_energy_above_hull_eV_atom": 0.050123262053578976,
+    "source": "014_BaNa2V2CoO8"
+  },
+  "015": {
+    "name": "BaNi2As2O8",
+    "natoms": 26,
+    "composition": {
+      "Ba": 2,
+      "Ni": 4,
+      "As": 4,
+      "O": 16
+    },
+    "reference_energy_eV": -154.42182557,
+    "mp2020_correction_eV": -21.156,
+    "mp_hull_energy_per_atom_eV": -6.753878371538462,
+    "reference_energy_above_hull_eV_atom": 0.000885080384614767,
+    "source": "015_BaNi2As2O8"
+  },
+  "016": {
+    "name": "BaNi2P2O8",
+    "natoms": 13,
+    "composition": {
+      "Ba": 1,
+      "Ni": 2,
+      "P": 2,
+      "O": 8
+    },
+    "reference_energy_eV": -86.30024875,
+    "mp2020_correction_eV": -10.578,
+    "mp_hull_energy_per_atom_eV": -7.452354458461539,
+    "reference_energy_above_hull_eV_atom": 0.00018147769230836275,
+    "source": "016_BaNi2P2O8"
+  },
+  "017": {
+    "name": "CaCo2P2",
+    "natoms": 10,
+    "composition": {
+      "Ca": 2,
+      "Co": 4,
+      "P": 4
+    },
+    "reference_energy_eV": -62.58762495,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -6.2642033779999995,
+    "reference_energy_above_hull_eV_atom": 0.005440882999999452,
+    "source": "017_CaCo2P2"
+  },
+  "018": {
+    "name": "CaFe2As2",
+    "natoms": 10,
+    "composition": {
+      "Ca": 2,
+      "Fe": 4,
+      "As": 4
+    },
+    "reference_energy_eV": -61.86511384,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -6.187521512,
+    "reference_energy_above_hull_eV_atom": 0.001010127999999888,
+    "source": "018_CaFe2As2"
+  },
+  "019": {
+    "name": "CaMn2Ge2",
+    "natoms": 5,
+    "composition": {
+      "Ca": 1,
+      "Mn": 2,
+      "Ge": 2
+    },
+    "reference_energy_eV": -31.34213942,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -6.253523512,
+    "reference_energy_above_hull_eV_atom": -0.014904371999999277,
+    "source": "019_CaMn2Ge2"
+  },
+  "021": {
+    "name": "Ca2FeOsO6",
+    "natoms": 20,
+    "composition": {
+      "Ca": 4,
+      "Fe": 2,
+      "Os": 2,
+      "O": 12
+    },
+    "reference_energy_eV": -141.25023368,
+    "mp2020_correction_eV": -12.756,
+    "mp_hull_energy_per_atom_eV": -7.675346040375002,
+    "reference_energy_above_hull_eV_atom": -0.024965643624998535,
+    "source": "021_Ca2FeOsO6"
+  },
+  "022": {
+    "name": "Ca3Ru2O7",
+    "natoms": 48,
+    "composition": {
+      "Ca": 12,
+      "Ru": 8,
+      "O": 28
+    },
+    "reference_energy_eV": -332.94224073,
+    "mp2020_correction_eV": -19.236,
+    "mp_hull_energy_per_atom_eV": -7.340021390416667,
+    "reference_energy_above_hull_eV_atom": 0.0029747085416680363,
+    "source": "022_Ca3Ru2O7"
+  },
+  "023": {
+    "name": "CaMnBi2",
+    "natoms": 8,
+    "composition": {
+      "Ca": 2,
+      "Mn": 2,
+      "Bi": 4
+    },
+    "reference_energy_eV": -40.09914062,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -5.137030754267242,
+    "reference_energy_above_hull_eV_atom": 0.12463817676724176,
+    "source": "023_CaMnBi2"
+  },
+  "024": {
+    "name": "CaMnGe",
+    "natoms": 6,
+    "composition": {
+      "Ca": 2,
+      "Mn": 2,
+      "Ge": 2
+    },
+    "reference_energy_eV": -34.13423069,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -5.704476927356323,
+    "reference_energy_above_hull_eV_atom": 0.015438479022988894,
+    "source": "024_CaMnGe"
+  },
+  "025": {
+    "name": "CaMnSi",
+    "natoms": 6,
+    "composition": {
+      "Ca": 2,
+      "Mn": 2,
+      "Si": 2
+    },
+    "reference_energy_eV": -35.4922708,
+    "mp2020_correction_eV": 0.142,
+    "mp_hull_energy_per_atom_eV": -5.930229480277777,
+    "reference_energy_above_hull_eV_atom": 0.0385176802777778,
+    "source": "025_CaMnSi"
+  },
+  "027": {
+    "name": "CoRh2O4",
+    "natoms": 14,
+    "composition": {
+      "Co": 2,
+      "Rh": 4,
+      "O": 8
+    },
+    "reference_energy_eV": -90.83606318,
+    "mp2020_correction_eV": -8.772,
+    "mp_hull_energy_per_atom_eV": -7.114914164285711,
+    "reference_energy_above_hull_eV_atom": 5.25085714251361e-05,
+    "source": "027_CoRh2O4"
+  },
+  "028": {
+    "name": "Co3O4",
+    "natoms": 14,
+    "composition": {
+      "Co": 6,
+      "O": 8
+    },
+    "reference_energy_eV": -86.1114153,
+    "mp2020_correction_eV": -15.324,
+    "mp_hull_energy_per_atom_eV": -7.174923107142857,
+    "reference_energy_above_hull_eV_atom": -0.07046370000000035,
+    "source": "028_Co3O4"
+  },
+  "029": {
+    "name": "CoBiO3",
+    "natoms": 10,
+    "composition": {
+      "Co": 2,
+      "Bi": 2,
+      "O": 6
+    },
+    "reference_energy_eV": -58.92398936,
+    "mp2020_correction_eV": -7.398,
+    "mp_hull_energy_per_atom_eV": -6.632379521999999,
+    "reference_energy_above_hull_eV_atom": 0.0001805859999990389,
+    "source": "029_CoBiO3"
+  },
+  "030": {
+    "name": "CoBr2",
+    "natoms": 6,
+    "composition": {
+      "Co": 2,
+      "Br": 4
+    },
+    "reference_energy_eV": -22.68437666,
+    "mp2020_correction_eV": -2.136,
+    "mp_hull_energy_per_atom_eV": -4.136869076666667,
+    "reference_energy_above_hull_eV_atom": 0.00013963333333322225,
+    "source": "030_CoBr2"
+  },
+  "031": {
+    "name": "CoCl2",
+    "natoms": 6,
+    "composition": {
+      "Co": 2,
+      "Cl": 4
+    },
+    "reference_energy_eV": -25.05468973,
+    "mp2020_correction_eV": -2.456,
+    "mp_hull_energy_per_atom_eV": -4.583594406666667,
+    "reference_energy_above_hull_eV_atom": -0.0015205483333327052,
+    "source": "031_CoCl2"
+  },
+  "032": {
+    "name": "CoF2",
+    "natoms": 6,
+    "composition": {
+      "Co": 2,
+      "F": 4
+    },
+    "reference_energy_eV": -30.84838646,
+    "mp2020_correction_eV": -5.124,
+    "mp_hull_energy_per_atom_eV": -5.99539223,
+    "reference_energy_above_hull_eV_atom": -5.5133333338730495e-06,
+    "source": "032_CoF2"
+  },
+  "033": {
+    "name": "CoO",
+    "natoms": 4,
+    "composition": {
+      "Co": 2,
+      "O": 2
+    },
+    "reference_energy_eV": -24.41522573,
+    "mp2020_correction_eV": -4.65,
+    "mp_hull_energy_per_atom_eV": -7.312520008750001,
+    "reference_energy_above_hull_eV_atom": 0.04621357625000044,
+    "source": "033_CoO"
+  },
+  "034": {
+    "name": "CoPS3",
+    "natoms": 20,
+    "composition": {
+      "Co": 4,
+      "P": 4,
+      "S": 12
+    },
+    "reference_energy_eV": -103.66072515,
+    "mp2020_correction_eV": -6.036,
+    "mp_hull_energy_per_atom_eV": -5.616489441357143,
+    "reference_energy_above_hull_eV_atom": 0.13165318385714286,
+    "source": "034_CoPS3"
+  },
+  "035": {
+    "name": "Cr2As",
+    "natoms": 12,
+    "composition": {
+      "Cr": 8,
+      "As": 4
+    },
+    "reference_energy_eV": -96.61919119,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -8.106866925,
+    "reference_energy_above_hull_eV_atom": 0.05526765916666676,
+    "source": "035_Cr2As"
+  },
+  "036": {
+    "name": "Cr2FeS4",
+    "natoms": 14,
+    "composition": {
+      "Cr": 4,
+      "Fe": 2,
+      "S": 8
+    },
+    "reference_energy_eV": -97.33971488,
+    "mp2020_correction_eV": -4.024,
+    "mp_hull_energy_per_atom_eV": -7.258210945714284,
+    "reference_energy_above_hull_eV_atom": 0.017945597142855263,
+    "source": "036_Cr2FeS4"
+  },
+  "037": {
+    "name": "Cr2MoO6",
+    "natoms": 18,
+    "composition": {
+      "Cr": 4,
+      "Mo": 2,
+      "O": 12
+    },
+    "reference_energy_eV": -136.07655714,
+    "mp2020_correction_eV": -22.644000000000002,
+    "mp_hull_energy_per_atom_eV": -8.843570715370372,
+    "reference_energy_above_hull_eV_atom": 0.02576198537037122,
+    "source": "037_Cr2MoO6"
+  },
+  "038": {
+    "name": "Cr2O3",
+    "natoms": 10,
+    "composition": {
+      "Cr": 4,
+      "O": 6
+    },
+    "reference_energy_eV": -79.84671364,
+    "mp2020_correction_eV": -12.118,
+    "mp_hull_energy_per_atom_eV": -9.19658336,
+    "reference_energy_above_hull_eV_atom": 0.00011199599999933696,
+    "source": "038_Cr2O3"
+  },
+  "039": {
+    "name": "Cr2TeO6",
+    "natoms": 18,
+    "composition": {
+      "Cr": 4,
+      "Te": 2,
+      "O": 12
+    },
+    "reference_energy_eV": -124.43575804,
+    "mp2020_correction_eV": -16.240000000000002,
+    "mp_hull_energy_per_atom_eV": -7.815362011666666,
+    "reference_energy_above_hull_eV_atom": 4.212055555452565e-05,
+    "source": "039_Cr2TeO6"
+  },
+  "040": {
+    "name": "Cr2WO6",
+    "natoms": 18,
+    "composition": {
+      "Cr": 4,
+      "W": 2,
+      "O": 12
+    },
+    "reference_energy_eV": -140.28144329,
+    "mp2020_correction_eV": -25.116,
+    "mp_hull_energy_per_atom_eV": -9.188791489444428,
+    "reference_energy_above_hull_eV_atom": 4.4639999982720724e-05,
+    "source": "040_Cr2WO6"
+  },
+  "041": {
+    "name": "CrBr3",
+    "natoms": 8,
+    "composition": {
+      "Cr": 2,
+      "Br": 6
+    },
+    "reference_energy_eV": -35.65227749,
+    "mp2020_correction_eV": -3.204,
+    "mp_hull_energy_per_atom_eV": -4.85837588875,
+    "reference_energy_above_hull_eV_atom": 0.0013412024999999161,
+    "source": "041_CrBr3"
+  },
+  "042": {
+    "name": "CrCl2",
+    "natoms": 12,
+    "composition": {
+      "Cr": 4,
+      "Cl": 8
+    },
+    "reference_energy_eV": -64.74609351,
+    "mp2020_correction_eV": -4.912,
+    "mp_hull_energy_per_atom_eV": -5.867097786666666,
+    "reference_energy_above_hull_eV_atom": 0.06225666083333259,
+    "source": "042_CrCl2"
+  },
+  "043": {
+    "name": "CrCl3",
+    "natoms": 16,
+    "composition": {
+      "Cr": 4,
+      "Cl": 12
+    },
+    "reference_energy_eV": -78.91932025,
+    "mp2020_correction_eV": -7.368,
+    "mp_hull_energy_per_atom_eV": -5.393854076249999,
+    "reference_energy_above_hull_eV_atom": 0.0008965606249997649,
+    "source": "043_CrCl3"
+  },
+  "044": {
+    "name": "CrI3",
+    "natoms": 24,
+    "composition": {
+      "Cr": 6,
+      "I": 18
+    },
+    "reference_energy_eV": -95.88074238,
+    "mp2020_correction_eV": -6.822,
+    "mp_hull_energy_per_atom_eV": -4.279313184583334,
+    "reference_energy_above_hull_eV_atom": 3.22520833337947e-05,
+    "source": "044_CrI3"
+  },
+  "045": {
+    "name": "CrInO3",
+    "natoms": 20,
+    "composition": {
+      "Cr": 4,
+      "In": 4,
+      "O": 12
+    },
+    "reference_energy_eV": -135.36569627,
+    "mp2020_correction_eV": -16.240000000000002,
+    "mp_hull_energy_per_atom_eV": -7.631548424,
+    "reference_energy_above_hull_eV_atom": 0.0512636104999995,
+    "source": "045_CrInO3"
+  },
+  "046": {
+    "name": "CrN",
+    "natoms": 8,
+    "composition": {
+      "Cr": 4,
+      "N": 4
+    },
+    "reference_energy_eV": -75.86500122,
+    "mp2020_correction_eV": -1.444,
+    "mp_hull_energy_per_atom_eV": -9.686307915,
+    "reference_energy_above_hull_eV_atom": 0.022682762500000564,
+    "source": "046_CrN"
+  },
+  "047": {
+    "name": "CrPS4",
+    "natoms": 24,
+    "composition": {
+      "Cr": 4,
+      "P": 4,
+      "S": 16
+    },
+    "reference_energy_eV": -136.84976596,
+    "mp2020_correction_eV": -8.048,
+    "mp_hull_energy_per_atom_eV": -5.986895140958334,
+    "reference_energy_above_hull_eV_atom": -0.05051177404166651,
+    "source": "047_CrPS4"
+  },
+  "048": {
+    "name": "CrSBr",
+    "natoms": 12,
+    "composition": {
+      "Cr": 4,
+      "S": 4,
+      "Br": 4
+    },
+    "reference_energy_eV": -70.90618255,
+    "mp2020_correction_eV": -4.148,
+    "mp_hull_energy_per_atom_eV": -6.256391456666666,
+    "reference_energy_above_hull_eV_atom": 0.0018762441666666518,
+    "source": "048_CrSBr"
+  },
+  "049": {
+    "name": "CrSb",
+    "natoms": 4,
+    "composition": {
+      "Cr": 2,
+      "Sb": 2
+    },
+    "reference_energy_eV": -27.40423605,
+    "mp2020_correction_eV": -0.384,
+    "mp_hull_energy_per_atom_eV": -6.91702991125,
+    "reference_energy_above_hull_eV_atom": -0.030029101250000245,
+    "source": "049_CrSb"
+  },
+  "050": {
+    "name": "CrSbS3",
+    "natoms": 20,
+    "composition": {
+      "Cr": 4,
+      "Sb": 4,
+      "S": 12
+    },
+    "reference_energy_eV": -114.52702088,
+    "mp2020_correction_eV": -6.036,
+    "mp_hull_energy_per_atom_eV": -6.024536980499998,
+    "reference_energy_above_hull_eV_atom": -0.0036140635000014854,
+    "source": "050_CrSbS3"
+  },
+  "051": {
+    "name": "CrSbSe3",
+    "natoms": 20,
+    "composition": {
+      "Cr": 4,
+      "Sb": 4,
+      "Se": 12
+    },
+    "reference_energy_eV": -105.28554353,
+    "mp2020_correction_eV": -5.664,
+    "mp_hull_energy_per_atom_eV": -5.540308448999997,
+    "reference_energy_above_hull_eV_atom": -0.007168727500003413,
+    "source": "051_CrSbSe3"
+  },
+  "054": {
+    "name": "CsMnBi",
+    "natoms": 12,
+    "composition": {
+      "Cs": 4,
+      "Mn": 4,
+      "Bi": 4
+    },
+    "reference_energy_eV": -56.47208164,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -4.891431438606322,
+    "reference_energy_above_hull_eV_atom": 0.18542463527298825,
+    "source": "054_CsMnBi"
+  },
+  "055": {
+    "name": "CsMnP",
+    "natoms": 12,
+    "composition": {
+      "Cs": 4,
+      "Mn": 4,
+      "P": 4
+    },
+    "reference_energy_eV": -66.91834548,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -5.5677934023563225,
+    "reference_energy_above_hull_eV_atom": -0.008735387643677761,
+    "source": "055_CsMnP"
+  },
+  "056": {
+    "name": "CsNiF3",
+    "natoms": 20,
+    "composition": {
+      "Cs": 4,
+      "Ni": 4,
+      "F": 12
+    },
+    "reference_energy_eV": -86.10030088,
+    "mp2020_correction_eV": -15.708,
+    "mp_hull_energy_per_atom_eV": -5.090860698999996,
+    "reference_energy_above_hull_eV_atom": 0.0004456549999956039,
+    "source": "056_CsNiF3"
+  },
+  "057": {
+    "name": "CuBi2O4",
+    "natoms": 28,
+    "composition": {
+      "Cu": 4,
+      "Bi": 8,
+      "O": 16
+    },
+    "reference_energy_eV": -156.43492465,
+    "mp2020_correction_eV": -10.992,
+    "mp_hull_energy_per_atom_eV": -5.975891303928571,
+    "reference_energy_above_hull_eV_atom": -0.003641719285714551,
+    "source": "057_CuBi2O4"
+  },
+  "059": {
+    "name": "CuO",
+    "natoms": 16,
+    "composition": {
+      "Cu": 8,
+      "O": 8
+    },
+    "reference_energy_eV": -81.96264334,
+    "mp2020_correction_eV": -5.496,
+    "mp_hull_energy_per_atom_eV": -5.466378779999999,
+    "reference_energy_above_hull_eV_atom": 0.00021357124999976662,
+    "source": "059_CuO"
+  },
+  "060": {
+    "name": "EuO",
+    "natoms": 2,
+    "composition": {
+      "Eu": 1,
+      "O": 1
+    },
+    "reference_energy_eV": -20.79588701,
+    "mp2020_correction_eV": -0.687,
+    "mp_hull_energy_per_atom_eV": -10.741459005000001,
+    "reference_energy_above_hull_eV_atom": 1.5499999999946112e-05,
+    "source": "060_EuO"
+  },
+  "061": {
+    "name": "EuS",
+    "natoms": 2,
+    "composition": {
+      "Eu": 1,
+      "S": 1
+    },
+    "reference_energy_eV": -18.70945701,
+    "mp2020_correction_eV": -0.503,
+    "mp_hull_energy_per_atom_eV": -9.60418223,
+    "reference_energy_above_hull_eV_atom": -0.0020462750000014296,
+    "source": "061_EuS"
+  },
+  "062": {
+    "name": "Fe2As",
+    "natoms": 12,
+    "composition": {
+      "Fe": 8,
+      "As": 4
+    },
+    "reference_energy_eV": -87.25409302,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -7.335193118333334,
+    "reference_energy_above_hull_eV_atom": 0.0640187000000001,
+    "source": "062_Fe2As"
+  },
+  "064": {
+    "name": "Fe2O3",
+    "natoms": 10,
+    "composition": {
+      "Fe": 4,
+      "O": 6
+    },
+    "reference_energy_eV": -67.49289601,
+    "mp2020_correction_eV": -13.145999999999999,
+    "mp_hull_energy_per_atom_eV": -8.06387644,
+    "reference_energy_above_hull_eV_atom": -1.316100000003928e-05,
+    "source": "064_Fe2O3"
+  },
+  "065": {
+    "name": "Fe2TeO6",
+    "natoms": 18,
+    "composition": {
+      "Fe": 4,
+      "Te": 2,
+      "O": 12
+    },
+    "reference_energy_eV": -111.77652912,
+    "mp2020_correction_eV": -17.268,
+    "mp_hull_energy_per_atom_eV": -7.16910651,
+    "reference_energy_above_hull_eV_atom": -3.3996666666702424e-05,
+    "source": "065_Fe2TeO6"
+  },
+  "066": {
+    "name": "FeBr2",
+    "natoms": 6,
+    "composition": {
+      "Fe": 2,
+      "Br": 4
+    },
+    "reference_energy_eV": -26.14341811,
+    "mp2020_correction_eV": -2.136,
+    "mp_hull_energy_per_atom_eV": -4.7113056066666665,
+    "reference_energy_above_hull_eV_atom": -0.0019307450000001225,
+    "source": "066_FeBr2"
+  },
+  "067": {
+    "name": "FeCl2",
+    "natoms": 6,
+    "composition": {
+      "Fe": 2,
+      "Cl": 4
+    },
+    "reference_energy_eV": -28.6259335,
+    "mp2020_correction_eV": -2.456,
+    "mp_hull_energy_per_atom_eV": -5.181491009999999,
+    "reference_energy_above_hull_eV_atom": 0.0011687599999996579,
+    "source": "067_FeCl2"
+  },
+  "068": {
+    "name": "FeCuO2",
+    "natoms": 16,
+    "composition": {
+      "Fe": 4,
+      "Cu": 4,
+      "O": 8
+    },
+    "reference_energy_eV": -96.49517867,
+    "mp2020_correction_eV": -14.52,
+    "mp_hull_energy_per_atom_eV": -6.937399098749999,
+    "reference_energy_above_hull_eV_atom": -0.0010495681250004552,
+    "source": "068_FeCuO2"
+  },
+  "069": {
+    "name": "FeCuS2",
+    "natoms": 8,
+    "composition": {
+      "Fe": 2,
+      "Cu": 2,
+      "S": 4
+    },
+    "reference_energy_eV": -44.59530942,
+    "mp2020_correction_eV": -2.012,
+    "mp_hull_energy_per_atom_eV": -5.84661355375,
+    "reference_energy_above_hull_eV_atom": 0.020699876250000138,
+    "source": "069_FeCuS2"
+  },
+  "070": {
+    "name": "FeF2",
+    "natoms": 6,
+    "composition": {
+      "Fe": 2,
+      "F": 4
+    },
+    "reference_energy_eV": -33.77959981,
+    "mp2020_correction_eV": -6.359999999999999,
+    "mp_hull_energy_per_atom_eV": -6.6898166649999995,
+    "reference_energy_above_hull_eV_atom": -0.00011663666666716921,
+    "source": "070_FeF2"
+  },
+  "071": {
+    "name": "FeGe",
+    "natoms": 12,
+    "composition": {
+      "Fe": 6,
+      "Ge": 6
+    },
+    "reference_energy_eV": -80.12715954,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -6.668670063333334,
+    "reference_energy_above_hull_eV_atom": -0.008593231666665702,
+    "source": "071_FeGe"
+  },
+  "072": {
+    "name": "FeGe2",
+    "natoms": 12,
+    "composition": {
+      "Fe": 4,
+      "Ge": 8
+    },
+    "reference_energy_eV": -71.71004425,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -5.986789327222223,
+    "reference_energy_above_hull_eV_atom": 0.010952306388889888,
+    "source": "072_FeGe2"
+  },
+  "073": {
+    "name": "FeHO2",
+    "natoms": 16,
+    "composition": {
+      "Fe": 4,
+      "H": 4,
+      "O": 8
+    },
+    "reference_energy_eV": -97.30917551,
+    "mp2020_correction_eV": -14.52,
+    "mp_hull_energy_per_atom_eV": -6.989396923125,
+    "reference_energy_above_hull_eV_atom": 7.34537499997856e-05,
+    "source": "073_FeHO2"
+  },
+  "074": {
+    "name": "FeI2",
+    "natoms": 12,
+    "composition": {
+      "Fe": 4,
+      "I": 8
+    },
+    "reference_energy_eV": -47.28593132,
+    "mp2020_correction_eV": -3.032,
+    "mp_hull_energy_per_atom_eV": -4.192548873333333,
+    "reference_energy_above_hull_eV_atom": -0.0006120699999998536,
+    "source": "074_FeI2"
+  },
+  "075": {
+    "name": "FePS3",
+    "natoms": 20,
+    "composition": {
+      "Fe": 4,
+      "P": 4,
+      "S": 12
+    },
+    "reference_energy_eV": -110.17308976,
+    "mp2020_correction_eV": -6.036,
+    "mp_hull_energy_per_atom_eV": -5.942654066727272,
+    "reference_energy_above_hull_eV_atom": 0.13219957872727228,
+    "source": "075_FePS3"
+  },
+  "076": {
+    "name": "FePSe3",
+    "natoms": 20,
+    "composition": {
+      "Fe": 4,
+      "P": 4,
+      "Se": 12
+    },
+    "reference_energy_eV": -100.05355329,
+    "mp2020_correction_eV": -5.664,
+    "mp_hull_energy_per_atom_eV": -5.401248696,
+    "reference_energy_above_hull_eV_atom": 0.11537103149999961,
+    "source": "076_FePSe3"
+  },
+  "077": {
+    "name": "FeSn",
+    "natoms": 12,
+    "composition": {
+      "Fe": 6,
+      "Sn": 6
+    },
+    "reference_energy_eV": -74.84927348,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -6.242521465,
+    "reference_energy_above_hull_eV_atom": 0.005082008333333832,
+    "source": "077_FeSn"
+  },
+  "078": {
+    "name": "FeSn2",
+    "natoms": 12,
+    "composition": {
+      "Fe": 4,
+      "Sn": 8
+    },
+    "reference_energy_eV": -65.88638073,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -5.498204928333333,
+    "reference_energy_above_hull_eV_atom": 0.00767320083333356,
+    "source": "078_FeSn2"
+  },
+  "079": {
+    "name": "K2NiF4",
+    "natoms": 14,
+    "composition": {
+      "K": 4,
+      "Ni": 2,
+      "F": 8
+    },
+    "reference_energy_eV": -60.97005917,
+    "mp2020_correction_eV": -8.778,
+    "mp_hull_energy_per_atom_eV": -4.977848970000001,
+    "reference_energy_above_hull_eV_atom": -0.0041552564285707305,
+    "source": "079_K2NiF4"
+  },
+  "080": {
+    "name": "KCoF3",
+    "natoms": 10,
+    "composition": {
+      "K": 2,
+      "Co": 2,
+      "F": 6
+    },
+    "reference_energy_eV": -46.18539456,
+    "mp2020_correction_eV": -6.048,
+    "mp_hull_energy_per_atom_eV": -5.402641870000002,
+    "reference_energy_above_hull_eV_atom": 0.17930241400000213,
+    "source": "080_KCoF3"
+  },
+  "081": {
+    "name": "KCuF3",
+    "natoms": 20,
+    "composition": {
+      "K": 4,
+      "Cu": 4,
+      "F": 12
+    },
+    "reference_energy_eV": -85.68052275,
+    "mp2020_correction_eV": -5.5440000000000005,
+    "mp_hull_energy_per_atom_eV": -4.550875799999996,
+    "reference_energy_above_hull_eV_atom": -0.010350337500003803,
+    "source": "081_KCuF3"
+  },
+  "082": {
+    "name": "KFeS2",
+    "natoms": 8,
+    "composition": {
+      "K": 2,
+      "Fe": 2,
+      "S": 4
+    },
+    "reference_energy_eV": -42.44687044,
+    "mp2020_correction_eV": -2.012,
+    "mp_hull_energy_per_atom_eV": -5.469006380535714,
+    "reference_energy_above_hull_eV_atom": -0.08835242446428548,
+    "source": "082_KFeS2"
+  },
+  "083": {
+    "name": "KMnAs",
+    "natoms": 12,
+    "composition": {
+      "K": 4,
+      "Mn": 4,
+      "As": 4
+    },
+    "reference_energy_eV": -64.47719414,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -5.279533327356322,
+    "reference_energy_above_hull_eV_atom": -0.09356618431034391,
+    "source": "083_KMnAs"
+  },
+  "084": {
+    "name": "KMnBi",
+    "natoms": 6,
+    "composition": {
+      "K": 2,
+      "Mn": 2,
+      "Bi": 2
+    },
+    "reference_energy_eV": -28.90506864,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -4.9540658436063225,
+    "reference_energy_above_hull_eV_atom": 0.13655440360632287,
+    "source": "084_KMnBi"
+  },
+  "085": {
+    "name": "KMnF3",
+    "natoms": 20,
+    "composition": {
+      "K": 4,
+      "Mn": 4,
+      "F": 12
+    },
+    "reference_energy_eV": -112.31714505,
+    "mp2020_correction_eV": -12.216000000000001,
+    "mp_hull_energy_per_atom_eV": -6.222718584499994,
+    "reference_energy_above_hull_eV_atom": -0.003938668000006196,
+    "source": "085_KMnF3"
+  },
+  "086": {
+    "name": "KMnP",
+    "natoms": 12,
+    "composition": {
+      "K": 4,
+      "Mn": 4,
+      "P": 4
+    },
+    "reference_energy_eV": -67.99330304,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -5.653814081666667,
+    "reference_energy_above_hull_eV_atom": -0.012294504999999845,
+    "source": "086_KMnP"
+  },
+  "087": {
+    "name": "KMnSb",
+    "natoms": 6,
+    "composition": {
+      "K": 2,
+      "Mn": 2,
+      "Sb": 2
+    },
+    "reference_energy_eV": -30.33022118,
+    "mp2020_correction_eV": -0.384,
+    "mp_hull_energy_per_atom_eV": -5.151828277772989,
+    "reference_energy_above_hull_eV_atom": 0.0327914144396555,
+    "source": "087_KMnSb"
+  },
+  "088": {
+    "name": "KNiF3",
+    "natoms": 10,
+    "composition": {
+      "K": 2,
+      "Ni": 2,
+      "F": 6
+    },
+    "reference_energy_eV": -43.90334693,
+    "mp2020_correction_eV": -7.854,
+    "mp_hull_energy_per_atom_eV": -5.166724965999995,
+    "reference_energy_above_hull_eV_atom": -0.009009727000004908,
+    "source": "088_KNiF3"
+  },
+  "089": {
+    "name": "KV2Se2O",
+    "natoms": 12,
+    "composition": {
+      "K": 2,
+      "V": 4,
+      "Se": 4,
+      "O": 2
+    },
+    "reference_energy_eV": -69.86310968,
+    "mp2020_correction_eV": -10.062,
+    "mp_hull_energy_per_atom_eV": -6.668191792638888,
+    "reference_energy_above_hull_eV_atom": 0.007765985972222111,
+    "source": "089_KV2Se2O"
+  },
+  "090": {
+    "name": "La2CoO4",
+    "natoms": 28,
+    "composition": {
+      "La": 8,
+      "Co": 4,
+      "O": 16
+    },
+    "reference_energy_eV": -215.94933603,
+    "mp2020_correction_eV": -17.544,
+    "mp_hull_energy_per_atom_eV": -8.387378960535713,
+    "reference_energy_above_hull_eV_atom": 0.048331245178570015,
+    "source": "090_La2CoO4"
+  },
+  "091": {
+    "name": "LaCrO3",
+    "natoms": 20,
+    "composition": {
+      "La": 4,
+      "Cr": 4,
+      "O": 12
+    },
+    "reference_energy_eV": -165.41396692,
+    "mp2020_correction_eV": -16.240000000000002,
+    "mp_hull_energy_per_atom_eV": -9.083210862499996,
+    "reference_energy_above_hull_eV_atom": 0.0005125164999952858,
+    "source": "091_LaCrO3"
+  },
+  "093": {
+    "name": "LaMnAsO",
+    "natoms": 8,
+    "composition": {
+      "La": 2,
+      "Mn": 2,
+      "As": 2,
+      "O": 2
+    },
+    "reference_energy_eV": -58.95891763,
+    "mp2020_correction_eV": -4.71,
+    "mp_hull_energy_per_atom_eV": -7.891306835693247,
+    "reference_energy_above_hull_eV_atom": -0.06730786805675315,
+    "source": "093_LaMnAsO"
+  },
+  "094": {
+    "name": "LaMnSbO",
+    "natoms": 8,
+    "composition": {
+      "La": 2,
+      "Mn": 2,
+      "Sb": 2,
+      "O": 2
+    },
+    "reference_energy_eV": -56.68555511,
+    "mp2020_correction_eV": -5.093999999999999,
+    "mp_hull_energy_per_atom_eV": -7.686695862672418,
+    "reference_energy_above_hull_eV_atom": -0.03574852607758228,
+    "source": "094_LaMnSbO"
+  },
+  "096": {
+    "name": "LiMn6Sn6",
+    "natoms": 13,
+    "composition": {
+      "Li": 1,
+      "Mn": 6,
+      "Sn": 6
+    },
+    "reference_energy_eV": -81.5222092,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -6.276167671339522,
+    "reference_energy_above_hull_eV_atom": 0.005228502108751698,
+    "source": "096_LiMn6Sn6"
+  },
+  "098": {
+    "name": "Li2CuW2O8",
+    "natoms": 26,
+    "composition": {
+      "Li": 4,
+      "Cu": 2,
+      "W": 4,
+      "O": 16
+    },
+    "reference_energy_eV": -171.80641044,
+    "mp2020_correction_eV": -28.744,
+    "mp_hull_energy_per_atom_eV": -7.733278853942311,
+    "reference_energy_above_hull_eV_atom": 0.01980152932692647,
+    "source": "098_Li2CuW2O8"
+  },
+  "099": {
+    "name": "Li2CuO2",
+    "natoms": 10,
+    "composition": {
+      "Li": 4,
+      "Cu": 2,
+      "O": 4
+    },
+    "reference_energy_eV": -49.53456004,
+    "mp2020_correction_eV": -2.748,
+    "mp_hull_energy_per_atom_eV": -5.239451647249997,
+    "reference_energy_above_hull_eV_atom": 0.011195643249996223,
+    "source": "099_Li2CuO2"
+  },
+  "101": {
+    "name": "LiCrGe2O6",
+    "natoms": 40,
+    "composition": {
+      "Li": 4,
+      "Cr": 4,
+      "Ge": 8,
+      "O": 24
+    },
+    "reference_energy_eV": -267.06566351,
+    "mp2020_correction_eV": -24.484,
+    "mp_hull_energy_per_atom_eV": -7.288672148249995,
+    "reference_energy_above_hull_eV_atom": -6.943950000337651e-05,
+    "source": "101_LiCrGe2O6"
+  },
+  "102": {
+    "name": "LiCrTe2",
+    "natoms": 8,
+    "composition": {
+      "Li": 2,
+      "Cr": 2,
+      "Te": 4
+    },
+    "reference_energy_eV": -39.92286615,
+    "mp2020_correction_eV": -1.688,
+    "mp_hull_energy_per_atom_eV": -5.1948663965624995,
+    "reference_energy_above_hull_eV_atom": -0.006491872187500469,
+    "source": "102_LiCrTe2"
+  },
+  "103": {
+    "name": "LiFe2F6",
+    "natoms": 18,
+    "composition": {
+      "Li": 2,
+      "Fe": 4,
+      "F": 12
+    },
+    "reference_energy_eV": -94.96903439,
+    "mp2020_correction_eV": -14.568,
+    "mp_hull_energy_per_atom_eV": -6.123767502222222,
+    "reference_energy_above_hull_eV_atom": 0.038376702777777716,
+    "source": "103_LiFe2F6"
+  },
+  "104": {
+    "name": "LiMnAs",
+    "natoms": 12,
+    "composition": {
+      "Li": 4,
+      "Mn": 4,
+      "As": 4
+    },
+    "reference_energy_eV": -68.40072153,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -5.679997149674329,
+    "reference_energy_above_hull_eV_atom": -0.02006297782567046,
+    "source": "104_LiMnAs"
+  },
+  "105": {
+    "name": "LiMnPO4",
+    "natoms": 28,
+    "composition": {
+      "Li": 4,
+      "Mn": 4,
+      "P": 4,
+      "O": 16
+    },
+    "reference_energy_eV": -201.18516824,
+    "mp2020_correction_eV": -17.664,
+    "mp_hull_energy_per_atom_eV": -7.81603669107143,
+    "reference_energy_above_hull_eV_atom": -5.031785712539261e-06,
+    "source": "105_LiMnPO4"
+  },
+  "107": {
+    "name": "Mn2As",
+    "natoms": 12,
+    "composition": {
+      "Mn": 8,
+      "As": 4
+    },
+    "reference_energy_eV": -94.49675205,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -7.841431407356321,
+    "reference_energy_above_hull_eV_atom": -0.033297930143678656,
+    "source": "107_Mn2As"
+  },
+  "108": {
+    "name": "Mn2Au",
+    "natoms": 3,
+    "composition": {
+      "Mn": 2,
+      "Au": 1
+    },
+    "reference_energy_eV": -21.82559676,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -7.254633742701149,
+    "reference_energy_above_hull_eV_atom": -0.020565177298851545,
+    "source": "108_Mn2Au"
+  },
+  "109": {
+    "name": "Mn2Sb",
+    "natoms": 6,
+    "composition": {
+      "Mn": 4,
+      "Sb": 2
+    },
+    "reference_energy_eV": -44.78796436,
+    "mp2020_correction_eV": -0.384,
+    "mp_hull_energy_per_atom_eV": -7.568580259022989,
+    "reference_energy_above_hull_eV_atom": 0.03991953235632284,
+    "source": "109_Mn2Sb"
+  },
+  "110": {
+    "name": "Mn3As2",
+    "natoms": 10,
+    "composition": {
+      "Mn": 6,
+      "As": 4
+    },
+    "reference_energy_eV": -75.54334243,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -7.577314630413793,
+    "reference_energy_above_hull_eV_atom": 0.022980387413793046,
+    "source": "110_Mn3As2"
+  },
+  "112": {
+    "name": "Mn3GaC",
+    "natoms": 10,
+    "composition": {
+      "Mn": 6,
+      "Ga": 2,
+      "C": 2
+    },
+    "reference_energy_eV": -80.69611008,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -8.068692409,
+    "reference_energy_above_hull_eV_atom": -0.0009185989999984656,
+    "source": "112_Mn3GaC"
+  },
+  "115": {
+    "name": "Mn5Ge3",
+    "natoms": 16,
+    "composition": {
+      "Mn": 10,
+      "Ge": 6
+    },
+    "reference_energy_eV": -121.09609732,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -7.5820987225000005,
+    "reference_energy_above_hull_eV_atom": 0.0135926400000006,
+    "source": "115_Mn5Ge3"
+  },
+  "116": {
+    "name": "MnBi",
+    "natoms": 4,
+    "composition": {
+      "Mn": 2,
+      "Bi": 2
+    },
+    "reference_energy_eV": -25.27559946,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -6.501252211034482,
+    "reference_energy_above_hull_eV_atom": 0.1823523460344827,
+    "source": "116_MnBi"
+  },
+  "118": {
+    "name": "MnCoGe",
+    "natoms": 12,
+    "composition": {
+      "Mn": 4,
+      "Co": 4,
+      "Ge": 4
+    },
+    "reference_energy_eV": -86.0096129,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -7.1801658133333355,
+    "reference_energy_above_hull_eV_atom": 0.012698071666669364,
+    "source": "118_MnCoGe"
+  },
+  "120": {
+    "name": "MnF2",
+    "natoms": 6,
+    "composition": {
+      "Mn": 2,
+      "F": 4
+    },
+    "reference_energy_eV": -38.59448238,
+    "mp2020_correction_eV": -5.184,
+    "mp_hull_energy_per_atom_eV": -7.29665524,
+    "reference_energy_above_hull_eV_atom": 0.00024150999999950074,
+    "source": "120_MnF2"
+  },
+  "122": {
+    "name": "MnO",
+    "natoms": 4,
+    "composition": {
+      "Mn": 2,
+      "O": 2
+    },
+    "reference_energy_eV": -31.42684547,
+    "mp2020_correction_eV": -4.71,
+    "mp_hull_energy_per_atom_eV": -9.034207145,
+    "reference_energy_above_hull_eV_atom": -4.222499999428919e-06,
+    "source": "122_MnO"
+  },
+  "123": {
+    "name": "MnPS3",
+    "natoms": 10,
+    "composition": {
+      "Mn": 2,
+      "P": 2,
+      "S": 6
+    },
+    "reference_energy_eV": -58.02595688,
+    "mp2020_correction_eV": -3.018,
+    "mp_hull_energy_per_atom_eV": -6.104991248,
+    "reference_energy_above_hull_eV_atom": 0.0005955599999998284,
+    "source": "123_MnPS3"
+  },
+  "124": {
+    "name": "MnPSe3",
+    "natoms": 10,
+    "composition": {
+      "Mn": 2,
+      "P": 2,
+      "Se": 6
+    },
+    "reference_energy_eV": -52.86401553,
+    "mp2020_correction_eV": -2.832,
+    "mp_hull_energy_per_atom_eV": -5.553324787,
+    "reference_energy_above_hull_eV_atom": -0.01627676599999983,
+    "source": "124_MnPSe3"
+  },
+  "125": {
+    "name": "MnS",
+    "natoms": 4,
+    "composition": {
+      "Mn": 2,
+      "S": 2
+    },
+    "reference_energy_eV": -28.80089779,
+    "mp2020_correction_eV": -1.006,
+    "mp_hull_energy_per_atom_eV": -7.4515336725,
+    "reference_energy_above_hull_eV_atom": -0.0001907750000000874,
+    "source": "125_MnS"
+  },
+  "126": {
+    "name": "MnS2",
+    "natoms": 24,
+    "composition": {
+      "Mn": 8,
+      "S": 16
+    },
+    "reference_energy_eV": -148.0588913,
+    "mp2020_correction_eV": -8.048,
+    "mp_hull_energy_per_atom_eV": -6.70115886,
+    "reference_energy_above_hull_eV_atom": 0.1967050558333332,
+    "source": "126_MnS2"
+  },
+  "128": {
+    "name": "MnWO4",
+    "natoms": 48,
+    "composition": {
+      "Mn": 8,
+      "W": 8,
+      "O": 32
+    },
+    "reference_energy_eV": -370.8506764,
+    "mp2020_correction_eV": -70.832,
+    "mp_hull_energy_per_atom_eV": -9.201901063333324,
+    "reference_energy_above_hull_eV_atom": 0.00017863833332398826,
+    "source": "128_MnWO4"
+  },
+  "129": {
+    "name": "NaMnAs",
+    "natoms": 6,
+    "composition": {
+      "Na": 2,
+      "Mn": 2,
+      "As": 2
+    },
+    "reference_energy_eV": -32.82070673,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -5.352186859859514,
+    "reference_energy_above_hull_eV_atom": -0.11793092847381903,
+    "source": "129_NaMnAs"
+  },
+  "130": {
+    "name": "NaMnBi",
+    "natoms": 6,
+    "composition": {
+      "Na": 2,
+      "Mn": 2,
+      "Bi": 2
+    },
+    "reference_energy_eV": -29.19133257,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -4.986353230689655,
+    "reference_energy_above_hull_eV_atom": 0.12113113568965517,
+    "source": "130_NaMnBi"
+  },
+  "131": {
+    "name": "NaMnP",
+    "natoms": 6,
+    "composition": {
+      "Na": 2,
+      "Mn": 2,
+      "P": 2
+    },
+    "reference_energy_eV": -34.71287057,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -5.754998535185185,
+    "reference_energy_above_hull_eV_atom": -0.030479893148148918,
+    "source": "131_NaMnP"
+  },
+  "132": {
+    "name": "NaMnSb",
+    "natoms": 6,
+    "composition": {
+      "Na": 2,
+      "Mn": 2,
+      "Sb": 2
+    },
+    "reference_energy_eV": -30.68383254,
+    "mp2020_correction_eV": -0.384,
+    "mp_hull_energy_per_atom_eV": -5.150432266106322,
+    "reference_energy_above_hull_eV_atom": -0.027539823893677706,
+    "source": "132_NaMnSb"
+  },
+  "133": {
+    "name": "NaOsO3",
+    "natoms": 20,
+    "composition": {
+      "Na": 4,
+      "Os": 4,
+      "O": 12
+    },
+    "reference_energy_eV": -134.39606513,
+    "mp2020_correction_eV": -8.244,
+    "mp_hull_energy_per_atom_eV": -7.133145110499994,
+    "reference_energy_above_hull_eV_atom": 0.0011418539999930033,
+    "source": "133_NaOsO3"
+  },
+  "134": {
+    "name": "Nb3VS6",
+    "natoms": 20,
+    "composition": {
+      "Nb": 6,
+      "V": 2,
+      "S": 12
+    },
+    "reference_energy_eV": -151.61977021,
+    "mp2020_correction_eV": -6.036,
+    "mp_hull_energy_per_atom_eV": -7.882645649500001,
+    "reference_energy_above_hull_eV_atom": -0.00014286100000049373,
+    "source": "134_Nb3VS6"
+  },
+  "135": {
+    "name": "Ni3TeO6",
+    "natoms": 20,
+    "composition": {
+      "Ni": 6,
+      "Te": 2,
+      "O": 12
+    },
+    "reference_energy_eV": -104.49800768,
+    "mp2020_correction_eV": -23.49,
+    "mp_hull_energy_per_atom_eV": -6.3997915665,
+    "reference_energy_above_hull_eV_atom": 0.0003911825000004754,
+    "source": "135_Ni3TeO6"
+  },
+  "136": {
+    "name": "NiBr2",
+    "natoms": 6,
+    "composition": {
+      "Ni": 2,
+      "Br": 4
+    },
+    "reference_energy_eV": -20.50320314,
+    "mp2020_correction_eV": -2.136,
+    "mp_hull_energy_per_atom_eV": -3.7696903633333334,
+    "reference_energy_above_hull_eV_atom": -0.003510159999999818,
+    "source": "136_NiBr2"
+  },
+  "137": {
+    "name": "NiCl2",
+    "natoms": 6,
+    "composition": {
+      "Ni": 2,
+      "Cl": 4
+    },
+    "reference_energy_eV": -22.74290214,
+    "mp2020_correction_eV": -2.456,
+    "mp_hull_energy_per_atom_eV": -4.19571367,
+    "reference_energy_above_hull_eV_atom": -0.004103353333333892,
+    "source": "137_NiCl2"
+  },
+  "138": {
+    "name": "NiO",
+    "natoms": 4,
+    "composition": {
+      "Ni": 2,
+      "O": 2
+    },
+    "reference_energy_eV": -19.8702903,
+    "mp2020_correction_eV": -6.4559999999999995,
+    "mp_hull_energy_per_atom_eV": -6.5821341425,
+    "reference_energy_above_hull_eV_atom": 0.0005615675000001374,
+    "source": "138_NiO"
+  },
+  "139": {
+    "name": "NiPS3",
+    "natoms": 20,
+    "composition": {
+      "Ni": 4,
+      "P": 4,
+      "S": 12
+    },
+    "reference_energy_eV": -99.25726703,
+    "mp2020_correction_eV": -6.036,
+    "mp_hull_energy_per_atom_eV": -5.291601779780001,
+    "reference_energy_above_hull_eV_atom": 0.026938428280001148,
+    "source": "139_NiPS3"
+  },
+  "140": {
+    "name": "NiSO4",
+    "natoms": 24,
+    "composition": {
+      "Ni": 4,
+      "S": 4,
+      "O": 16
+    },
+    "reference_energy_eV": -138.74950753,
+    "mp2020_correction_eV": -21.156,
+    "mp_hull_energy_per_atom_eV": -6.662925325,
+    "reference_energy_above_hull_eV_atom": 0.00019584458333365973,
+    "source": "140_NiSO4"
+  },
+  "141": {
+    "name": "NiWO4",
+    "natoms": 24,
+    "composition": {
+      "Ni": 4,
+      "W": 4,
+      "O": 16
+    },
+    "reference_energy_eV": -160.82537151,
+    "mp2020_correction_eV": -38.908,
+    "mp_hull_energy_per_atom_eV": -8.321785180833333,
+    "reference_energy_above_hull_eV_atom": -0.00043863208333405623,
+    "source": "141_NiWO4"
+  },
+  "142": {
+    "name": "Rb2MnF4",
+    "natoms": 14,
+    "composition": {
+      "Rb": 4,
+      "Mn": 2,
+      "F": 8
+    },
+    "reference_energy_eV": -72.3368635,
+    "mp2020_correction_eV": -7.032,
+    "mp_hull_energy_per_atom_eV": -5.667242031428572,
+    "reference_energy_above_hull_eV_atom": -0.001962504285714317,
+    "source": "142_Rb2MnF4"
+  },
+  "144": {
+    "name": "RbFeS2",
+    "natoms": 8,
+    "composition": {
+      "Rb": 2,
+      "Fe": 2,
+      "S": 4
+    },
+    "reference_energy_eV": -42.26306145,
+    "mp2020_correction_eV": -2.012,
+    "mp_hull_energy_per_atom_eV": -5.439696855,
+    "reference_energy_above_hull_eV_atom": -0.0946858262500001,
+    "source": "144_RbFeS2"
+  },
+  "145": {
+    "name": "RbFeSe2",
+    "natoms": 8,
+    "composition": {
+      "Rb": 2,
+      "Fe": 2,
+      "Se": 4
+    },
+    "reference_energy_eV": -38.88907814,
+    "mp2020_correction_eV": -1.888,
+    "mp_hull_energy_per_atom_eV": -5.007324345,
+    "reference_energy_above_hull_eV_atom": -0.08981042250000026,
+    "source": "145_RbFeSe2"
+  },
+  "146": {
+    "name": "RbMnAs",
+    "natoms": 12,
+    "composition": {
+      "Rb": 4,
+      "Mn": 4,
+      "As": 4
+    },
+    "reference_energy_eV": -63.42240101,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -5.215928761106322,
+    "reference_energy_above_hull_eV_atom": -0.06927132306034522,
+    "source": "146_RbMnAs"
+  },
+  "147": {
+    "name": "RbMnBi",
+    "natoms": 12,
+    "composition": {
+      "Rb": 4,
+      "Mn": 4,
+      "Bi": 4
+    },
+    "reference_energy_eV": -56.91485641,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -4.905154759231322,
+    "reference_energy_above_hull_eV_atom": 0.1622500583979889,
+    "source": "147_RbMnBi"
+  },
+  "148": {
+    "name": "RbMnCl3",
+    "natoms": 30,
+    "composition": {
+      "Rb": 6,
+      "Mn": 6,
+      "Cl": 18
+    },
+    "reference_energy_eV": -138.28645587,
+    "mp2020_correction_eV": -11.052,
+    "mp_hull_energy_per_atom_eV": -4.961344521999996,
+    "reference_energy_above_hull_eV_atom": -0.016604007000004195,
+    "source": "148_RbMnCl3"
+  },
+  "149": {
+    "name": "RbMnF3",
+    "natoms": 10,
+    "composition": {
+      "Rb": 2,
+      "Mn": 2,
+      "F": 6
+    },
+    "reference_energy_eV": -55.83206697,
+    "mp2020_correction_eV": -6.1080000000000005,
+    "mp_hull_energy_per_atom_eV": -6.190304175999994,
+    "reference_energy_above_hull_eV_atom": -0.0037025210000063424,
+    "source": "149_RbMnF3"
+  },
+  "150": {
+    "name": "RbMnP",
+    "natoms": 12,
+    "composition": {
+      "Rb": 4,
+      "Mn": 4,
+      "P": 4
+    },
+    "reference_energy_eV": -67.38245708,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -5.596170635833333,
+    "reference_energy_above_hull_eV_atom": -0.019034120833333112,
+    "source": "150_RbMnP"
+  },
+  "151": {
+    "name": "RbNiF3",
+    "natoms": 30,
+    "composition": {
+      "Rb": 6,
+      "Ni": 6,
+      "F": 18
+    },
+    "reference_energy_eV": -130.07977697,
+    "mp2020_correction_eV": -23.561999999999998,
+    "mp_hull_energy_per_atom_eV": -5.1162133299999955,
+    "reference_energy_above_hull_eV_atom": -0.005179235666672,
+    "source": "151_RbNiF3"
+  },
+  "152": {
+    "name": "ScCrO3",
+    "natoms": 20,
+    "composition": {
+      "Sc": 4,
+      "Cr": 4,
+      "O": 12
+    },
+    "reference_energy_eV": -169.69506758,
+    "mp2020_correction_eV": -16.240000000000002,
+    "mp_hull_energy_per_atom_eV": -9.333540122875,
+    "reference_energy_above_hull_eV_atom": 0.03678674387500003,
+    "source": "152_ScCrO3"
+  },
+  "153": {
+    "name": "ScFe2",
+    "natoms": 12,
+    "composition": {
+      "Sc": 4,
+      "Fe": 8
+    },
+    "reference_energy_eV": -96.09526368,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -8.031446761666666,
+    "reference_energy_above_hull_eV_atom": 0.023508121666665716,
+    "source": "153_ScFe2"
+  },
+  "154": {
+    "name": "SrCr2As2",
+    "natoms": 5,
+    "composition": {
+      "Sr": 1,
+      "Cr": 2,
+      "As": 2
+    },
+    "reference_energy_eV": -32.79880133,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -6.564122205000002,
+    "reference_energy_above_hull_eV_atom": 0.004361939000001591,
+    "source": "154_SrCr2As2"
+  },
+  "155": {
+    "name": "SrMn2As2",
+    "natoms": 5,
+    "composition": {
+      "Sr": 1,
+      "Mn": 2,
+      "As": 2
+    },
+    "reference_energy_eV": -32.24545975,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -6.404860894413796,
+    "reference_energy_above_hull_eV_atom": -0.04423105558620488,
+    "source": "155_SrMn2As2"
+  },
+  "156": {
+    "name": "SrRu2O6",
+    "natoms": 18,
+    "composition": {
+      "Sr": 2,
+      "Ru": 4,
+      "O": 12
+    },
+    "reference_energy_eV": -126.0318363,
+    "mp2020_correction_eV": -8.244,
+    "mp_hull_energy_per_atom_eV": -7.459760235,
+    "reference_energy_above_hull_eV_atom": -8.448333332466973e-06,
+    "source": "156_SrRu2O6"
+  },
+  "157": {
+    "name": "Sr2CoClO3",
+    "natoms": 28,
+    "composition": {
+      "Sr": 8,
+      "Co": 4,
+      "Cl": 4,
+      "O": 12
+    },
+    "reference_energy_eV": -160.85948783,
+    "mp2020_correction_eV": -17.252,
+    "mp_hull_energy_per_atom_eV": -6.3357401311904855,
+    "reference_energy_above_hull_eV_atom": -0.025384434166658032,
+    "source": "157_Sr2CoClO3"
+  },
+  "158": {
+    "name": "Sr2CoTeO6",
+    "natoms": 20,
+    "composition": {
+      "Sr": 4,
+      "Co": 2,
+      "Te": 2,
+      "O": 12
+    },
+    "reference_energy_eV": -121.82872311,
+    "mp2020_correction_eV": -11.52,
+    "mp_hull_energy_per_atom_eV": -6.6669557264999995,
+    "reference_energy_above_hull_eV_atom": -0.0004804290000013367,
+    "source": "158_Sr2CoTeO6"
+  },
+  "160": {
+    "name": "Sr2FeOsO6",
+    "natoms": 20,
+    "composition": {
+      "Sr": 4,
+      "Fe": 2,
+      "Os": 2,
+      "O": 12
+    },
+    "reference_energy_eV": -139.61844341,
+    "mp2020_correction_eV": -12.756,
+    "mp_hull_energy_per_atom_eV": -7.609113272499999,
+    "reference_energy_above_hull_eV_atom": -0.009608898000000643,
+    "source": "160_Sr2FeOsO6"
+  },
+  "161": {
+    "name": "Sr2MnTeO6",
+    "natoms": 20,
+    "composition": {
+      "Sr": 4,
+      "Mn": 2,
+      "Te": 2,
+      "O": 12
+    },
+    "reference_energy_eV": -129.41218034,
+    "mp2020_correction_eV": -11.58,
+    "mp_hull_energy_per_atom_eV": -7.049665553000001,
+    "reference_energy_above_hull_eV_atom": 5.6536000001550235e-05,
+    "source": "161_Sr2MnTeO6"
+  },
+  "162": {
+    "name": "Sr2NiTeO6",
+    "natoms": 20,
+    "composition": {
+      "Sr": 4,
+      "Ni": 2,
+      "Te": 2,
+      "O": 12
+    },
+    "reference_energy_eV": -116.97603306,
+    "mp2020_correction_eV": -13.326,
+    "mp_hull_energy_per_atom_eV": -6.514412493,
+    "reference_energy_above_hull_eV_atom": -0.0006891600000002995,
+    "source": "162_Sr2NiTeO6"
+  },
+  "163": {
+    "name": "Sr2NiWO6",
+    "natoms": 20,
+    "composition": {
+      "Sr": 4,
+      "Ni": 2,
+      "W": 2,
+      "O": 12
+    },
+    "reference_energy_eV": -133.37087997,
+    "mp2020_correction_eV": -22.201999999999998,
+    "mp_hull_energy_per_atom_eV": -7.778598622,
+    "reference_energy_above_hull_eV_atom": -4.5376500000138265e-05,
+    "source": "163_Sr2NiWO6"
+  },
+  "164": {
+    "name": "Sr2ScOsO6",
+    "natoms": 20,
+    "composition": {
+      "Sr": 4,
+      "Sc": 2,
+      "Os": 2,
+      "O": 12
+    },
+    "reference_energy_eV": -151.4150043,
+    "mp2020_correction_eV": -8.244,
+    "mp_hull_energy_per_atom_eV": -7.957273805,
+    "reference_energy_above_hull_eV_atom": -0.025676409999999983,
+    "source": "164_Sr2ScOsO6"
+  },
+  "165": {
+    "name": "SrFeO2",
+    "natoms": 8,
+    "composition": {
+      "Sr": 2,
+      "Fe": 2,
+      "O": 4
+    },
+    "reference_energy_eV": -51.18938773,
+    "mp2020_correction_eV": -7.26,
+    "mp_hull_energy_per_atom_eV": -7.3198004800000085,
+    "reference_energy_above_hull_eV_atom": 0.013627013750008743,
+    "source": "165_SrFeO2"
+  },
+  "166": {
+    "name": "SrMnBi2",
+    "natoms": 8,
+    "composition": {
+      "Sr": 2,
+      "Mn": 2,
+      "Bi": 4
+    },
+    "reference_energy_eV": -39.88422706,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -5.097427922392241,
+    "reference_energy_above_hull_eV_atom": 0.11189953989224133,
+    "source": "166_SrMnBi2"
+  },
+  "167": {
+    "name": "SrRuO3",
+    "natoms": 20,
+    "composition": {
+      "Sr": 4,
+      "Ru": 4,
+      "O": 12
+    },
+    "reference_energy_eV": -138.83336163,
+    "mp2020_correction_eV": -8.244,
+    "mp_hull_energy_per_atom_eV": -7.352754365999995,
+    "reference_energy_above_hull_eV_atom": -0.0011137155000060517,
+    "source": "167_SrRuO3"
+  },
+  "168": {
+    "name": "TiMnO3",
+    "natoms": 10,
+    "composition": {
+      "Ti": 2,
+      "Mn": 2,
+      "O": 6
+    },
+    "reference_energy_eV": -85.89223304,
+    "mp2020_correction_eV": -7.458,
+    "mp_hull_energy_per_atom_eV": -9.334882121,
+    "reference_energy_above_hull_eV_atom": -0.00014118300000021122,
+    "source": "168_TiMnO3"
+  },
+  "169": {
+    "name": "TiNiO3",
+    "natoms": 20,
+    "composition": {
+      "Ti": 4,
+      "Ni": 4,
+      "O": 12
+    },
+    "reference_energy_eV": -147.60679327,
+    "mp2020_correction_eV": -18.408,
+    "mp_hull_energy_per_atom_eV": -8.300620009,
+    "reference_energy_above_hull_eV_atom": -0.00011965450000062106,
+    "source": "169_TiNiO3"
+  },
+  "170": {
+    "name": "TlCrO3",
+    "natoms": 20,
+    "composition": {
+      "Tl": 4,
+      "Cr": 4,
+      "O": 12
+    },
+    "reference_energy_eV": -125.16522127,
+    "mp2020_correction_eV": -16.240000000000002,
+    "mp_hull_energy_per_atom_eV": -7.1071930585,
+    "reference_energy_above_hull_eV_atom": 0.03693199499999977,
+    "source": "170_TlCrO3"
+  },
+  "171": {
+    "name": "V2CoO6",
+    "natoms": 18,
+    "composition": {
+      "V": 4,
+      "Co": 2,
+      "O": 12
+    },
+    "reference_energy_eV": -129.72249038,
+    "mp2020_correction_eV": -18.32,
+    "mp_hull_energy_per_atom_eV": -8.232059988888892,
+    "reference_energy_above_hull_eV_atom": 0.00747719000000302,
+    "source": "171_V2CoO6"
+  },
+  "172": {
+    "name": "V2O3",
+    "natoms": 20,
+    "composition": {
+      "V": 8,
+      "O": 12
+    },
+    "reference_energy_eV": -160.73603313,
+    "mp2020_correction_eV": -21.844,
+    "mp_hull_energy_per_atom_eV": -9.136886724250001,
+    "reference_energy_above_hull_eV_atom": 0.007885067750001085,
+    "source": "172_V2O3"
+  },
+  "173": {
+    "name": "V2WO6",
+    "natoms": 18,
+    "composition": {
+      "V": 4,
+      "W": 2,
+      "O": 12
+    },
+    "reference_energy_eV": -141.38512216,
+    "mp2020_correction_eV": -23.92,
+    "mp_hull_energy_per_atom_eV": -9.183643371666667,
+    "reference_energy_above_hull_eV_atom": 2.5473888889848695e-05,
+    "source": "173_V2WO6"
+  },
+  "174": {
+    "name": "VClO",
+    "natoms": 12,
+    "composition": {
+      "V": 4,
+      "Cl": 4,
+      "O": 4
+    },
+    "reference_energy_eV": -77.860305,
+    "mp2020_correction_eV": -12.004000000000001,
+    "mp_hull_energy_per_atom_eV": -7.488242895833334,
+    "reference_energy_above_hull_eV_atom": -0.00044918749999922625,
+    "source": "174_VClO"
+  },
+  "175": {
+    "name": "VP2Pb2O9",
+    "natoms": 56,
+    "composition": {
+      "V": 4,
+      "P": 8,
+      "Pb": 8,
+      "O": 36
+    },
+    "reference_energy_eV": -392.4297572,
+    "mp2020_correction_eV": -31.532000000000004,
+    "mp_hull_energy_per_atom_eV": -7.56920341375,
+    "reference_energy_above_hull_eV_atom": -0.0015422505357136629,
+    "source": "175_VP2Pb2O9"
+  },
+  "176": {
+    "name": "YMn2Ge2",
+    "natoms": 10,
+    "composition": {
+      "Y": 2,
+      "Mn": 4,
+      "Ge": 4
+    },
+    "reference_energy_eV": -73.02184222,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -7.295701556,
+    "reference_energy_above_hull_eV_atom": -0.006482665999999249,
+    "source": "176_YMn2Ge2"
+  },
+  "177": {
+    "name": "YMn2Si2",
+    "natoms": 10,
+    "composition": {
+      "Y": 2,
+      "Mn": 4,
+      "Si": 4
+    },
+    "reference_energy_eV": -77.66860517,
+    "mp2020_correction_eV": 0.284,
+    "mp_hull_energy_per_atom_eV": -7.733470393999999,
+    "reference_energy_above_hull_eV_atom": -0.004990123000000679,
+    "source": "177_YMn2Si2"
+  },
+  "179": {
+    "name": "YVO3",
+    "natoms": 20,
+    "composition": {
+      "Y": 4,
+      "V": 4,
+      "O": 12
+    },
+    "reference_energy_eV": -172.01716892,
+    "mp2020_correction_eV": -15.044,
+    "mp_hull_energy_per_atom_eV": -9.353054020999998,
+    "reference_energy_above_hull_eV_atom": -4.42500000197299e-06,
+    "source": "179_YVO3"
+  },
+  "180": {
+    "name": "YbMnBi2",
+    "natoms": 8,
+    "composition": {
+      "Yb": 2,
+      "Mn": 2,
+      "Bi": 4
+    },
+    "reference_energy_eV": -39.2514651,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -5.024326195517242,
+    "reference_energy_above_hull_eV_atom": 0.11789305801724215,
+    "source": "180_YbMnBi2"
+  },
+  "181": {
+    "name": "YbMnSb2",
+    "natoms": 8,
+    "composition": {
+      "Yb": 2,
+      "Mn": 2,
+      "Sb": 4
+    },
+    "reference_energy_eV": -41.76553876,
+    "mp2020_correction_eV": -0.768,
+    "mp_hull_energy_per_atom_eV": -5.31402415176724,
+    "reference_energy_above_hull_eV_atom": -0.0026681932327594637,
+    "source": "181_YbMnSb2"
+  },
+  "182": {
+    "name": "MnPd2",
+    "natoms": 12,
+    "composition": {
+      "Mn": 4,
+      "Pd": 8
+    },
+    "reference_energy_eV": -81.55333405,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -6.754821916666667,
+    "reference_energy_above_hull_eV_atom": -0.04128925416666718,
+    "source": "182_MnPd2"
+  },
+  "183": {
+    "name": "MnTe",
+    "natoms": 4,
+    "composition": {
+      "Mn": 2,
+      "Te": 2
+    },
+    "reference_energy_eV": -25.22863902,
+    "mp2020_correction_eV": -0.844,
+    "mp_hull_energy_per_atom_eV": -6.456052126767242,
+    "reference_energy_above_hull_eV_atom": -0.062107628232758394,
+    "source": "183_MnTe"
+  },
+  "184": {
+    "name": "Ca2NiOsO6",
+    "natoms": 20,
+    "composition": {
+      "Ca": 4,
+      "Ni": 2,
+      "Os": 2,
+      "O": 12
+    },
+    "reference_energy_eV": -133.25102008,
+    "mp2020_correction_eV": -13.326,
+    "mp_hull_energy_per_atom_eV": -7.3288965484999995,
+    "reference_energy_above_hull_eV_atom": 4.554450000071597e-05,
+    "source": "184_Ca2NiOsO6"
+  },
+  "185": {
+    "name": "La2NiO4",
+    "natoms": 28,
+    "composition": {
+      "La": 8,
+      "Ni": 4,
+      "O": 16
+    },
+    "reference_energy_eV": -206.48032316,
+    "mp2020_correction_eV": -21.156,
+    "mp_hull_energy_per_atom_eV": -8.178697284464285,
+    "reference_energy_above_hull_eV_atom": 0.04882860017857027,
+    "source": "185_La2NiO4"
+  },
+  "187": {
+    "name": "NaFeSi2O6",
+    "natoms": 40,
+    "composition": {
+      "Na": 4,
+      "Fe": 4,
+      "Si": 8,
+      "O": 24
+    },
+    "reference_energy_eV": -285.04768945,
+    "mp2020_correction_eV": -25.512,
+    "mp_hull_energy_per_atom_eV": -7.764436356500001,
+    "reference_energy_above_hull_eV_atom": 0.0004441202500009567,
+    "source": "187_NaFeSi2O6"
+  },
+  "189": {
+    "name": "Ba2CoGe2O7",
+    "natoms": 24,
+    "composition": {
+      "Ba": 4,
+      "Co": 2,
+      "Ge": 4,
+      "O": 14
+    },
+    "reference_energy_eV": -156.61075872,
+    "mp2020_correction_eV": -12.894,
+    "mp_hull_energy_per_atom_eV": -7.062682656250001,
+    "reference_energy_above_hull_eV_atom": -1.5623749999527092e-05,
+    "source": "189_Ba2CoGe2O7"
+  },
+  "190": {
+    "name": "Ca3Mn2O7",
+    "natoms": 24,
+    "composition": {
+      "Ca": 6,
+      "Mn": 4,
+      "O": 14
+    },
+    "reference_energy_eV": -165.19067813,
+    "mp2020_correction_eV": -16.29,
+    "mp_hull_energy_per_atom_eV": -7.578643843611109,
+    "reference_energy_above_hull_eV_atom": 0.01694892152777605,
+    "source": "190_Ca3Mn2O7"
+  },
+  "191": {
+    "name": "CaIrO3",
+    "natoms": 10,
+    "composition": {
+      "Ca": 2,
+      "Ir": 2,
+      "O": 6
+    },
+    "reference_energy_eV": -68.2804367,
+    "mp2020_correction_eV": -4.122,
+    "mp_hull_energy_per_atom_eV": -7.239532932000004,
+    "reference_energy_above_hull_eV_atom": -0.0007107379999959917,
+    "source": "191_CaIrO3"
+  },
+  "192": {
+    "name": "Cu2SeO4",
+    "natoms": 56,
+    "composition": {
+      "Cu": 16,
+      "Se": 8,
+      "O": 32
+    },
+    "reference_energy_eV": -288.35276757,
+    "mp2020_correction_eV": -21.984,
+    "mp_hull_energy_per_atom_eV": -5.5542421066071475,
+    "reference_energy_above_hull_eV_atom": 0.012514114285719025,
+    "source": "192_Cu2SeO4"
+  },
+  "193": {
+    "name": "CuF2",
+    "natoms": 12,
+    "composition": {
+      "Cu": 4,
+      "F": 8
+    },
+    "reference_energy_eV": -49.93055113,
+    "mp2020_correction_eV": -3.696,
+    "mp_hull_energy_per_atom_eV": -4.453661296666667,
+    "reference_energy_above_hull_eV_atom": -0.01521796416666632,
+    "source": "193_CuF2"
+  },
+  "194": {
+    "name": "Gd2CuO4",
+    "natoms": 14,
+    "composition": {
+      "Gd": 4,
+      "Cu": 2,
+      "O": 8
+    },
+    "reference_energy_eV": -140.96135383,
+    "mp2020_correction_eV": -5.496,
+    "mp_hull_energy_per_atom_eV": -10.493863607142858,
+    "reference_energy_above_hull_eV_atom": 0.03262404785714246,
+    "source": "relax_three_rounds_20261115/194_Gd2CuO4/round_01/00_relax"
+  },
+  "195": {
+    "name": "K2ReI6",
+    "natoms": 18,
+    "composition": {
+      "K": 4,
+      "Re": 2,
+      "I": 12
+    },
+    "reference_energy_eV": -59.2281493,
+    "mp2020_correction_eV": -4.548,
+    "mp_hull_energy_per_atom_eV": -3.5437180377777775,
+    "reference_energy_above_hull_eV_atom": 0.0005986322222217844,
+    "source": "195_K2ReI6"
+  },
+  "197": {
+    "name": "LaFeO3",
+    "natoms": 20,
+    "composition": {
+      "La": 4,
+      "Fe": 4,
+      "O": 12
+    },
+    "reference_energy_eV": -152.98934385,
+    "mp2020_correction_eV": -17.268,
+    "mp_hull_energy_per_atom_eV": -8.502908070000007,
+    "reference_energy_above_hull_eV_atom": -0.009959122499992645,
+    "source": "197_LaFeO3"
+  },
+  "199": {
+    "name": "LiCoPO4",
+    "natoms": 28,
+    "composition": {
+      "Li": 4,
+      "Co": 4,
+      "P": 4,
+      "O": 16
+    },
+    "reference_energy_eV": -185.52176853,
+    "mp2020_correction_eV": -17.544,
+    "mp_hull_energy_per_atom_eV": -7.29689811,
+    "reference_energy_above_hull_eV_atom": 0.044549233928570686,
+    "source": "199_LiCoPO4"
+  },
+  "200": {
+    "name": "LiFeSi2O6",
+    "natoms": 40,
+    "composition": {
+      "Li": 4,
+      "Fe": 4,
+      "Si": 8,
+      "O": 24
+    },
+    "reference_energy_eV": -288.41680614,
+    "mp2020_correction_eV": -25.512,
+    "mp_hull_energy_per_atom_eV": -7.8558231702500025,
+    "reference_energy_above_hull_eV_atom": 0.007603016750002745,
+    "source": "200_LiFeSi2O6"
+  },
+  "201": {
+    "name": "LiFePO4",
+    "natoms": 28,
+    "composition": {
+      "Li": 4,
+      "Fe": 4,
+      "P": 4,
+      "O": 16
+    },
+    "reference_energy_eV": -191.76499846,
+    "mp2020_correction_eV": -20.016,
+    "mp_hull_energy_per_atom_eV": -7.563647674999992,
+    "reference_energy_above_hull_eV_atom": 4.0587142850156965e-05,
+    "source": "201_LiFePO4"
+  },
+  "203": {
+    "name": "Mn2AlB2",
+    "natoms": 10,
+    "composition": {
+      "Mn": 4,
+      "Al": 2,
+      "B": 4
+    },
+    "reference_energy_eV": -75.64491052,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -7.5560953600000005,
+    "reference_energy_above_hull_eV_atom": -0.008395691999998789,
+    "source": "203_Mn2AlB2"
+  },
+  "204": {
+    "name": "Mn3Si2Te6",
+    "natoms": 22,
+    "composition": {
+      "Mn": 6,
+      "Si": 4,
+      "Te": 12
+    },
+    "reference_energy_eV": -116.59016662,
+    "mp2020_correction_eV": -5.064,
+    "mp_hull_energy_per_atom_eV": -5.568052760289257,
+    "reference_energy_above_hull_eV_atom": 0.038317913925619784,
+    "source": "204_Mn3Si2Te6"
+  },
+  "206": {
+    "name": "MnGeN2",
+    "natoms": 16,
+    "composition": {
+      "Mn": 4,
+      "Ge": 4,
+      "N": 8
+    },
+    "reference_energy_eV": -123.83281623,
+    "mp2020_correction_eV": -2.888,
+    "mp_hull_energy_per_atom_eV": -7.9620002128125,
+    "reference_energy_above_hull_eV_atom": 0.04194919843749911,
+    "source": "206_MnGeN2"
+  },
+  "207": {
+    "name": "MnSiN2",
+    "natoms": 16,
+    "composition": {
+      "Mn": 4,
+      "Si": 4,
+      "N": 8
+    },
+    "reference_energy_eV": -136.62240823,
+    "mp2020_correction_eV": -2.888,
+    "mp_hull_energy_per_atom_eV": -8.753821625625,
+    "reference_energy_above_hull_eV_atom": 0.03442111124999947,
+    "source": "207_MnSiN2"
+  },
+  "208": {
+    "name": "Nb2Co4O9",
+    "natoms": 30,
+    "composition": {
+      "Nb": 4,
+      "Co": 8,
+      "O": 18
+    },
+    "reference_energy_eV": -224.03646565,
+    "mp2020_correction_eV": -25.47,
+    "mp_hull_energy_per_atom_eV": -8.327688285666664,
+    "reference_energy_above_hull_eV_atom": 0.010806097333331266,
+    "source": "208_Nb2Co4O9"
+  },
+  "210": {
+    "name": "NdFeO3",
+    "natoms": 20,
+    "composition": {
+      "Nd": 4,
+      "Fe": 4,
+      "O": 12
+    },
+    "reference_energy_eV": -151.31533055,
+    "mp2020_correction_eV": -17.268,
+    "mp_hull_energy_per_atom_eV": -8.392816302,
+    "reference_energy_above_hull_eV_atom": -0.03635022549999967,
+    "source": "210_NdFeO3"
+  },
+  "211": {
+    "name": "NiF2",
+    "natoms": 6,
+    "composition": {
+      "Ni": 2,
+      "F": 4
+    },
+    "reference_energy_eV": -26.22342537,
+    "mp2020_correction_eV": -6.93,
+    "mp_hull_energy_per_atom_eV": -5.520381503333333,
+    "reference_energy_above_hull_eV_atom": -0.005189391666667653,
+    "source": "211_NiF2"
+  },
+  "214": {
+    "name": "Sr2YRuO6",
+    "natoms": 20,
+    "composition": {
+      "Sr": 4,
+      "Y": 2,
+      "Ru": 2,
+      "O": 12
+    },
+    "reference_energy_eV": -146.42304989,
+    "mp2020_correction_eV": -8.244,
+    "mp_hull_energy_per_atom_eV": -7.727889643,
+    "reference_energy_above_hull_eV_atom": -0.005462851499999033,
+    "source": "214_Sr2YRuO6"
+  },
+  "215": {
+    "name": "Ta2Mn4O9",
+    "natoms": 30,
+    "composition": {
+      "Ta": 4,
+      "Mn": 8,
+      "O": 18
+    },
+    "reference_energy_eV": -264.5264325,
+    "mp2020_correction_eV": -25.71,
+    "mp_hull_energy_per_atom_eV": -9.674703819666666,
+    "reference_energy_above_hull_eV_atom": 0.00015606966666759092,
+    "source": "215_Ta2Mn4O9"
+  },
+  "216": {
+    "name": "TbCrO3",
+    "natoms": 20,
+    "composition": {
+      "Tb": 4,
+      "Cr": 4,
+      "O": 12
+    },
+    "reference_energy_eV": -164.64446356,
+    "mp2020_correction_eV": -16.240000000000002,
+    "mp_hull_energy_per_atom_eV": -9.041607083499997,
+    "reference_energy_above_hull_eV_atom": -0.0026160945000022195,
+    "source": "216_TbCrO3"
+  },
+  "217": {
+    "name": "TbFeO3",
+    "natoms": 20,
+    "composition": {
+      "Tb": 4,
+      "Fe": 4,
+      "O": 12
+    },
+    "reference_energy_eV": -152.11024787,
+    "mp2020_correction_eV": -17.268,
+    "mp_hull_energy_per_atom_eV": -8.434989782875,
+    "reference_energy_above_hull_eV_atom": -0.033922610624999905,
+    "source": "217_TbFeO3"
+  },
+  "218": {
+    "name": "YCrO3",
+    "natoms": 20,
+    "composition": {
+      "Y": 4,
+      "Cr": 4,
+      "O": 12
+    },
+    "reference_energy_eV": -171.60240023,
+    "mp2020_correction_eV": -16.240000000000002,
+    "mp_hull_energy_per_atom_eV": -9.392217047499997,
+    "reference_energy_above_hull_eV_atom": 9.703599999610901e-05,
+    "source": "218_YCrO3"
+  },
+  "219": {
+    "name": "YFeO3",
+    "natoms": 20,
+    "composition": {
+      "Y": 4,
+      "Fe": 4,
+      "O": 12
+    },
+    "reference_energy_eV": -159.07124205,
+    "mp2020_correction_eV": -17.268,
+    "mp_hull_energy_per_atom_eV": -8.795080782875,
+    "reference_energy_above_hull_eV_atom": -0.02188131962499895,
+    "source": "219_YFeO3"
+  },
+  "221": {
+    "name": "Fe_bcc",
+    "natoms": 2,
+    "composition": {
+      "Fe": 2
+    },
+    "reference_energy_eV": -16.93739284,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -8.47002121,
+    "reference_energy_above_hull_eV_atom": 0.0013247899999999646,
+    "source": "221_Fe_bcc"
+  },
+  "222": {
+    "name": "Co_hcp",
+    "natoms": 2,
+    "composition": {
+      "Co": 2
+    },
+    "reference_energy_eV": -14.21891695,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -7.108317795,
+    "reference_energy_above_hull_eV_atom": -0.0011406800000006712,
+    "source": "222_Co_hcp"
+  },
+  "223": {
+    "name": "Co_fcc",
+    "natoms": 4,
+    "composition": {
+      "Co": 4
+    },
+    "reference_energy_eV": -28.35602865,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -7.108317795,
+    "reference_energy_above_hull_eV_atom": 0.01931063249999987,
+    "source": "223_Co_fcc"
+  },
+  "224": {
+    "name": "Ni_fcc",
+    "natoms": 4,
+    "composition": {
+      "Ni": 4
+    },
+    "reference_energy_eV": -23.11010295,
+    "mp2020_correction_eV": 0.0,
+    "mp_hull_energy_per_atom_eV": -5.78013668,
+    "reference_energy_above_hull_eV_atom": 0.0026109424999996023,
+    "source": "224_Ni_fcc"
+  }
+}

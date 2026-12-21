@@ -1,0 +1,6 @@
+4
+Lattice="-5.229004 -5.229004 0 -2.614502 0 -2.614502 0 -2.614502 -2.614502" Properties=species:S:1:pos:R:3:magmom:R:1:experimental_magmom:R:1 material=benchmark_00259 formula=MgS structure=structure_01 spin=NM ionic_step=0 energy=-17.17610084 pbc="T T T" benchmark_case_id=259 benchmark_group=MgS energy_reference=NM_static_reference energy_source=static49/035_MgS/state_000_NM
+Mg 0 0 0 0.0 0
+Mg -2.614502 -2.614502 0 0.0 0
+S -2.614502 -2.614502 -2.614502 0.0 0
+S -5.229004 -5.229004 -2.614502 0.0 0

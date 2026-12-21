@@ -1,0 +1,17 @@
+{
+  "name": "mMACE (fine-tuned)",
+  "training": "The benchmark authors fine-tuned the PSDI v1.0 MatPES-PBE checkpoint on the Prophet-Spin training set, ELEMENTA-Spin, for 320,954 of 402,753 scheduled updates. Training used energies, forces and stresses.",
+  "weights": "Final exponential moving average. The fine-tuned weights have not yet been released.",
+  "moments": "Energy minimisation at fixed geometry, then joint relaxation of moments, positions and cell.",
+  "exchange": "Energy mapping",
+  "head_decides_ground": false,
+  "citation": "Ho et al. (2026), Equivariant Many-body Message Passing Interatomic Potentials for Magnetic Materials",
+  "paper": "https://arxiv.org/abs/2604.08143",
+  "base_checkpoint": "https://data-collections.psdi.ac.uk/records/1g8rw-q8128",
+  "base_licence": "https://creativecommons.org/licenses/by/4.0/",
+  "publication_status": "awaiting_artifacts",
+  "prediction_status": "Awaiting public release",
+  "base_version": "v1.0",
+  "base_sha256": "bdf6b8ccad5585eefd49ef5bcc4d8fab260abc04626ec4940d49a3dea310acb6",
+  "checkpoint_sha256": "db79647e01a890c7261bc8600c523f83c4865148edc304d98b03d9900a2c9e76"
+}

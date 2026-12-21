@@ -1,0 +1,411 @@
+{
+  "global_index": 234,
+  "material": "benchmark_234",
+  "formula": "RuGa3",
+  "structure_label": "nm49_common_cell",
+  "spin_label": "NM",
+  "source_frame": 37,
+  "input_ionic_step": 0,
+  "natoms": 16,
+  "mp_id": "mp-672204",
+  "parent_state_id": 37,
+  "parent_structure_id": 37,
+  "source_state_structure_id": 37,
+  "sample_role": "nm49_relax",
+  "parent_magnetic_order": "NM",
+  "vasp_exit": 0,
+  "success": true,
+  "converged_electronic": true,
+  "converged_ionic": true,
+  "pymatgen_converged_ionic": true,
+  "normal_termination": true,
+  "ionic_steps": 1,
+  "last_electronic_steps": 15,
+  "reached_nsw_limit": false,
+  "energy_eV": -79.63697231,
+  "final_structure": {
+    "@module": "pymatgen.core.structure",
+    "@class": "Structure",
+    "charge": 0.0,
+    "lattice": {
+      "matrix": [
+        [
+          6.527045,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          6.527045,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          6.806498
+        ]
+      ],
+      "pbc": [
+        true,
+        true,
+        true
+      ],
+      "a": 6.527045,
+      "b": 6.527045,
+      "c": 6.806498,
+      "alpha": 90.0,
+      "beta": 90.0,
+      "gamma": 90.0,
+      "volume": 289.9725815899454
+    },
+    "properties": {},
+    "sites": [
+      {
+        "species": [
+          {
+            "element": "Ga",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.0,
+          0.5,
+          0.5
+        ],
+        "properties": {},
+        "label": "Ga",
+        "xyz": [
+          0.0,
+          3.2635225,
+          3.403249
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Ga",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.5,
+          0.0,
+          0.0
+        ],
+        "properties": {},
+        "label": "Ga",
+        "xyz": [
+          3.2635225,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Ga",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.5,
+          0.0,
+          0.5
+        ],
+        "properties": {},
+        "label": "Ga",
+        "xyz": [
+          3.2635225,
+          0.0,
+          3.403249
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Ga",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.0,
+          0.5,
+          0.0
+        ],
+        "properties": {},
+        "label": "Ga",
+        "xyz": [
+          0.0,
+          3.2635225,
+          0.0
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Ga",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.345028,
+          0.654972,
+          0.235364
+        ],
+        "properties": {},
+        "label": "Ga",
+        "xyz": [
+          2.25201328226,
+          4.27503171774,
+          1.6020045952720001
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Ga",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.654972,
+          0.345028,
+          0.235364
+        ],
+        "properties": {},
+        "label": "Ga",
+        "xyz": [
+          4.27503171774,
+          2.25201328226,
+          1.6020045952720001
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Ga",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.154972,
+          0.154972,
+          0.735364
+        ],
+        "properties": {},
+        "label": "Ga",
+        "xyz": [
+          1.01150921774,
+          1.01150921774,
+          5.005253595272
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Ga",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.845028,
+          0.845028,
+          0.735364
+        ],
+        "properties": {},
+        "label": "Ga",
+        "xyz": [
+          5.51553578226,
+          5.51553578226,
+          5.005253595272
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Ga",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.654972,
+          0.345028,
+          0.764636
+        ],
+        "properties": {},
+        "label": "Ga",
+        "xyz": [
+          4.27503171774,
+          2.25201328226,
+          5.204493404728
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Ga",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.345028,
+          0.654972,
+          0.764636
+        ],
+        "properties": {},
+        "label": "Ga",
+        "xyz": [
+          2.25201328226,
+          4.27503171774,
+          5.204493404728
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Ga",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.845028,
+          0.845028,
+          0.264636
+        ],
+        "properties": {},
+        "label": "Ga",
+        "xyz": [
+          5.51553578226,
+          5.51553578226,
+          1.801244404728
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Ga",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.154972,
+          0.154972,
+          0.264636
+        ],
+        "properties": {},
+        "label": "Ga",
+        "xyz": [
+          1.01150921774,
+          1.01150921774,
+          1.801244404728
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Ru",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.159361,
+          0.840639,
+          0.5
+        ],
+        "properties": {},
+        "label": "Ru",
+        "xyz": [
+          1.040156418245,
+          5.486888581755,
+          3.403249
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Ru",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.840639,
+          0.159361,
+          0.5
+        ],
+        "properties": {},
+        "label": "Ru",
+        "xyz": [
+          5.486888581755,
+          1.040156418245,
+          3.403249
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Ru",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.340639,
+          0.340639,
+          0.0
+        ],
+        "properties": {},
+        "label": "Ru",
+        "xyz": [
+          2.223366081755,
+          2.223366081755,
+          0.0
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Ru",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.659361,
+          0.659361,
+          0.0
+        ],
+        "properties": {},
+        "label": "Ru",
+        "xyz": [
+          4.303678918245,
+          4.303678918245,
+          0.0
+        ]
+      }
+    ]
+  },
+  "final_magmom_poscar_order": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "energy_source": "static49/010_RuGa3/state_000_NM",
+  "energy_reference": "NM_static_reference",
+  "label_sources": {
+    "structure": "nm49_relax_20261218_mp/cases/037/relax_01",
+    "magmom": "nm49_relax_20261218_mp/cases/037/relax_01",
+    "energy": "static49/010_RuGa3/state_000_NM"
+  },
+  "exported_record_is_single_calculation": false
+}

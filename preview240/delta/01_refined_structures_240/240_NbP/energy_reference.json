@@ -1,0 +1,73 @@
+{
+  "index": 240,
+  "name": "NbP",
+  "energy_source": "static49/016_NbP/state_000_NM",
+  "energy_reference": "NM_static_reference",
+  "J_natoms": null,
+  "J_energy_eV": null,
+  "J_energy_per_atom_eV": null,
+  "J_species": null,
+  "electronic_converged": true,
+  "OUTCAR_sha256": "ff58a95d48a4482d3b7fa671d45df16c45bbae3e473c07c7e1b0f98eef2cc1db",
+  "INCAR": {
+    "ALGO": "Normal",
+    "EDIFF": 1e-05,
+    "EDIFFG": -0.05,
+    "ENCUT": 520.0,
+    "IBRION": -1,
+    "ISIF": 3,
+    "ISMEAR": 0,
+    "ISPIN": 2,
+    "ISTART": 0,
+    "LASPH": true,
+    "LCHARG": false,
+    "LMAXMIX": 6,
+    "LORBIT": 11,
+    "LREAL": "Auto",
+    "LWAVE": false,
+    "MAGMOM": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "NELM": 100,
+    "NPAR": 4,
+    "NSW": 0,
+    "PREC": "Accurate",
+    "SIGMA": 0.05,
+    "@module": "pymatgen.io.vasp.inputs",
+    "@class": "Incar"
+  },
+  "KPOINTS": {
+    "@module": "pymatgen.io.vasp.inputs",
+    "@class": "Kpoints",
+    "comment": "pymatgen with grid density = 986 / number of atoms",
+    "nkpoints": 0,
+    "generation_style": "Gamma",
+    "kpoints": [
+      [
+        7,
+        7,
+        4
+      ]
+    ],
+    "usershift": [
+      0,
+      0,
+      0
+    ],
+    "kpts_weights": null,
+    "coord_type": null,
+    "labels": null,
+    "tet_number": 0,
+    "tet_weight": 0,
+    "tet_connections": null
+  },
+  "potcar_sha256": "c14dffeb50a0115aed25c76406780c74547e25c690387bfe2bf47acca4d8fab0",
+  "exported_natoms": 4,
+  "cell_energy_scale_factor": 1,
+  "exported_energy_eV": -34.95705368,
+  "structure_source": "nm49_relax_20261218_mp/cases/061/relax_01",
+  "magmom_source": "nm49_relax_20261218_mp/cases/061/relax_01"
+}

@@ -1,0 +1,57 @@
+{
+  "index": 226,
+  "formula": "FeAs2",
+  "phase": "marcasite",
+  "directory": "226_FeAs2",
+  "mp_id": "mp-2008",
+  "supercell": [
+    1,
+    1,
+    1
+  ],
+  "original_source_dir": "nm49_relax_20261218_mp/cases/005/relax_01",
+  "natoms": 6,
+  "total_ionic_steps": 1,
+  "selected_ionic_step_zero_based": 0,
+  "final_magmom_poscar_order": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+  ],
+  "reference": {
+    "index": 226,
+    "formula": "FeAs2",
+    "phase": "marcasite",
+    "species": [
+      "Fe",
+      "Fe",
+      "As",
+      "As",
+      "As",
+      "As"
+    ],
+    "experimental_magmoms": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "magndata_id": null,
+    "doi": "10.1016/0022-4596(72)90021-7",
+    "reference": "https://doi.org/10.1016/0022-4596(72)90021-7",
+    "source": "mp-2008",
+    "notes": "Diamagnetic single-crystal semiconductor",
+    "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+    "references": [
+      "https://doi.org/10.1016/0022-4596(72)90021-7"
+    ],
+    "max_canting_deg": null
+  },
+  "relax_energy_eV": -37.15910848,
+  "static_checks": []
+}

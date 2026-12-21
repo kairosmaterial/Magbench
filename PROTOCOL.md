@@ -1,4 +1,44 @@
-# MagBench protocol v0.2.1
+# MagBench protocol
+
+## MagBench-Tasks
+
+Protocol 0.3.0-preview.1 uses 191 magnetic materials with experimentally established collinear structures and 49 controls reported as non-magnetic in bulk measurements. Each task score averages the material scores over its fixed cohort. The total is the arithmetic mean of the five task scores.
+
+| Task | Materials | Weight |
+|---|---:|---:|
+| Magnetic ground state | 240 | 20% |
+| Magnetic phase stability | 191 | 20% |
+| Phonon spectrum | 111 | 20% |
+| Magnetic exchange | 172 | 20% |
+| Magnetovolume coupling | 133 | 20% |
+
+### Magnetic ground state
+
+The search screens up to 32 collinear sign patterns in the supplied cell. The magnetic cohort includes the experimental pattern. At least one of the three lowest energies must have matching signs up to symmetry and global reversal. Controls use all sites without reference signs. The search relaxes positions and cell for up to three candidates. It does not search other ordering wavevectors.
+
+Prophet-Spin uses its moment head at each geometry. Both mMACE checkpoints optimise moments by energy minimisation. A magnetic material passes if a converged candidate within 1 meV/atom of the lowest converged energy matches the experimental signs up to symmetry and global reversal and every magnetic-site magnitude lies within 25% of its DFT value. For a control, a candidate in the same window must have no absolute site moment above 0.05 μB.
+
+Controls enter only this task. A magnetic material that fails scores zero in every other applicable task. The lowest passing candidate supplies the model energy for the hull and the moments and initial geometry for phonons.
+
+### Magnetic phase stability
+
+Each model evaluates 9,424 fixed Materials Project competitors at their stored structures and moments. The model and DFT each use their own energies and minimise mixture energy at the target composition. The DFT target energy comes from the original relaxation. Both sides use MP2020 corrections. The score gives half for matching the side of the hull (zero counts with negative values) and half times 2 raised to minus the absolute hull-distance error divided by 10 meV/atom.
+
+### Phonon spectrum
+
+Positions and cell are refined at the selected fixed moments. A minimum frequency below −0.1 THz scores zero. Otherwise the score is 0.5 plus 0.5 times 2 raised to minus the Wasserstein distance between model and DFT frequency distributions divided by 1 THz.
+
+### Magnetic exchange and magnetovolume coupling
+
+Exchange uses the DFT structure and signed reference moments. Prophet-Spin uses a bilinear readout. The two mMACE models use energy mapping at fixed DFT moment magnitudes. Isotropic strains give the volume derivative dJ/dlnV. Each task averages sign agreement and numerical accuracy. The sign thresholds are 0.2 meV for exchange and 1 meV for the derivative. The [runner guide](https://github.com/kairosmaterial/Magbench/blob/main/preview240/RUNNER.md) gives the error scales and weights.
+
+## MagBench-PES
+
+The three test sets have no chemical formula in common. Models receive the signed final DFT moments. Ordering uses pairs with a DFT gap above 1 meV/atom. Energy-difference MAE measures the absolute error of state energy differences in meV/atom. The independent set uses a fixed ferromagnetic reference for energy differences and all eligible pairs in the selected groups for ordering.
+
+## Archive · protocol v0.2.1
+
+The following sections describe only the 191-material evaluation on data v0.2.3.
 
 MagBench measures magnetic ground-state search, energy relative to the Materials Project hull, phonon spectra, exchange parameters J, and volume–exchange derivatives dJ/dlnV. Each dimension contributes at most 0.20 to a total of 1.00. Larger totals rank first. Within each dimension, score each material first and average over its fixed cohort, including failures as zero. The delivered scorer and reference arrays define the numerical protocol.
 

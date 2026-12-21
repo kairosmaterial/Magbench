@@ -1,0 +1,51 @@
+{
+  "index": 234,
+  "formula": "RuGa3",
+  "phase": "FeGa3 type",
+  "species": [
+    "Ga",
+    "Ga",
+    "Ga",
+    "Ga",
+    "Ga",
+    "Ga",
+    "Ga",
+    "Ga",
+    "Ga",
+    "Ga",
+    "Ga",
+    "Ga",
+    "Ru",
+    "Ru",
+    "Ru",
+    "Ru"
+  ],
+  "experimental_magmoms": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "magndata_id": null,
+  "doi": null,
+  "reference": "https://clok.uclan.ac.uk/11705/1/11705_gamza.pdf",
+  "source": "mp-672204",
+  "notes": "Negative susceptibility in the RuGa3 control crystal",
+  "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+  "references": [
+    "https://clok.uclan.ac.uk/11705/1/11705_gamza.pdf"
+  ],
+  "max_canting_deg": null
+}

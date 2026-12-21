@@ -1,0 +1,10 @@
+8
+Lattice="0.84433 2.842898 -4.851116 0.422165 -1.421449 -2.425558 -4.363926 0 -2.425558" Properties=species:S:1:pos:R:3:magmom:R:1:experimental_magmom:R:1 material=benchmark_00231 formula=LiCoO2 structure=structure_01 spin=NM ionic_step=0 energy=-45.81777181 pbc="T T T" benchmark_case_id=231 benchmark_group=LiCoO2 energy_reference=NM_static_reference energy_source=static49/007_LiCoO2/state_000_NM
+Li 0 0 0 0.0 0
+Li 0.422165 1.421449 -2.425558 0.0 0
+Co -1.759798 0 -3.638337 0.0 0
+Co -1.337633 1.421449 -6.063895 0.0 0
+O -2.494580307396 9.292915653702e-17 -5.432248164546 -0.0 0
+O -2.072415307396 1.421449 -7.857806164546 -0.0 0
+O -1.025015692604 1.809314592549e-17 -1.844425835454 -0.0 0
+O -0.602850692604 1.421449 -4.269983835454 -0.0 0

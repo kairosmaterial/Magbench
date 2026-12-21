@@ -1,4 +1,8 @@
-# Submit a model
+# Submissions
+
+The submission process below applies to the 191-material archive (v0.2.1). The three MagBench-Tasks records use the separate 240-material protocol and prediction format in `preview240/`.
+
+## Model records
 
 A submission is one pull request that adds the folder `models/<model_key>/`. The key is lowercase with hyphens.
 

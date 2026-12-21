@@ -1,0 +1,39 @@
+{
+  "index": 246,
+  "formula": "PdSn4",
+  "phase": "orthorhombic Ccca model",
+  "species": [
+    "Sn",
+    "Sn",
+    "Sn",
+    "Sn",
+    "Sn",
+    "Sn",
+    "Sn",
+    "Sn",
+    "Pd",
+    "Pd"
+  ],
+  "experimental_magmoms": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "magndata_id": null,
+  "doi": "10.1103/PhysRevB.96.165145",
+  "reference": "https://doi.org/10.1103/PhysRevB.96.165145",
+  "source": "mp-2128",
+  "notes": "Single crystals are diamagnetic along all measured directions",
+  "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+  "references": [
+    "https://doi.org/10.1103/PhysRevB.96.165145"
+  ],
+  "max_canting_deg": null
+}

@@ -1,0 +1,4 @@
+2
+Lattice="-4.18930669 -4.18930669 0.02462752 -2.08233958 0 -2.08233958 0 -2.08233958 -2.08233958" Properties=species:S:1:pos:R:3:magmom:R:1:experimental_magmom:R:1 material=benchmark_00260 formula=Au structure=structure_01 spin=NM ionic_step=1 energy=-6.55905054 pbc="T T T" benchmark_case_id=260 benchmark_group=Au energy_reference=NM_static_reference energy_source=static49/036_Au/state_000_NM
+Au -6.27164627 -6.27164627 -4.14005164 0.0 0
+Au -2.094653345 -2.094653345 0.01231376 0.0 0

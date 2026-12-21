@@ -1,0 +1,10 @@
+/benchmark_runner/
+/inputs/
+/targets/
+/hull_inputs/
+/01_refined_structures_240/
+/audit/
+/run/
+/entries/*/phonons.jsonl
+/entries/*/predictions.json
+/entries/*/hull_energies.json

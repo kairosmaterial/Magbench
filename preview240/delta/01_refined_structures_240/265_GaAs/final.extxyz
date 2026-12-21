@@ -1,0 +1,6 @@
+4
+Lattice="0 5.750182 5.750182 2.875091 0 2.875091 2.875091 2.875091 0" Properties=species:S:1:pos:R:3:magmom:R:1:experimental_magmom:R:1 material=benchmark_00265 formula=GaAs structure=structure_01 spin=NM ionic_step=0 energy=-16.73349985 pbc="T T T" benchmark_case_id=265 benchmark_group=GaAs energy_reference=NM_static_reference energy_source=static49/041_GaAs/state_000_NM
+Ga 0 0 0 -0.0 0
+Ga 0 2.875091 2.875091 -0.0 0
+As 4.3126365 4.3126365 4.3126365 -0.0 0
+As 4.3126365 7.1877275 7.1877275 -0.0 0

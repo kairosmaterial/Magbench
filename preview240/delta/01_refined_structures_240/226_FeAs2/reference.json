@@ -1,0 +1,31 @@
+{
+  "index": 226,
+  "formula": "FeAs2",
+  "phase": "marcasite",
+  "species": [
+    "Fe",
+    "Fe",
+    "As",
+    "As",
+    "As",
+    "As"
+  ],
+  "experimental_magmoms": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "magndata_id": null,
+  "doi": "10.1016/0022-4596(72)90021-7",
+  "reference": "https://doi.org/10.1016/0022-4596(72)90021-7",
+  "source": "mp-2008",
+  "notes": "Diamagnetic single-crystal semiconductor",
+  "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+  "references": [
+    "https://doi.org/10.1016/0022-4596(72)90021-7"
+  ],
+  "max_canting_deg": null
+}

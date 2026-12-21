@@ -1,0 +1,117 @@
+{
+  "global_index": 272,
+  "material": "benchmark_272",
+  "formula": "Sb",
+  "structure_label": "nm49_common_cell",
+  "spin_label": "NM",
+  "source_frame": 189,
+  "input_ionic_step": 0,
+  "natoms": 2,
+  "mp_id": "mp-104",
+  "parent_state_id": 189,
+  "parent_structure_id": 189,
+  "source_state_structure_id": 189,
+  "sample_role": "nm49_relax",
+  "parent_magnetic_order": "NM",
+  "vasp_exit": 0,
+  "success": true,
+  "converged_electronic": true,
+  "converged_ionic": true,
+  "pymatgen_converged_ionic": true,
+  "normal_termination": true,
+  "ionic_steps": 5,
+  "last_electronic_steps": 4,
+  "reached_nsw_limit": false,
+  "energy_eV": -8.26297381,
+  "final_structure": {
+    "@module": "pymatgen.core.structure",
+    "@class": "Structure",
+    "charge": 0.0,
+    "lattice": {
+      "matrix": [
+        [
+          3.99409292,
+          -2.19669142,
+          -0.02393899
+        ],
+        [
+          3.99409292,
+          2.19669142,
+          -0.02393899
+        ],
+        [
+          2.80761268,
+          0.0,
+          3.59111576
+        ]
+      ],
+      "pbc": [
+        true,
+        true,
+        true
+      ],
+      "a": 4.558377400296948,
+      "b": 4.558377400296948,
+      "c": 4.558377053581369,
+      "alpha": 57.61940055693132,
+      "beta": 57.61940055693132,
+      "gamma": 57.619403676054226,
+      "volume": 63.3106740236146
+    },
+    "properties": {},
+    "sites": [
+      {
+        "species": [
+          {
+            "element": "Sb",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.73278794,
+          0.73278794,
+          0.73278794
+        ],
+        "properties": {},
+        "label": "Sb",
+        "xyz": [
+          7.911030958125849,
+          -1.3644801074576646e-18,
+          2.5964419137363732
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Sb",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.26721206,
+          0.26721206,
+          0.26721206
+        ],
+        "properties": {},
+        "label": "Sb",
+        "xyz": [
+          2.884767561874151,
+          1.3644801074576646e-18,
+          0.9467958662636268
+        ]
+      }
+    ]
+  },
+  "final_magmom_poscar_order": [
+    0.0,
+    0.0
+  ],
+  "energy_source": "static49/048_Sb/state_000_NM",
+  "energy_reference": "NM_static_reference",
+  "label_sources": {
+    "structure": "nm49_relax_20261218_mp/cases/189/relax_01",
+    "magmom": "nm49_relax_20261218_mp/cases/189/relax_01",
+    "energy": "static49/048_Sb/state_000_NM"
+  },
+  "exported_record_is_single_calculation": false
+}

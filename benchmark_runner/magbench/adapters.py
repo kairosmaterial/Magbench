@@ -2,7 +2,7 @@
 import numpy as np
 
 class ProphetSpinV1:
-    def __init__(self, checkpoint, device='cuda', head_checkpoint=None):
+    def __init__(self, checkpoint, device='cuda', head_checkpoint=None, *, head_decides_ground=False):
         import torch
         from prophet_spin import SpinRuntime
         self.torch=torch
@@ -10,10 +10,13 @@ class ProphetSpinV1:
         self.runtime.model.eval()
         for p in self.runtime.model.parameters(): p.requires_grad_(False)
         self.elements=set(self.runtime.model.config['atomic_numbers'])
+        if head_decides_ground and head_checkpoint is None:
+            raise ValueError('Head-based ground states require a moment head')
+        self.head_decides_ground = head_decides_ground
         self.moment_predictor=None
         if head_checkpoint is not None:
             from prophet_spin.predictor import MagmomPredictor
-            self.moment_predictor=MagmomPredictor(str(checkpoint),str(head_checkpoint),device=device,seed_mode='raw')
+            self.moment_predictor=MagmomPredictor(str(checkpoint),str(head_checkpoint),device=device,seed_mode='lut' if head_decides_ground else 'raw')
             for model in [self.moment_predictor.backbone,self.moment_predictor.head]:
                 for p in model.parameters():p.requires_grad_(False)
 

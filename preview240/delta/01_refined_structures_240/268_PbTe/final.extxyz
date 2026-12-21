@@ -1,0 +1,6 @@
+4
+Lattice="0 6.565674 6.565674 3.282837 0 3.282837 3.282837 3.282837 0" Properties=species:S:1:pos:R:3:magmom:R:1:experimental_magmom:R:1 material=benchmark_00268 formula=PbTe structure=structure_01 spin=NM ionic_step=0 energy=-15.33471508 pbc="T T T" benchmark_case_id=268 benchmark_group=PbTe energy_reference=NM_static_reference energy_source=static49/044_PbTe/state_000_NM
+Te 3.282837 3.282837 3.282837 -0.0 0
+Te 3.282837 6.565674 6.565674 -0.0 0
+Pb 0 0 0 0.0 0
+Pb 0 3.282837 3.282837 0.0 0

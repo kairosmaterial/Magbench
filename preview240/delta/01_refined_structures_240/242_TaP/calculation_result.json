@@ -1,0 +1,159 @@
+{
+  "global_index": 242,
+  "material": "benchmark_242",
+  "formula": "TaP",
+  "structure_label": "nm49_common_cell",
+  "spin_label": "NM",
+  "source_frame": 69,
+  "input_ionic_step": 0,
+  "natoms": 4,
+  "mp_id": "mp-1067587",
+  "parent_state_id": 69,
+  "parent_structure_id": 69,
+  "source_state_structure_id": 69,
+  "sample_role": "nm49_relax",
+  "parent_magnetic_order": "NM",
+  "vasp_exit": 0,
+  "success": true,
+  "converged_electronic": true,
+  "converged_ionic": true,
+  "pymatgen_converged_ionic": true,
+  "normal_termination": true,
+  "ionic_steps": 1,
+  "last_electronic_steps": 11,
+  "reached_nsw_limit": false,
+  "energy_eV": -38.27162369,
+  "final_structure": {
+    "@module": "pymatgen.core.structure",
+    "@class": "Structure",
+    "charge": 0.0,
+    "lattice": {
+      "matrix": [
+        [
+          3.340172,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.340172,
+          0.0
+        ],
+        [
+          -1.670086,
+          -1.670086,
+          5.7018
+        ]
+      ],
+      "pbc": [
+        true,
+        true,
+        true
+      ],
+      "a": 3.340172,
+      "b": 3.340172,
+      "c": 6.171620349210733,
+      "alpha": 105.70041256147238,
+      "beta": 105.70041256147238,
+      "gamma": 90.0,
+      "volume": 63.61355138881005
+    },
+    "properties": {},
+    "sites": [
+      {
+        "species": [
+          {
+            "element": "Ta",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.249245,
+          0.749245,
+          0.49849
+        ],
+        "properties": {},
+        "label": "Ta",
+        "xyz": [
+          -2.774198883059853e-17,
+          1.6700860000000002,
+          2.842290282
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Ta",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.999245,
+          0.999245,
+          0.99849
+        ],
+        "properties": {},
+        "label": "Ta",
+        "xyz": [
+          1.670086,
+          1.670086,
+          5.693190282000001
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "P",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.666755,
+          0.166755,
+          0.33351
+        ],
+        "properties": {},
+        "label": "P",
+        "xyz": [
+          1.670086,
+          -2.621546855152702e-18,
+          1.901607318
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "P",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.416755,
+          0.416755,
+          0.83351
+        ],
+        "properties": {},
+        "label": "P",
+        "xyz": [
+          -2.621546855152702e-18,
+          -2.621546855152702e-18,
+          4.752507318
+        ]
+      }
+    ]
+  },
+  "final_magmom_poscar_order": [
+    0.0,
+    0.0,
+    -0.0,
+    -0.0
+  ],
+  "energy_source": "static49/018_TaP/state_000_NM",
+  "energy_reference": "NM_static_reference",
+  "label_sources": {
+    "structure": "nm49_relax_20261218_mp/cases/069/relax_01",
+    "magmom": "nm49_relax_20261218_mp/cases/069/relax_01",
+    "energy": "static49/018_TaP/state_000_NM"
+  },
+  "exported_record_is_single_calculation": false
+}

@@ -1,0 +1,4 @@
+2
+Lattice="0 1.786855 1.786855 1.786855 0 1.786855 1.786855 1.786855 0" Properties=species:S:1:pos:R:3:magmom:R:1:experimental_magmom:R:1 material=benchmark_00266 formula=C structure=structure_01 spin=NM ionic_step=0 energy=-18.18071735 pbc="T T T" benchmark_case_id=266 benchmark_group=C energy_reference=NM_static_reference energy_source=static49/042_C/state_000_NM
+C 0.8934275 0.8934275 0.8934275 -0.0 0
+C 0 0 0 -0.0 0

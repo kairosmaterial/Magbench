@@ -1,0 +1,79 @@
+{
+  "index": 264,
+  "name": "Al2O3",
+  "energy_source": "static49/040_Al2O3/state_000_NM",
+  "energy_reference": "NM_static_reference",
+  "J_natoms": null,
+  "J_energy_eV": null,
+  "J_energy_per_atom_eV": null,
+  "J_species": null,
+  "electronic_converged": true,
+  "OUTCAR_sha256": "bf46a495c66ec454ac18187d92a344a0a091e1703d2e52e220fd9d6694551fd7",
+  "INCAR": {
+    "ALGO": "Normal",
+    "EDIFF": 1e-05,
+    "EDIFFG": -0.05,
+    "ENCUT": 520.0,
+    "IBRION": -1,
+    "ISIF": 3,
+    "ISMEAR": 0,
+    "ISPIN": 2,
+    "ISTART": 0,
+    "LASPH": true,
+    "LCHARG": false,
+    "LMAXMIX": 6,
+    "LORBIT": 11,
+    "LREAL": "Auto",
+    "LWAVE": false,
+    "MAGMOM": [
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0
+    ],
+    "NELM": 100,
+    "NPAR": 4,
+    "NSW": 0,
+    "PREC": "Accurate",
+    "SIGMA": 0.05,
+    "@module": "pymatgen.io.vasp.inputs",
+    "@class": "Incar"
+  },
+  "KPOINTS": {
+    "@module": "pymatgen.io.vasp.inputs",
+    "@class": "Kpoints",
+    "comment": "pymatgen with grid density = 1816 / number of atoms",
+    "nkpoints": 0,
+    "generation_style": "Gamma",
+    "kpoints": [
+      [
+        5,
+        5,
+        5
+      ]
+    ],
+    "usershift": [
+      0,
+      0,
+      0
+    ],
+    "kpts_weights": null,
+    "coord_type": null,
+    "labels": null,
+    "tet_number": 0,
+    "tet_weight": 0,
+    "tet_connections": null
+  },
+  "potcar_sha256": "7b3c7ff3efde38e7eff92c98fed93ec2630ea2fa21f9bb73eab54fb65ad088ff",
+  "exported_natoms": 10,
+  "cell_energy_scale_factor": 1,
+  "exported_energy_eV": -74.81354858,
+  "structure_source": "nm49_relax_20261218_mp/cases/157/relax_01",
+  "magmom_source": "nm49_relax_20261218_mp/cases/157/relax_01"
+}

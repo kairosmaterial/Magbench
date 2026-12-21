@@ -1,0 +1,8 @@
+6
+Lattice="2.888935 0 0 0 5.313721 0 0 0 5.993854" Properties=species:S:1:pos:R:3:magmom:R:1:experimental_magmom:R:1 material=benchmark_00226 formula=FeAs2 structure=structure_01 spin=NM ionic_step=0 energy=-37.15910848 pbc="T T T" benchmark_case_id=226 benchmark_group=FeAs2 energy_reference=NM_static_reference energy_source=static49/002_FeAs2/state_000_NM
+Fe 0 0 0 -0.0 0
+Fe 1.4444675 2.6568605 2.996927 -0.0 0
+As 0 0.951990313197 2.16222289196 -0.0 0
+As 0 4.361730686803 3.83163110804 -0.0 0
+As 1.4444675 3.608850813197 0.83470410804 -0.0 0
+As 1.4444675 1.704870186803 5.15914989196 -0.0 0

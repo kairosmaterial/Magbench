@@ -1,0 +1,27 @@
+{
+  "index": 254,
+  "formula": "ZnS",
+  "phase": "zinc blende",
+  "species": [
+    "Zn",
+    "Zn",
+    "S",
+    "S"
+  ],
+  "experimental_magmoms": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "magndata_id": null,
+  "doi": "10.1103/PhysRev.98.1015",
+  "reference": "https://doi.org/10.1103/PhysRev.98.1015",
+  "source": "mp-10695",
+  "notes": "Gouy measurements at 77–300 K show no temperature-dependent paramagnetic component",
+  "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+  "references": [
+    "https://doi.org/10.1103/PhysRev.98.1015"
+  ],
+  "max_canting_deg": null
+}

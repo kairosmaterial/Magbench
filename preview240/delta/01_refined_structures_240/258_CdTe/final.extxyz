@@ -1,0 +1,6 @@
+4
+Lattice="-6.629048 -6.629048 0 -3.314524 0 -3.314524 0 -3.314524 -3.314524" Properties=species:S:1:pos:R:3:magmom:R:1:experimental_magmom:R:1 material=benchmark_00258 formula=CdTe structure=structure_01 spin=NM ionic_step=0 energy=-9.95357943 pbc="T T T" benchmark_case_id=258 benchmark_group=CdTe energy_reference=NM_static_reference energy_source=static49/034_CdTe/state_000_NM
+Cd 0 0 0 -0.0 0
+Cd -3.314524 -3.314524 0 -0.0 0
+Te -1.657262 -1.657262 -1.657262 0.0 0
+Te -4.971786 -4.971786 -1.657262 0.0 0

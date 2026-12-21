@@ -1,0 +1,117 @@
+{
+  "global_index": 262,
+  "material": "benchmark_262",
+  "formula": "Zn",
+  "structure_label": "nm49_common_cell",
+  "spin_label": "NM",
+  "source_frame": 149,
+  "input_ionic_step": 0,
+  "natoms": 2,
+  "mp_id": "mp-79",
+  "parent_state_id": 149,
+  "parent_structure_id": 149,
+  "source_state_structure_id": 149,
+  "sample_role": "nm49_relax",
+  "parent_magnetic_order": "NM",
+  "vasp_exit": 0,
+  "success": true,
+  "converged_electronic": true,
+  "converged_ionic": true,
+  "pymatgen_converged_ionic": true,
+  "normal_termination": true,
+  "ionic_steps": 6,
+  "last_electronic_steps": 6,
+  "reached_nsw_limit": false,
+  "energy_eV": -2.49865702,
+  "final_structure": {
+    "@module": "pymatgen.core.structure",
+    "@class": "Structure",
+    "charge": 0.0,
+    "lattice": {
+      "matrix": [
+        [
+          1.33167478,
+          -2.30652952,
+          0.0
+        ],
+        [
+          1.33167478,
+          2.30652952,
+          -0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          4.98449327
+        ]
+      ],
+      "pbc": [
+        true,
+        true,
+        true
+      ],
+      "a": 2.663350548898789,
+      "b": 2.663350548898789,
+      "c": 4.98449327,
+      "alpha": 90.0,
+      "beta": 90.0,
+      "gamma": 120.0000245649275,
+      "volume": 30.62021260514547
+    },
+    "properties": {},
+    "sites": [
+      {
+        "species": [
+          {
+            "element": "Zn",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.333333,
+          0.666667,
+          0.25
+        ],
+        "properties": {},
+        "label": "Zn",
+        "xyz": [
+          1.33167478,
+          0.7688447110196801,
+          1.2461233175
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Zn",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.666667,
+          0.333333,
+          0.75
+        ],
+        "properties": {},
+        "label": "Zn",
+        "xyz": [
+          1.33167478,
+          -0.7688447110196801,
+          3.7383699525
+        ]
+      }
+    ]
+  },
+  "final_magmom_poscar_order": [
+    0.0,
+    0.0
+  ],
+  "energy_source": "static49/038_Zn/state_000_NM",
+  "energy_reference": "NM_static_reference",
+  "label_sources": {
+    "structure": "nm49_relax_20261218_mp/cases/149/relax_01",
+    "magmom": "nm49_relax_20261218_mp/cases/149/relax_01",
+    "energy": "static49/038_Zn/state_000_NM"
+  },
+  "exported_record_is_single_calculation": false
+}

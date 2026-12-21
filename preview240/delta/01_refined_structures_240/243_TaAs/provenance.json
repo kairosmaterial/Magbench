@@ -1,0 +1,51 @@
+{
+  "index": 243,
+  "formula": "TaAs",
+  "phase": "TaAs type",
+  "directory": "243_TaAs",
+  "mp_id": "mp-1936",
+  "supercell": [
+    1,
+    1,
+    1
+  ],
+  "original_source_dir": "nm49_relax_20261218_mp/cases/073/relax_01",
+  "natoms": 4,
+  "total_ionic_steps": 1,
+  "selected_ionic_step_zero_based": 0,
+  "final_magmom_poscar_order": [
+    0.0,
+    0.0,
+    -0.0,
+    -0.0
+  ],
+  "reference": {
+    "index": 243,
+    "formula": "TaAs",
+    "phase": "TaAs type",
+    "species": [
+      "Ta",
+      "Ta",
+      "As",
+      "As"
+    ],
+    "experimental_magmoms": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "magndata_id": null,
+    "doi": null,
+    "reference": "https://mediatum.ub.tum.de/doc/1486306/file.pdf#page=85",
+    "source": "mp-1936",
+    "notes": "Quantum oscillations on a diamagnetic background in single-crystal magnetization (section 4.2)",
+    "initial_moments_note": "Zero denotes a nonmagnetic assignment, not a measured per-site moment.",
+    "references": [
+      "https://mediatum.ub.tum.de/doc/1486306/file.pdf#page=85"
+    ],
+    "max_canting_deg": null
+  },
+  "relax_energy_eV": -35.18005376,
+  "static_checks": []
+}
