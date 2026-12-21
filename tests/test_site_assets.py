@@ -9,12 +9,18 @@ from threading import Thread
 from urllib.parse import urljoin,urlsplit
 from urllib.request import urlopen
 import zlib
-from leaderboard.cards import ROOT
-from leaderboard.site import build
+from leaderboard.site import ROOT, build
 
 
 class Links(HTMLParser):
-    def __init__(self):super().__init__();self.links=[]
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.links = []
+        self.text = []
+
+    def handle_data(self, data):
+        self.text.append(data)
+
     def handle_starttag(self,tag,attributes):
         self.links.extend(v for k,v in attributes if k in ('src','href') and v)
 
@@ -24,22 +30,41 @@ class QuietHandler(SimpleHTTPRequestHandler):
 
 
 def test_every_internal_link_works_under_repository_subpath(tmp_path):
-    output=tmp_path/'Magbench';build(output=output)
+    output = tmp_path/'Magbench'
+    (output/'models').mkdir(parents=True)
+    for stale in ('archive.html', 'models/unused.html', 'data.json'):
+        (output/stale).touch()
+    build(output=output)
+    pages = {p.relative_to(output).as_posix() for p in output.rglob('*.html')}
+    expected = {'index.html','pes.html','datasets.html','submit.html','protocol.html','runner.html'}
+    assert pages == expected | {f'models/{d.name}.html' for d in (ROOT/'preview240/entries').iterdir() if d.is_dir()}
+    assert not (output/'data.json').exists()
     server=ThreadingHTTPServer(('127.0.0.1',0),partial(QuietHandler,directory=tmp_path))
     worker=Thread(target=server.serve_forever,daemon=True);worker.start()
     base=f'http://127.0.0.1:{server.server_port}/Magbench/'
     try:
         for page in output.rglob('*.html'):
+            import re
+            assert not re.search(r'archive|191-material|v0\.2\.1|v(?:1s|1l|2l)\b', page.read_text(), re.I)
             url=urljoin(base,str(page.relative_to(output)))
             with urlopen(url) as response:
                 assert response.status==200;parser=Links();parser.feed(response.read().decode())
+            parser.close()
+            visible = ''.join(parser.text)
+            assert not re.search(r'&(?:lt|gt|amp)', visible, re.I), page
+            if page.name == 'protocol.html':
+                assert visible.count('< 0.05 eV/Å') == 2
+                assert '< 0.001 eV' in visible and '< 0.05 μB' in visible
             for link in parser.links:
                 if urlsplit(link).scheme:continue
                 assert not link.startswith('/')
                 target=urljoin(url,link)
                 assert urlsplit(target).path.startswith('/Magbench/')
-                with urlopen(target) as response:assert response.status==200;response.read()
-        for name in ('.nojekyll','data.json'):
+                with urlopen(target) as response:
+                    assert response.status == 200
+                    if urlsplit(target).fragment:
+                        assert f'id="{urlsplit(target).fragment}"' in response.read().decode()
+        for name in ('.nojekyll',):
             with urlopen(urljoin(base,name)) as response:assert response.status==200;response.read()
     finally:server.shutdown();server.server_close();worker.join()
 
@@ -72,10 +97,10 @@ def test_public_content_has_no_internal_terms_or_private_paths(tmp_path):
     output=tmp_path/'site';build(output=output)
     obsolete=re.compile(bytes.fromhex('5c6276355c627c70726f706865742d7370696e2d283f3a65787c7631283f3a2d3661293f7c763229283f215b612d7a302d392d5d297c50726f706865742d5370696e2076283f3a31283f3a2065787c205c283620c3855c29293f7c3229283f215b612d7a302d395d29').decode(),re.I)
     forbidden=('host initialisation asset','receipt','input labels','retained copy')
-    public_weights=r'(?:prophet-v[12]-mag(?:-head)?|prophet-spin-(?:v1l|v1s|v2l)(?:-head)?|checkpoint|moment-head)\.pt'
+    public_weights=r'(?:checkpoint|moment-head)\.pt'
     working_files=re.compile(rf'(?<![\w.-])(?!{public_weights})[\w.-]+\.pt\b|[\w.-]*lmdb\b|[\w.-]+/train\b',re.I)
-    sources=list((ROOT/'datasets').glob('*.yml'))+list((ROOT/'models').glob('*/*.yml'))
-    sources+=list(ROOT.glob('*.md'))+list((ROOT/'docs').rglob('*.md'))+list((ROOT/'models').glob('*/*.md'))+list(output.rglob('*.html'))+[output/'data.json']
+    sources=list((ROOT/'datasets').glob('*.yml'))+list((ROOT/'preview240/entries').glob('*/card.json'))
+    sources+=list(ROOT.glob('*.md'))+list(output.rglob('*.html'))
     for path in sources:
         text=path.read_text()
         assert not any(word.casefold() in text.casefold() for word in forbidden),path

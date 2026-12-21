@@ -4,8 +4,9 @@ import argparse
 from pathlib import Path
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from leaderboard.cards import ROOT, load_card
-from leaderboard.datasets import load_datasets
+from leaderboard.site import ROOT
+from leaderboard.tasks import entries
+from leaderboard.datasets import load_datasets, references
 
 
 def main():
@@ -15,8 +16,7 @@ def main():
     records = load_datasets(args.root, ROOT)
     for key in records:
         print(key + ': valid dataset')
-    for path in sorted((args.root / 'models').glob('*/*.yml')):
-        load_card(path.parent.name, args.root, ROOT)
+    references(entries(args.root)[0], records)
     print(f'{len(records)} dataset records; all training references resolve')
 
 

@@ -13,5 +13,11 @@
   "prediction_status": "Awaiting public release",
   "base_version": "v1.0",
   "base_sha256": "bdf6b8ccad5585eefd49ef5bcc4d8fab260abc04626ec4940d49a3dea310acb6",
-  "checkpoint_sha256": "db79647e01a890c7261bc8600c523f83c4865148edc304d98b03d9900a2c9e76"
+  "checkpoint_sha256": "db79647e01a890c7261bc8600c523f83c4865148edc304d98b03d9900a2c9e76",
+  "training_sets": [
+    {
+      "dataset_key": "elementa-spin",
+      "usage": "fine-tuning"
+    }
+  ]
 }

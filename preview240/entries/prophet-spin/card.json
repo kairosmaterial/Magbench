@@ -1,14 +1,23 @@
 {
   "name": "Prophet-Spin",
   "training": "Trained on ELEMENTA-Spin with paired energy differences.",
-  "weights": "This entry uses the same checkpoint and moment head as Prophet-Spin v2L.",
+  "weights": "The evaluation uses a model checkpoint and a separate moment head.",
   "moments": "Moment head with element lookup at each geometry. No minimum starting magnitude.",
   "exchange": "Bilinear exchange readout",
   "head_decides_ground": true,
   "publication_status": "awaiting_artifacts",
   "prediction_status": "Awaiting public release",
-  "archive_model": "prophet-spin-v2l",
   "weight_status": "Awaiting public release",
   "checkpoint_sha256": "d62dd578ed5a42f4bf5f603a40021e2b4a6ab7b3943a3fc408947c85220e9110",
-  "moment_head_sha256": "4a011cba2a35860ce51bac5a0333972a6e5cf2890a5a2dfb1ef5ccc85f1c4921"
+  "moment_head_sha256": "4a011cba2a35860ce51bac5a0333972a6e5cf2890a5a2dfb1ef5ccc85f1c4921",
+  "training_sets": [
+    {
+      "dataset_key": "prophet-pretrain",
+      "usage": "pretraining"
+    },
+    {
+      "dataset_key": "elementa-spin",
+      "usage": "training"
+    }
+  ]
 }

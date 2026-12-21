@@ -1,7 +1,7 @@
 import copy
 import numpy as np
 import pytest
-from leaderboard.cards import ROOT
+from leaderboard.site import ROOT
 from leaderboard.tasks import entries, validate, home, pes_page
 
 
@@ -12,7 +12,7 @@ def test_current_records():
         groups = scores['ground_state_breakdown']
         assert (round(scores['total_score'], 3), groups['original']['hits'],
                 groups['nonmagnetic']['hits']) == target
-    assert 'archive.html' in home(models)
+    assert 'models/prophet-spin.html' in home(models)
     assert 'Compositions absent from training' in pes_page(models, sets)
     bad = copy.deepcopy(models['mmace-public'][1])
     bad['ground_state_breakdown']['original']['hits'] += 1
@@ -50,7 +50,7 @@ def test_release_and_checkpoint_disclosures():
     assert 'pretraining data of the public mMACE checkpoint' in pes_page(models, sets)
     pages = {key: model_page(*entry, models, sets) for key, entry in models.items()}
     assert all('Awaiting public release' in text for text in pages.values())
-    assert 'prophet-spin-v2l.html' in pages['prophet-spin']
+    assert 'separate moment head' in pages['prophet-spin']
     assert 'PSDI v2.0' in pages['mmace-public']
     assert 'PSDI v1.0' in pages['mmace-fine-tuned']
     assert 'PSDI v2.0' not in pages['mmace-fine-tuned']
@@ -119,7 +119,8 @@ def test_magpt_denominators():
         assert section in page
 
 
-def test_magpt_replay(monkeypatch, capsys):
+@pytest.mark.parametrize('key', sorted(entries(ROOT)[0]))
+def test_current_replay(key, monkeypatch, capsys):
     import os
     from pathlib import Path
     from preview240.replay import replay
@@ -129,5 +130,5 @@ def test_magpt_replay(monkeypatch, capsys):
     if not results or not (targets / 'hull_pool.json').exists():
         pytest.skip('External results and prepared targets are required')
     monkeypatch.syspath_prepend(str(preview))
-    replay(preview / 'entries/magpt', targets, Path(results))
-    assert 'magpt 0.08421591380648077' in capsys.readouterr().out
+    replay(preview / 'entries' / key, targets, Path(results))
+    assert f'{key} {entries(ROOT)[0][key][1]["total_score"]} ' in capsys.readouterr().out

@@ -1,4 +1,4 @@
-"""Run the preview in a separate interpreter to isolate legacy leaderboard imports."""
+"""Run the preview in a separate interpreter to isolate the assembled runner."""
 from pathlib import Path
 import subprocess
 import sys

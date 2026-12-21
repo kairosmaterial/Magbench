@@ -1,11 +1,5 @@
-import json
-import os
-from pathlib import Path
-import numpy as np
 import pytest
-from magbench.scoring import continuous,ground_alignment,select_ground_candidate,parameter_error
-from leaderboard.cards import ROOT,read,compare,metrics_from
-from leaderboard.validation import validate
+from preview240.runner.scoring import continuous, ground_alignment, select_ground_candidate, parameter_error
 
 
 def test_ground_symmetry_global_flip_and_moment_tolerance():
@@ -29,15 +23,3 @@ def test_error_constants_and_saturation():
     assert continuous(1)==.5
     assert continuous(2000)==0.
     assert parameter_error([.2,2.4],[0,2],.2,.2)==pytest.approx(1.)
-
-
-@pytest.mark.parametrize('key',['prophet-spin-v1s','prophet-spin-v1l','prophet-spin-v2l','prophet-spin-v1s-6a'])
-def test_full_local_replay_when_inputs_supplied(key):
-    mapping=os.environ.get('MAGBENCH_LOCAL_PREDICTIONS')
-    data=os.environ.get('MAGBENCH_DATA_DIR')
-    if not mapping or not data:pytest.skip('Local replay needs external data and predictions; no prediction artefacts are tracked')
-    prediction=json.loads(Path(mapping).read_text())[key]
-    result=validate(key,offline=True,data=Path(data),predictions=Path(prediction))
-    assert result.passed,result.markdown()
-    checks={r['check']:r['status'] for r in result.rows}
-    assert checks['Scorer replay']==checks['Replay equals scores.json']==checks['Replay equals declared metrics']=='PASS'

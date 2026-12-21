@@ -1,1 +1,1 @@
-"""Static leaderboard and submission review tools."""
+"""Static MagBench leaderboard and result checks."""
