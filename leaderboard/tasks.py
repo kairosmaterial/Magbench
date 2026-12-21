@@ -187,7 +187,10 @@ def pes_page(models, sets):
                          '—' if mae is None else f'{mae:.2f}'])
         body += f"<h2>{escape(group['name'])}</h2><p>{descriptions[i]}</p>"
         body += table(['Model', 'Order', 'Energy-difference MAE (meV/atom)'], rows, f'pes-{i}')
-    return body + """<h2>Data availability</h2><p>We plan to deposit ELEMENTA-Spin, the split, the third MagBench-PES set and the evaluation results on Hugging Face on publication.</p></section>"""
+    return body + """<h2>Data availability</h2>
+    <p>All three sets are available in <a href="https://huggingface.co/datasets/kairosmaterial/Magbench/tree/97b0a734c8a2c502cb11eab9b1c06c2c52faf49b/pes">kairosmaterial/Magbench on Hugging Face</a>.
+    See the <a href="runner.html#magbench-pes">runner guide</a> for download and scoring commands.</p>
+    <p>We plan to deposit ELEMENTA-Spin, the split and the evaluation results on Hugging Face on publication.</p></section>"""
 
 
 def subset_scores(scores, supported):

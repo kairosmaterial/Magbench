@@ -123,7 +123,42 @@ The runner fingerprints the checkpoint, moment head, inputs, settings and exchan
 
 ## MagBench-PES
 
-The three test sets have no chemical formula in common. Models receive the signed final DFT moments. Ordering uses pairs with a DFT gap above 1 meV/atom. Energy-difference MAE measures the absolute error of state energy differences in meV/atom. The independent set uses a fixed ferromagnetic reference for energy differences and all eligible pairs in the selected groups for ordering.
+The three sets have no reduced formula in common. Keep the periodic geometry and the signed final DFT moments fixed. Evaluate each state once. Convert each total energy from eV per cell to meV per atom before taking differences.
+
+| Set | Structures | States | Groups | All pairs | Eligible pairs | Differences |
+|---|---:|---:|---:|---:|---:|---:|
+| Core | 188 | 13,031 | 177 | 3,998 | 2,644 | 3,998 |
+| Independent | 289 | 2,231 | 284 | 7,051 | 4,653 | 1,515 |
+| Compositions absent from training | 387 | 2,247 | 387 | 6,760 | 5,497 | 6,760 |
+
+Use the supplied groups. A state with a null group contributes only to the single-state metrics. For ordering, take each unordered pair within a group once. A pair is eligible when the absolute DFT gap exceeds 1 meV/atom. Count it as correct only if the predicted gap has the same sign and its magnitude exceeds 0.01 meV/atom. Ties and pairs with an unsupported state count as wrong. Divide the number correct by the number eligible across the set and multiply by 100.
+
+For the energy-difference MAE, take the absolute error of each signed difference, including differences below the ordering threshold. Average over differences with equal weight. If any required energy is unsupported, the MAE is undefined.
+
+- Core uses all pairs in the groups with compatible calculation protocols.
+- Independent covers 112 compounds after excluding reduced formulas found in the core. Use the selected magnetic states and subtract the fixed contributor-tagged ferromagnetic reference from each other state in the same group. Ordering still uses all eligible pairs.
+- Compositions absent from training uses all pairs within each structure. The 361 structures with multiple states contribute pairs. The 26 singletons contribute only to single-state metrics.
+
+The additional energy MAE is the mean absolute per-atom error over all states, with no fitted offset. Force MAE averages the absolute Cartesian component errors over all atoms in all states. These metrics require complete predictions of the corresponding quantity.
+
+### Files and commands
+
+All three MagBench-PES sets are available in [kairosmaterial/Magbench on Hugging Face](https://huggingface.co/datasets/kairosmaterial/Magbench/tree/97b0a734c8a2c502cb11eab9b1c06c2c52faf49b/pes). Download the inputs, targets and manifest from the repository root.
+
+```bash
+hf download kairosmaterial/Magbench --repo-type dataset --revision 97b0a734c8a2c502cb11eab9b1c06c2c52faf49b --include "pes/*" --local-dir data
+```
+
+The Prophet-Spin checkpoint and its matching runtime are not public. For now, run prediction with your own checkpoint and adapter. Replace `my_model:factory` with your adapter factory.
+
+```bash
+python -m pes predict --adapter my_model:factory --data data/pes --checkpoint checkpoint.pt --output predictions --batch-size 32
+python -m pes score --data data/pes --predictions predictions
+```
+
+Each set uses one JSON Lines file under each of `inputs/` and `targets/`. The input fields are `id`, `cell`, `numbers`, `positions` and `moments`. Targets contain `id`, `structure`, `group`, `reference`, `energy`, `forces` and, when available, `stress`. Predictions start with a metadata line and give an energy or an explicit unsupported reason for every ID in order. A missing row invalidates the file. The runner guide gives units and adapter details.
+
+Enter the full-set `order_percent` and `mae_meV_atom` under the model key in each set's `results` in `preview240/pes.json`. Use JSON `null` for an undefined MAE. Compare models on a common supported subset separately.
 
 ### MagPT coverage
 

@@ -4,7 +4,6 @@ import json
 import torch
 import torch.nn as nn
 
-from .backbone import SpinBackbone
 
 ARCH_KEYS = (
     "lmax", "hidden_irreps", "n_layers", "radial_basis_size", "radial_mlp_size",
@@ -21,6 +20,8 @@ class ProphetSpin(nn.Module):
         self.config = config
         atomic_numbers = config["atomic_numbers"]
         kwargs = {k: config[k] for k in ARCH_KEYS}
+        from .backbone import SpinBackbone
+
         self.model = SpinBackbone(
             n_species=len(atomic_numbers),
             cutoff=float(max(config["cutoffs"])),
@@ -97,9 +98,22 @@ class ProphetSpin(nn.Module):
 def load_spin_model(path: str) -> tuple[ProphetSpin, dict]:
     with open(path, "rb") as f:
         config = json.loads(f.readline().decode())
-        state_dict = torch.load(io.BytesIO(f.read()), map_location="cpu")
+        state_dict = torch.load(io.BytesIO(f.read()), map_location="cpu", weights_only=True)
     model = ProphetSpin(config)
-    state_dict = {k: v for k, v in state_dict.items() if ".tp." not in k}
-    model.load_state_dict(state_dict, strict=False)
+    expected = model.state_dict()
+    missing = sorted(expected.keys() - state_dict.keys())
+    unexpected = sorted(state_dict.keys() - expected.keys())
+    incompatible = []
+    for name in sorted(expected.keys() & state_dict.keys()):
+        value, target = state_dict[name], expected[name]
+        if (not torch.is_tensor(value) or value.shape != target.shape
+                or value.dtype != target.dtype):
+            incompatible.append(name)
+    if missing or unexpected or incompatible:
+        raise ValueError(
+            "This checkpoint needs the matching runtime. Unmatched tensors: "
+            f"missing={missing}, unexpected={unexpected}, incompatible={incompatible}"
+        )
+    model.load_state_dict(state_dict, strict=True)
     model.eval()
     return model, config

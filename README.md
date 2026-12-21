@@ -23,11 +23,19 @@ The [model records](preview240/entries/) include cards, scores and checksums. Th
 
 ## MagBench-PES
 
+The [runner guide](preview240/RUNNER.md#magbench-pes) describes prediction and scoring.
+
+All three MagBench-PES sets are available in [kairosmaterial/Magbench on Hugging Face](https://huggingface.co/datasets/kairosmaterial/Magbench/tree/97b0a734c8a2c502cb11eab9b1c06c2c52faf49b/pes). Download the inputs, targets and manifest from the repository root.
+
+```bash
+hf download kairosmaterial/Magbench --repo-type dataset --revision 97b0a734c8a2c502cb11eab9b1c06c2c52faf49b --include "pes/*" --local-dir data
+```
+
 Models receive signed final DFT moments. The three sets cover 188 core materials, 112 independent compounds and 387 structures with compositions absent from Prophet-Spin training. We did not screen the third set against the pretraining data of the public mMACE checkpoint. [Results](preview240/pes.json) give the percentage of state pairs ordered correctly for DFT gaps above 1 meV/atom and the mean absolute error of energy differences in meV/atom.
 
 MagPT uses the Cartesian z axis. Its full-set energy-difference MAE is undefined because some pairs lack predictions. We did not screen the sets for overlap with MagPT training data.
 
-We plan to deposit ELEMENTA-Spin, the split, the third MagBench-PES set and the evaluation results on Hugging Face on publication.
+We plan to deposit ELEMENTA-Spin, the split and the evaluation results on Hugging Face on publication.
 
 ## Evaluation and site
 
