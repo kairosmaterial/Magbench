@@ -11,4 +11,4 @@ if __name__ == '__main__':
     parser.add_argument('--output',type=Path)
     args=parser.parse_args()
     result=build(output=args.output)
-    print(f"Built MagBench-Tasks, MagBench-PES and archive with {len(result['models'])} model pages, protocol and submission guide")
+    print(f"Built MagBench-Tasks and MagBench-PES with {len(result['models'])} model pages, protocol and submission guide")

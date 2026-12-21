@@ -162,7 +162,7 @@ def home(models):
     <p>Protocol {VERSION}. Each model uses its own energies for competing phases.
     MagPT uses all 513 phases needed for its covered systems. The other models use all 9,424 phases.
     Controls enter only the ground-state task.</p>
-    <p><a href="archive.html">191-material leaderboard (v0.2.1)</a></p></section>"""
+</section>"""
 
 
 def pes_page(models, sets):
@@ -229,7 +229,7 @@ def comparisons(models, sets):
     return body + table(['Set', 'x', 'y', 'z'], axes, 'subset-axes')
 
 
-def model_page(card, scores, models=None, sets=None):
+def model_page(card, scores, models=None, sets=None, datasets=None):
     s = scores['ground_state_breakdown']
     body = f"""<section class="current"><h1>{escape(card['name'])}</h1>
     <p>MagBench-Tasks · {VERSION} · Total {scores['total_score']:.3f}</p>
@@ -244,8 +244,16 @@ def model_page(card, scores, models=None, sets=None):
                          ('Predictions', 'prediction_status'), ('Ground-state moments', 'moments'),
                          ('Exchange and volume coupling', 'exchange')]:
         value = escape(card[field])
-        if field == 'weights' and card.get('archive_model') == 'prophet-spin-v2l':
-            value = value.replace('Prophet-Spin v2L', '<a href="prophet-spin-v2l.html">Prophet-Spin v2L</a>')
+        if field == 'training' and datasets:
+            for ref in card.get('training_sets', []):
+                key = ref['dataset_key']
+                label = escape(datasets[key]['name'])
+                link = f'<a href="../datasets.html#{escape(key)}">{label}</a>'
+                if label in value:
+                    value = value.replace(label, link, 1)
+                else:
+                    value += f' {escape(ref["usage"].capitalize())} dataset · {link}'
+        if field == 'weights' and 'weight_status' in card:
             value += ' ' + escape(card['weight_status']) + '.'
         body += f'<h2>{label}</h2><p>{value}</p>'
     if 'coverage' in card:

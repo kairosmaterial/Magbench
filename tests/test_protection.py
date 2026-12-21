@@ -11,8 +11,7 @@ import sys
 import pytest
 from cryptography.exceptions import InvalidTag
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
-from leaderboard.cards import ROOT
-from leaderboard.site import build,public_fields
+from leaderboard.site import ROOT, build
 from scripts.protect_site import protect,write_site,ITERATIONS,SALT
 from scripts.browser_session import find_browser
 from scripts.check_gate import check_gate
@@ -42,7 +41,8 @@ def test_protected_round_trip_and_legacy_key_format(tmp_path):
         with pytest.raises(InvalidTag):decrypt(page,b'0'*32)
     assert not list(output.rglob('*.json'))
     assert (output/'.nojekyll').exists()
-    assert (output/'assets/app.js').read_bytes()==(plain/'assets/app.js').read_bytes()
+    for asset in (plain/'assets').iterdir():
+        assert (output/'assets'/asset.name).read_bytes() == asset.read_bytes()
 
 
 def test_publication_modes_remove_stale_plaintext_and_respect_paths(tmp_path):
@@ -72,18 +72,12 @@ def test_public_build_has_no_undeclared_placeholders(tmp_path):
     for path in tmp_path.rglob('*'):
         if path.is_file() and path.suffix in ('.html','.json','.js','.css'):
             assert 'to be provided' not in path.read_text().casefold(),path
-    pending=(tmp_path/'models/prophet-spin-v2l.html').read_text()
-    assert '<p>Kairos Materials</p>' in pending
-    assert '<dt>Code licence</dt><dd>MIT</dd>' in pending
-    assert '<dt>Weights licence</dt><dd>CC-BY-4.0</dd>' in pending
-    assert 'corresponding</p>' not in pending
-    preview=public_fields({'name':'to be provided','valid':1,'nested':{'url':None}})
-    assert preview=={'valid':1}
-    assert all('to be provided' not in json.dumps(entry['card']) for entry in data['models'])
+    assert len(data['models']) == 4
+    assert 'Awaiting public release' in (tmp_path/'models/prophet-spin.html').read_text()
 
 
 def test_build_rejects_placeholder_in_an_asset(checkout,tmp_path):
-    p=checkout/'site/assets/app.js';p.write_text(p.read_text()+'\n// to be provided\n')
+    p=checkout/'site/assets/style.css';p.write_text(p.read_text()+'\n/* to be provided */\n')
     with pytest.raises(ValueError,match='placeholder'):build(root=checkout,output=tmp_path/'out')
 
 

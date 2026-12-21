@@ -49,6 +49,8 @@ def check_gate(site, password, output=None):
                     png=browser.call('Page.captureScreenshot',{'format':'png','captureBeyondViewport':True,'clip':{'x':0,'y':0,'width':width,'height':height,'scale':1}})
                     (Path(output)/name).write_bytes(base64.b64decode(png['data']))
                 def no_overflow():
+                    if browser.js('!!document.querySelector("main h1")'):
+                        wait('document.readyState==="complete" && !!document.querySelector("link[rel=stylesheet]")?.sheet')
                     assert browser.js('document.documentElement.scrollWidth<=innerWidth')
                     assert browser.js('!document.body.innerText.includes("to be provided")')
                 for width in (1440,390):
@@ -61,18 +63,31 @@ def check_gate(site, password, output=None):
                     assert browser.js('!document.querySelector("#task-board")')
                     submit(password);wait('document.querySelectorAll("#task-board tbody tr").length>0')
                     no_overflow();screenshot(f'tasks-{width}.png',width)
-                    navigate('pes.html');wait('!!document.querySelector("#pes-2")');no_overflow()
-                    navigate('archive.html');wait('document.querySelectorAll("#leaderboard tbody tr").length>0')
-                    expected=browser.js('JSON.parse(document.querySelector("#page-data").textContent).models.length')
-                    wait('document.querySelectorAll(".plot-mark").length==='+str(expected));time.sleep(.5)
-                    no_overflow();screenshot(f'unlocked-leaderboard-{width}.png',width)
+                    expected = browser.js('document.querySelectorAll("#task-board tbody tr").length')
+                    assert expected == 4
                     assert browser.js('!!localStorage.getItem("magbench-site-key")')
-                    navigate('protocol.html');wait('!!document.querySelector("article.document")');assert browser.js('!document.querySelector("#gate")');no_overflow();screenshot(f'protocol-{width}.png',width)
-                    navigate('datasets.html');wait('!!document.querySelector("#datasets")');assert browser.js('!document.querySelector("#gate")');no_overflow()
-                    clear();navigate('models/prophet-spin-v2l.html');wait('document.querySelector("#gate")?.hidden===false');assert browser.js('!document.querySelector("main")');no_overflow()
-                    submit(password);wait('!!document.querySelector("#materials")');no_overflow();screenshot(f'pending-model-{width}.png',width)
+                    for name in ('pes', 'protocol', 'submit', 'runner', 'datasets',
+                                 'models/prophet-spin', 'models/mmace-public',
+                                 'models/mmace-fine-tuned', 'models/magpt'):
+                        navigate(name + '.html')
+                        wait('!!document.querySelector("main h1")')
+                        assert browser.js('!document.querySelector("#gate")')
+                        no_overflow()
+                        if name == 'pes':
+                            assert browser.js('document.querySelectorAll(".results tbody tr").length') == 12
+                        if name in ('protocol', 'submit', 'runner'):
+                            widths = browser.js('''[...document.querySelectorAll(".document table")].map(t =>
+                                [t.offsetWidth, t.parentElement.clientWidth, t.parentElement.className])''')
+                            result.setdefault('tables', {})[f'{name}-{width}'] = widths
+                            assert widths
+                            assert browser.js('''[...document.querySelectorAll(".document table")].every(t =>
+                                t.offsetWidth >= t.parentElement.clientWidth - 1 &&
+                                t.parentElement.classList.contains("table-frame"))'''), widths
+                        screenshot(f'{name.replace("/", "-")}-{width}.png',width)
+                    clear();navigate('models/prophet-spin.html');wait('document.querySelector("#gate")?.hidden===false');assert browser.js('!document.querySelector("main")');no_overflow()
+                    submit(password);wait('!!document.querySelector("#task-results")');no_overflow()
                     clear();navigate('datasets.html');wait('document.querySelector("#gate")?.hidden===false');assert browser.js('!document.querySelector("#datasets")');no_overflow()
-                    result['widths'].append({'width':width,'wrong_password_rejected':True,'right_password_unlocks':True,'rows':expected,'scatter_marks':expected,'second_page_without_prompt':True,'direct_model_gated':True,'direct_datasets_gated':True,'horizontal_overflow':False})
+                    result['widths'].append({'width':width,'wrong_password_rejected':True,'right_password_unlocks':True,'rows':expected,'pages':10,'second_page_without_prompt':True,'direct_model_gated':True,'direct_datasets_gated':True,'horizontal_overflow':False})
                 assert not any(event.get('method')=='Runtime.exceptionThrown' for event in browser.events)
                 external=[event for event in browser.events if event.get('method')=='Network.requestWillBeSent' and not event['params']['request']['url'].startswith((base,'about:','data:'))]
                 assert not external

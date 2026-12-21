@@ -39,32 +39,15 @@ def load_datasets(root, policy_root=None):
             visit(parent, ancestors | {key})
     for key in records:
         visit(key, set())
-    order = json.loads((policy_root/'benchmark.json').read_text()).get('dataset_order', [])
-    return {key:records[key] for key in [*order, *sorted(records.keys()-set(order))] if key in records}
+    return records
 
 
-def training_data(card, records):
-    references = []
-    for reference in card['training_sets']:
-        key = reference['dataset_key']
-        if key not in records:
-            raise ValueError('Missing training dataset: ' + key)
-        references.append({**reference, 'name': records[key]['name']})
-    return references
-
-
-def training_frames(card, records):
-    """Sum distinct full populations only when every population is known."""
-    training_data(card, records)
-    if any('subset' in item or records[item['dataset_key']].get('size_scope', '').startswith('Public') for item in card['training_sets']):
-        return None
-    keys = {item['dataset_key'] for item in card['training_sets']}
-    if any(not isinstance(records[key].get('n_structures'), int) for key in keys):
-        return None
-    # Parent/child populations cannot be added without a deduplicated union.
-    def parents(key):
-        direct = set(records[key].get('parent_datasets', []))
-        return direct | {ancestor for p in direct for ancestor in parents(p)}
-    if any(parents(key) & keys for key in keys):
-        return None
-    return sum(records[key]['n_structures'] for key in keys) if keys else None
+def references(models, records):
+    users = {key: [] for key in records}
+    for key, (card, _) in models.items():
+        for source in card.get('training_sets', []):
+            dataset = source['dataset_key']
+            if dataset not in records:
+                raise ValueError('Missing training dataset: ' + dataset)
+            users[dataset].append((key, card['name'], source['usage']))
+    return users
