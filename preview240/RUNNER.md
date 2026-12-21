@@ -59,3 +59,53 @@ Use `--materials 007 221` for a ground-state diagnostic or a JSON `--config` to 
 - Volume coupling combines two equally weighted scores. For signs, take the fraction of matching signs among slopes with `abs(DFT dJ/dlnV) >= 1 meV`. If none qualify, the sign contribution is zero. For numerical accuracy, use `2**(-RMS(abs(error)/max(0.2*abs(reference),1 meV)))` with an equally weighted RMS over all slopes.
 
 A missing required parameter makes that material's entire corresponding dimension zero. Scores are averaged per material, not across all bonds pooled together. Different fixed cohorts mean a material's total contribution depends on its dimension memberships.
+
+## MagBench-PES
+
+The data files are not yet public. The commands below assume a local copy under `pes-data/`. Run them from the repository root with Python 3.11 or later. Scoring requires only NumPy. Prediction also requires ASE and the model dependencies.
+
+For Prophet-Spin, put the matching model runtime on the Python path ahead of any Tasks vendor directory. The checkpoint requires the magnetic density readout and strict weight loading. Supply the energy checkpoint alone. The model receives signed final DFT moments at fixed geometry. There is no moment prediction or relaxation.
+
+```bash
+export PYTHONPATH="/path/to/model-runtime${PYTHONPATH:+:$PYTHONPATH}"
+python -m pes predict --data pes-data --checkpoint checkpoint.pt \
+  --output predictions --device cuda --batch-size 32 --efs
+python -m pes score --data pes-data --predictions predictions
+```
+
+Both commands default to all three sets. Add `--set core`, `--set independent` or `--set third` to select one. Omit `--efs` for energy alone. Add `--resume` to repeat a prediction command after interruption. The runner checks the metadata and reuses complete rows in input order. Use a separate output directory for each model and axis.
+
+### Prediction adapters
+
+Use `--adapter module:factory` for a trusted Python factory called as `factory(checkpoint, device=device)`. As in the Tasks runner, implement `energy(atoms, moments)` and optionally `efs(atoms, moments)`. The first returns a cell energy and the second returns a dictionary with energy, forces and optional stress. The runner accepts ASE six-component stress or a full tensor. An adapter with `predict_batch(items, efs=...)` receives a list of ASE atoms and moment array pairs and returns one dictionary per pair, in order.
+
+Moments are signed scalars by default. Set `vector_moments = True` on the adapter for Cartesian vectors. The runner puts the signed values along `--axis x`, `--axis y` or `--axis z` (default). Set `elements` to the supported atomic numbers or implement `unsupported_reason(atoms, moments)` returning a reason string or `None`. Mark every state outside coverage. For MagPT, apply the protocol's coverage rule to the whole structure. Unexpected model failures stop prediction.
+
+### Files
+
+The data directory contains `manifest.json`, keyed by relative file path with `bytes`, `sha256` and `rows`. The `inputs/` and `targets/` directories each contain `core.jsonl`, `independent.jsonl` and `third.jsonl`. Use one JSON object per state in the same order throughout. Prediction reads only the manifest and inputs.
+
+| Record | Fields and units |
+|---|---|
+| Input | `id` string, `cell` with three lattice vectors as rows in Å, `numbers` with N atomic numbers, Cartesian `positions` in Å (N × 3), signed `moments` in μB (N). All cells are periodic in three directions. |
+| Target | `id`, integer `structure`, integer or null `group`, boolean `reference` marking the fixed ferromagnetic state, cell `energy` in eV, `forces` in eV/Å (N × 3), `stress` in eV/Å³ (3 × 3) on the first two sets. |
+| Prediction header | `input_sha256`, `checkpoint_sha256`, `adapter`, `axis`, `batch_size`, `efs`. |
+| Prediction row | `id`, `energy` and optional `forces` and `stress` in the target units and shapes. For an unsupported state give only `id` and a nonempty `unsupported` reason. |
+
+Predictions use the same three filenames under the output directory, with the header on the first line. The scorer rejects missing, duplicate or reordered rows. It prints JSON keyed by set.
+
+### Pair counts and scores
+
+| Set | States | Groups | All pairs | Eligible | Differences |
+|---|---:|---:|---:|---:|---:|
+| Core | 13,031 | 177 | 3,998 | 2,644 | 3,998 |
+| Independent | 2,231 | 284 | 7,051 | 4,653 | 1,515 |
+| Compositions absent from training | 2,247 | 387 | 6,760 | 5,497 | 6,760 |
+
+Divide each cell energy by the atom count. Compare every unordered pair within each non-null group once. For DFT gaps above 1 meV/atom, count a hit only for the correct sign and a predicted gap above 0.01 meV/atom in magnitude. Ties and unsupported pairs stay in the denominator as errors.
+
+Use all within-group pairs for energy-difference MAE on the core and third sets, including small DFT gaps. Only 361 third-set groups have multiple states. On the independent set, compare each non-reference state with its group's fixed ferromagnetic reference. Average absolute errors over differences. An unsupported required state makes the MAE undefined. Complete predictions also give the state-mean energy error in meV/atom and, with forces, the component-mean force error in meV/Å.
+
+Copy `order_percent` and `mae_meV_atom` from each full-set score into that set's `results` under the entry key in `preview240/pes.json`. Keep undefined MAEs as `null`. Check the denominators before submitting.
+
+For the comparison on MagPT-supported structures, repeat scoring with `--coverage magpt-predictions` pointing to MagPT's z-axis predictions. This excludes any structure with an unsupported state in those files, including states outside the comparison groups. Record `correct` and `mae_meV_atom` in `magpt_subset.results`. Use the same selection for `magpt_subset.axes` with separate MagPT predictions along x, y and z.

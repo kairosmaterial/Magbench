@@ -52,6 +52,7 @@ nav{flex-wrap:wrap;align-items:center}
  .document{margin:24px 0 42px}
  .document h2{font-size:24px}
  .document th,.document td{font-size:13px;padding:10px 8px}
+ .document #magbench-pes~.table-frame :is(th,td:first-child){overflow-wrap:normal}
 }
 .results{background:#fbfaf8}
 .results th,.results td{border-right:1px solid var(--hairline)}

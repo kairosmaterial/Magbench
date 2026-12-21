@@ -12,9 +12,13 @@ Use a separate directory under `preview240/entries/<key>/` for each evaluated ch
 
 Describe how the checkpoint was trained, its source and licence, the moment convention and any known coverage or training overlap limits. Set `head_decides_ground` to indicate whether a moment head determines the ground-state moments at each geometry. Include the checkpoint digest and the moment-head digest when applicable. The [entry directories](https://github.com/kairosmaterial/Magbench/tree/main/preview240/entries) show the fields used by each model.
 
+## MagBench-PES
+
+The data files are not yet public. See the [runner guide](https://github.com/kairosmaterial/Magbench/blob/main/preview240/RUNNER.md#magbench-pes) for the `python -m pes predict` and `python -m pes score` commands. Provide the three prediction files separately for review. Use the full-set scores and include the common MagPT subset results.
+
 In [the PES results](https://github.com/kairosmaterial/Magbench/blob/main/preview240/pes.json), include the model key in each set's results. Report order accuracy as a percentage and energy-difference MAE in meV/atom. MagPT has a separate coverage rule and no full-set MAE.
 
-## Prediction files
+## MagBench-Tasks prediction files
 
 Host the predictions separately and provide their location for review. The listed models' predictions await public release. Arrange the downloaded files under `results/<key>/` for replay.
 
