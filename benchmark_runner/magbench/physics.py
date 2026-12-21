@@ -141,15 +141,22 @@ class ScreeningSignFailure(RuntimeError):
         self.screening = screening
 
 
-def relax_candidate(model, atoms, moments, cfg, progress, magnetic_indices=None):
+def relax_candidate(model, atoms, moments, cfg, progress, magnetic_indices=None, head_seeds=None):
     a = atoms.copy()
-    bound = cfg['moment_bound']
-    magnetic_indices = np.arange(len(a)) if magnetic_indices is None else np.asarray(magnetic_indices, dtype=int)
-    initial_moments = np.zeros(len(a))
-    initial_moments[magnetic_indices] = np.clip(np.asarray(moments)[magnetic_indices], -bound, bound)
-    a.set_initial_magnetic_moments(initial_moments)
-    a.calc = SpinCalculator(model)
-    cell_filter = SpinCellFilter(a, bound, magnetic_indices)
+    if head_seeds is not None:
+        # Keep the candidate seeds fixed while the head follows the geometry.
+        a.set_initial_magnetic_moments(head_seeds)
+        model.moment_predictor.reset()
+        a.calc = model.moment_predictor
+        cell_filter = FrechetCellFilter(a)
+    else:
+        bound = cfg['moment_bound']
+        magnetic_indices = np.arange(len(a)) if magnetic_indices is None else np.asarray(magnetic_indices, dtype=int)
+        initial_moments = np.zeros(len(a))
+        initial_moments[magnetic_indices] = np.clip(np.asarray(moments)[magnetic_indices], -bound, bound)
+        a.set_initial_magnetic_moments(initial_moments)
+        a.calc = SpinCalculator(model)
+        cell_filter = SpinCellFilter(a, bound, magnetic_indices)
     previous = None
     descriptor = {}
     max_steps = min(MAX_RELAX_STEPS, cfg['relax_steps'])
@@ -157,7 +164,7 @@ def relax_candidate(model, atoms, moments, cfg, progress, magnetic_indices=None)
         for step in range(max_steps + 1):
             forces = cell_filter.get_forces()
             energy = float(a.get_potential_energy())
-            m = a.get_initial_magnetic_moments()
+            m = a.get_magnetic_moments() if head_seeds is not None else a.get_initial_magnetic_moments()
             fmax = float(np.linalg.norm(a.get_forces(), axis=1).max())
             cell_force = float(np.linalg.norm(forces[len(a):len(a)+3], axis=1).max())
             de = None if previous is None else abs(energy - previous[0])
@@ -189,12 +196,17 @@ def search_ground_state(model, atoms, cfg, active_indices=None, sign_reference=N
         if not np.array_equal(active, sign_reference['magnetic_site_indices']):
             raise ValueError('Reference sign ordering differs from the magnetic site list')
         seeds = magnetic_screening_seeds(len(active), cfg, sign_reference)
+    head_route = getattr(model, 'head_decides_ground', False)
+    amplitude = 5.0 if head_route else cfg['amplitude']
     candidates = []
     for seed_id, signs in enumerate(seeds):
         progress(detail='sign_search', state=seed_id+1)
         seed = np.zeros(len(atoms))
-        seed[active] = signs * cfg['amplitude']
-        if getattr(model, 'moment_predictor', None) is not None:
+        seed[active] = signs * amplitude
+        if head_route:
+            # Preserve the screening signs without imposing a minimum magnitude.
+            moments = np.sign(seed) * abs(model.initial_moments(atoms, seed))
+        elif getattr(model, 'moment_predictor', None) is not None:
             # Preserve candidate signs. The head sets starting magnitudes.
             moments = model.initial_moments(atoms, seed, np.sign(seed))
         else:
@@ -225,7 +237,12 @@ def search_ground_state(model, atoms, cfg, active_indices=None, sign_reference=N
         def report(**detail):
             progress(detail='joint_relaxation', rank=rank, seed=seed_id, **detail)
         try:
-            result = relax_candidate(model, atoms, moments, cfg, report, magnetic_indices=active)
+            head_seeds = None
+            if head_route:
+                head_seeds = np.zeros(len(atoms))
+                head_seeds[active] = seeds[seed_id] * amplitude
+            result = relax_candidate(model, atoms, moments, cfg, report, magnetic_indices=active,
+                                     head_seeds=head_seeds)
             converged.append(dict(result, seed_index=seed_id, screening_energy_eV=energy))
         except (ValueError, RuntimeError) as exc:
             failures.append(dict(seed_index=seed_id, screening_rank=rank, error=str(exc)))

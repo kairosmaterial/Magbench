@@ -14,6 +14,8 @@ def digest(path):
 def main():
  p=argparse.ArgumentParser(prog='magbench');sub=p.add_subparsers(dest='command',required=True)
  r=sub.add_parser('run');r.add_argument('--inputs',type=Path,required=True);r.add_argument('--checkpoint',type=Path,required=True);r.add_argument('--output',type=Path,required=True);r.add_argument('--device',default='cuda');r.add_argument('--moment-head',type=Path);r.add_argument('--no-moment-head',action='store_true');r.add_argument('--materials',nargs='*');r.add_argument('--stages',nargs='+',choices=['ground_state','hull','J','magnetovolume','phonons'],default=['ground_state']);r.add_argument('--ground-state-barrier',type=Path);r.add_argument('--config',type=Path);r.add_argument('--exchange-method',choices=['energy-mapping','exchange-head'],default='exchange-head')
+ r.add_argument('--head-decides-ground', action='store_true',
+                help='Predict moments at each geometry instead of optimizing them in the ground-state search')
  s=sub.add_parser('score');s.add_argument('--targets',type=Path,required=True);s.add_argument('--predictions',type=Path,required=True);s.add_argument('--output',type=Path,required=True)
  select=sub.add_parser('select');select.add_argument('--targets',type=Path,required=True);select.add_argument('--inputs',type=Path,required=True);select.add_argument('--run',type=Path,required=True);select.add_argument('--output',type=Path,required=True)
  r.add_argument('--hull-inputs',type=Path,help='Stage-two fixed-spin competitor pool (default sibling hull_inputs)')
@@ -42,6 +44,9 @@ def main():
   if a.moment_head:raise FileNotFoundError(head_path)
   head_path=None
  fingerprint=dict(moment_head_sha256=digest(head_path) if head_path else None,checkpoint_sha256=digest(a.checkpoint),input_sha256=input_hash.hexdigest(),settings=cfg,runner_version='0.3.0-preview.1',exchange_method=a.exchange_method)
+ if a.head_decides_ground:
+  if head_path is None:p.error('--head-decides-ground requires a moment head')
+  fingerprint['head_decides_ground']=True
  a.output.mkdir(parents=True,exist_ok=True);stamp=a.output/'run.json'
  if stamp.exists() and load(stamp)!=fingerprint:raise ValueError('Refusing to mix results from different model, inputs or settings')
  prediction_file=a.output/'predictions.json';pred=load(prediction_file) if prediction_file.exists() else {};error_file=a.output/'errors.json';errors=load(error_file) if error_file.exists() else {}
@@ -91,7 +96,7 @@ def main():
   if not phonon_stamp.exists() and any((a.output/'completed').glob('*/phonons.json')):
    raise ValueError('Existing phonons predate the model-moment refinement protocol')
   save(phonon_stamp,phonon_protocol)
- model=ProphetSpinV1(a.checkpoint,a.device,head_checkpoint=head_path)
+ model=ProphetSpinV1(a.checkpoint,a.device,head_checkpoint=head_path,head_decides_ground=a.head_decides_ground)
 
  if 'hull' in a.stages:
   from .self_hull import infer
