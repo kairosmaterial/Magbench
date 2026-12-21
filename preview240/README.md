@@ -1,6 +1,6 @@
 # MagBench 240 preview
 
-Protocol 0.3.0-preview.1 retains the five 20% weights. Use a separate environment and run directory. Historical leaderboard scores use v0.2.1. No full model score is reported here.
+Protocol 0.3.0-preview.1 retains the five 20% weights. Use a separate environment and run directory. Historical leaderboard scores use v0.2.1. Three [entries](entries/) include cards, scores and file hashes. Their predictions are awaiting public release. See [score replay](RUNNER.md#score-replay) for the external file layout.
 
 | Task | Materials | Evaluation |
 |---|---:|---|
@@ -41,4 +41,4 @@ The hull uses the selected model energy and the original DFT relaxation energy f
 
 Supply raw total energies in eV per cell. The scorer applies MP2020 corrections to both targets and competitors. Use --already-corrected only if both are corrected. Full scoring requires all 9,424 entries in hull_energies.json beside predictions.json. A --hull-system As-Mn diagnostic yields no leaderboard total.
 
-Base data and pilot predictions derive from [Kairos Materials MagBench v0.2.3](https://huggingface.co/datasets/kairosmaterial/Magbench/tree/6e75f45b1eff7d7eab6790517303d2ecb9b7ee6d) under CC BY 2.0. Competitor structures and energies derive from the [Materials Project](https://materialsproject.org/). The preview adds the control calculations, revised target energies and model-specific hull evaluation. Full GPU and distributed runs remain unverified.
+Base data and pilot predictions derive from [Kairos Materials MagBench v0.2.3](https://huggingface.co/datasets/kairosmaterial/Magbench/tree/6e75f45b1eff7d7eab6790517303d2ecb9b7ee6d) under CC BY 2.0. Competitor structures and energies derive from the [Materials Project](https://materialsproject.org/). The preview adds the control calculations, revised target energies and model-specific hull evaluation. Full GPU runs are complete for the three entries. Distributed execution remains unverified.

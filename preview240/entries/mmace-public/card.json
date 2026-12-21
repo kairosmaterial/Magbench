@@ -1,0 +1,17 @@
+{
+  "name": "mMACE (public)",
+  "training": "Third-party checkpoint trained on MatPES-PBE without a Hubbard U correction.",
+  "weights": "Junwen Yin, magnetic MACE, PSDI v2.0. CC BY 4.0.",
+  "moments": "Energy minimisation at fixed geometry, then joint relaxation of moments, positions and cell.",
+  "exchange": "Energy mapping",
+  "head_decides_ground": false,
+  "citation": "Ho et al. (2026), Equivariant Many-body Message Passing Interatomic Potentials for Magnetic Materials",
+  "paper": "https://arxiv.org/abs/2604.08143",
+  "base_checkpoint": "https://data-collections.psdi.ac.uk/records/sgk1t-48m42",
+  "base_licence": "https://creativecommons.org/licenses/by/4.0/",
+  "publication_status": "awaiting_artifacts",
+  "prediction_status": "Awaiting public release",
+  "base_version": "v2.0",
+  "base_sha256": "fb43d7aadc63cbfbd00550a17e109553b6c051d6d6f4ab6ebd741849d92dc8bf",
+  "checkpoint_sha256": "fb43d7aadc63cbfbd00550a17e109553b6c051d6d6f4ab6ebd741849d92dc8bf"
+}

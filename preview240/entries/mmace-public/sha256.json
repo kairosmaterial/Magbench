@@ -1,0 +1,18 @@
+{
+  "hull_energies.json": {
+    "sha256": "23ed50b76dedb2dca90ce6b8b95f74ee66820e154358c4989d85ebf3d4f4f3a6",
+    "size": 364919
+  },
+  "phonons.jsonl": {
+    "sha256": "c6aac3300157b6943de01dcab5fc11ffcd0f22c5341a43fdc5bb92c554c5e351",
+    "size": 27630860
+  },
+  "predictions.json": {
+    "sha256": "ab7cd40f03ea2673e39677b504495cb62180f7e367e7fcd2e6b75a9725756268",
+    "size": 1965872
+  },
+  "scores.json": {
+    "sha256": "c45937f067f6fe1a3fae1cd2a670fe9b0522e5d82a75641ee768b0bd9a550aff",
+    "size": 276992
+  }
+}

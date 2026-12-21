@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Core set",
+    "n": 188,
+    "unit": "materials",
+    "frames": 13031,
+    "results": {
+      "prophet-spin": {
+        "order_percent": 92.39788199697428,
+        "mae_meV_atom": 5.142135415459146
+      },
+      "mmace-public": {
+        "order_percent": 70.95,
+        "mae_meV_atom": 25.72
+      },
+      "mmace-fine-tuned": {
+        "order_percent": 74.47049924357034,
+        "mae_meV_atom": 19.401537714991235
+      }
+    }
+  },
+  {
+    "name": "Independent set",
+    "n": 112,
+    "unit": "formulas",
+    "frames": 2231,
+    "results": {
+      "prophet-spin": {
+        "order_percent": 94.1972920696325,
+        "mae_meV_atom": 4.443452602618477
+      },
+      "mmace-public": {
+        "order_percent": 70.79,
+        "mae_meV_atom": 33.21
+      },
+      "mmace-fine-tuned": {
+        "order_percent": 70.49215559853857,
+        "mae_meV_atom": 18.347657504530027
+      }
+    }
+  },
+  {
+    "name": "Compositions absent from training",
+    "n": 387,
+    "unit": "structures",
+    "frames": 2247,
+    "results": {
+      "prophet-spin": {
+        "order_percent": 85.15553938511916,
+        "mae_meV_atom": 6.095406243275428
+      },
+      "mmace-public": {
+        "order_percent": 56.81,
+        "mae_meV_atom": 18.41
+      },
+      "mmace-fine-tuned": {
+        "order_percent": 52.155721302528654,
+        "mae_meV_atom": 21.829889204876157
+      }
+    }
+  }
+]
