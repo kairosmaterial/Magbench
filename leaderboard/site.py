@@ -189,7 +189,7 @@ def build(root=ROOT, output=None):
     (output/'index.html').write_text(page('MagBench-Tasks', tasks.home(models)))
     (output/'pes.html').write_text(page('MagBench-PES', tasks.pes_page(models, pes)))
     for key, (card, scores) in models.items():
-        (output/'models'/f'{key}.html').write_text(page(card['name'], tasks.model_page(card, scores), depth=1))
+        (output/'models'/f'{key}.html').write_text(page(card['name'], tasks.model_page(card, scores, models, pes), depth=1))
     for entry in data['models']:
         (output/'models'/f'{entry["card"]["model_key"]}.html').write_text(page(entry['card']['model_name'],model_body(entry),depth=1,settings=cfg))
     for source,target,title in [('PROTOCOL.md','protocol.html','Protocol'),('CONTRIBUTING.md','submit.html','Submit a model'),('benchmark_runner/README.md','runner.html','Runner guide')]:

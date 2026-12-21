@@ -52,7 +52,19 @@ def replay(folder, targets, results):
                 np.savez(work / path, **item['arrays'])
         if expected:
             raise ValueError('Missing spectra')
-        result = evaluate(targets, predictions, work)
+        partial = folder.name == 'magpt'
+        if partial:
+            coverage = json.loads((folder / 'card.json').read_bytes())['coverage']
+            supported = set(coverage['materials'])
+            pool = json.loads((targets / 'hull_pool.json').read_bytes())
+            systems = {pool['targets'][k] for k in supported if k in pool['targets']}
+            required = {k for system in systems for k in pool['systems'][system]}
+            if not predictions.keys() <= supported:
+                raise ValueError('Predictions outside MagPT coverage')
+            if len(required) != coverage['competitors'] or required != json.loads(
+                    (work / FILES[1]).read_bytes()).keys():
+                raise ValueError('Incomplete MagPT hull coverage')
+        result = evaluate(targets, predictions, work, partial=partial)
         raw = (json.dumps(result, indent=2, allow_nan=False) + '\n').encode()
         if raw != (folder / 'scores.json').read_bytes():
             raise ValueError(f'{folder.name}: score bytes differ')

@@ -11,8 +11,11 @@ Protocol 0.3.0-preview.1 covers 191 magnetic materials and 49 non-magnetic contr
 | [Prophet-Spin](preview240/entries/prophet-spin/card.json) | 0.598 | 0.788 | 0.641 | 0.770 | 0.425 | 0.367 | 160 | 29 |
 | [mMACE (public)](preview240/entries/mmace-public/card.json) | 0.335 | 0.592 | 0.239 | 0.388 | 0.244 | 0.214 | 118 | 24 |
 | [mMACE (fine-tuned)](preview240/entries/mmace-fine-tuned/card.json) | 0.321 | 0.550 | 0.207 | 0.369 | 0.220 | 0.258 | 113 | 19 |
+| [MagPT](preview240/entries/magpt/card.json) | 0.084 | 0.146 | 0.064 | 0.137 | 0.036 | 0.038 | 22 | 13 |
 
-Prophet-Spin predicts moments at each geometry with its moment head. Both mMACE entries minimise the energy with respect to the moments. The public entry uses PSDI v2.0. The benchmark authors fine-tuned PSDI v1.0 on ELEMENTA-Spin for 320,954 of 402,753 scheduled updates. The fine-tuned weights have not yet been released.
+MagPT supports 47 of 240 materials and 457 of 2,644 core pairs, 83 of 4,653 independent pairs and 603 of 5,497 pairs in the third set, with all other materials and pairs scoring zero.
+
+Prophet-Spin predicts moments at each geometry with its moment head. MagPT and both mMACE entries minimise the energy with respect to the moments. The public entry uses PSDI v2.0. The benchmark authors fine-tuned PSDI v1.0 on ELEMENTA-Spin for 320,954 of 402,753 scheduled updates. The fine-tuned weights have not yet been released.
 
 The [protocol](PROTOCOL.md) describes selection and the model-specific hull with 9,424 fixed competitors. The [runner guide](preview240/RUNNER.md) documents the optional head route.
 
@@ -21,6 +24,8 @@ The [model records](preview240/entries/) include cards, scores and checksums. Th
 ## MagBench-PES
 
 Models receive signed final DFT moments. The three sets cover 188 core materials, 112 independent compounds and 387 structures with compositions absent from Prophet-Spin training. We did not screen the third set against the pretraining data of the public mMACE checkpoint. [Results](preview240/pes.json) give the percentage of state pairs ordered correctly for DFT gaps above 1 meV/atom and the mean absolute error of energy differences in meV/atom.
+
+MagPT uses the Cartesian z axis. Its full-set energy-difference MAE is undefined because some pairs lack predictions. We did not screen the sets for overlap with MagPT training data.
 
 We plan to deposit ELEMENTA-Spin, the split, the third MagBench-PES set and the evaluation results on Hugging Face on publication.
 

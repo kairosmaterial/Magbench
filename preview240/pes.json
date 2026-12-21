@@ -16,6 +16,48 @@
       "mmace-fine-tuned": {
         "order_percent": 74.47049924357034,
         "mae_meV_atom": 19.401537714991235
+      },
+      "magpt": {
+        "order_percent": 14.031770045385779,
+        "mae_meV_atom": null
+      }
+    },
+    "magpt_subset": {
+      "structures": 26,
+      "pairs": 457,
+      "full_pairs": 2644,
+      "differences": 641,
+      "results": {
+        "prophet-spin": {
+          "correct": 444,
+          "mae_meV_atom": 4.996150208973866
+        },
+        "mmace-public": {
+          "correct": 328,
+          "mae_meV_atom": 26.639279084699254
+        },
+        "mmace-fine-tuned": {
+          "correct": 339,
+          "mae_meV_atom": 25.196951237347115
+        },
+        "magpt": {
+          "correct": 371,
+          "mae_meV_atom": 17.259679178405094
+        }
+      },
+      "axes": {
+        "x": {
+          "correct": 351,
+          "mae_meV_atom": 15.078849679621172
+        },
+        "y": {
+          "correct": 352,
+          "mae_meV_atom": 15.036645811024977
+        },
+        "z": {
+          "correct": 371,
+          "mae_meV_atom": 17.259679178405094
+        }
       }
     }
   },
@@ -36,6 +78,48 @@
       "mmace-fine-tuned": {
         "order_percent": 70.49215559853857,
         "mae_meV_atom": 18.347657504530027
+      },
+      "magpt": {
+        "order_percent": 1.0315925209542232,
+        "mae_meV_atom": null
+      }
+    },
+    "magpt_subset": {
+      "structures": 8,
+      "pairs": 83,
+      "full_pairs": 4653,
+      "differences": 31,
+      "results": {
+        "prophet-spin": {
+          "correct": 71,
+          "mae_meV_atom": 10.81795799235005
+        },
+        "mmace-public": {
+          "correct": 27,
+          "mae_meV_atom": 44.535102483987664
+        },
+        "mmace-fine-tuned": {
+          "correct": 22,
+          "mae_meV_atom": 66.9248653250237
+        },
+        "magpt": {
+          "correct": 48,
+          "mae_meV_atom": 38.8721665571624
+        }
+      },
+      "axes": {
+        "x": {
+          "correct": 37,
+          "mae_meV_atom": 40.91263899959684
+        },
+        "y": {
+          "correct": 35,
+          "mae_meV_atom": 40.81097174154955
+        },
+        "z": {
+          "correct": 48,
+          "mae_meV_atom": 38.8721665571624
+        }
       }
     }
   },
@@ -56,6 +140,48 @@
       "mmace-fine-tuned": {
         "order_percent": 52.155721302528654,
         "mae_meV_atom": 21.829889204876157
+      },
+      "magpt": {
+        "order_percent": 8.622885210114609,
+        "mae_meV_atom": null
+      }
+    },
+    "magpt_subset": {
+      "structures": 34,
+      "pairs": 603,
+      "full_pairs": 5497,
+      "differences": 679,
+      "results": {
+        "prophet-spin": {
+          "correct": 554,
+          "mae_meV_atom": 6.33547666691586
+        },
+        "mmace-public": {
+          "correct": 352,
+          "mae_meV_atom": 22.880656887117887
+        },
+        "mmace-fine-tuned": {
+          "correct": 336,
+          "mae_meV_atom": 25.72908503808495
+        },
+        "magpt": {
+          "correct": 474,
+          "mae_meV_atom": 14.19746103480668
+        }
+      },
+      "axes": {
+        "x": {
+          "correct": 477,
+          "mae_meV_atom": 12.753126921554319
+        },
+        "y": {
+          "correct": 465,
+          "mae_meV_atom": 13.410504471022014
+        },
+        "z": {
+          "correct": 474,
+          "mae_meV_atom": 14.19746103480668
+        }
       }
     }
   }
