@@ -16,13 +16,13 @@ Protocol 0.3.0-preview.1 uses 191 magnetic materials with experimentally establi
 
 The search screens up to 32 collinear sign patterns in the supplied cell. The magnetic cohort includes the experimental pattern. At least one of the three lowest energies must have matching signs up to symmetry and global reversal. Controls use all sites without reference signs. The search relaxes positions and cell for up to three candidates. It does not search other ordering wavevectors.
 
-Prophet-Spin uses its moment head at each geometry. Both mMACE checkpoints optimise moments by energy minimisation. A magnetic material passes if a converged candidate within 1 meV/atom of the lowest converged energy matches the experimental signs up to symmetry and global reversal and every magnetic-site magnitude lies within 25% of its DFT value. For a control, a candidate in the same window must have no absolute site moment above 0.05 μB.
+Prophet-Spin uses its moment head at each geometry. MagPT and both mMACE checkpoints optimise moments by energy minimisation. A magnetic material passes if a converged candidate within 1 meV/atom of the lowest converged energy matches the experimental signs up to symmetry and global reversal and every magnetic-site magnitude lies within 25% of its DFT value. For a control, a candidate in the same window must have no absolute site moment above 0.05 μB.
 
 Controls enter only this task. A magnetic material that fails scores zero in every other applicable task. The lowest passing candidate supplies the model energy for the hull and the moments and initial geometry for phonons.
 
 ### Magnetic phase stability
 
-Each model evaluates 9,424 fixed Materials Project competitors at their stored structures and moments. The model and DFT each use their own energies and minimise mixture energy at the target composition. The DFT target energy comes from the original relaxation. Both sides use MP2020 corrections. The score gives half for matching the side of the hull (zero counts with negative values) and half times 2 raised to minus the absolute hull-distance error divided by 10 meV/atom.
+The pool contains 9,424 Materials Project competitors at their stored structures and moments. MagPT evaluates all 513 competitors in the systems of its 31 supported magnetic materials. The other entries evaluate the entire pool. The model and DFT each use their own energies and minimise mixture energy at the target composition. The DFT target energy comes from the original relaxation. Both sides use MP2020 corrections. The score gives half for matching the side of the hull (zero counts with negative values) and half times 2 raised to minus the absolute hull-distance error divided by 10 meV/atom.
 
 ### Phonon spectrum
 
@@ -30,11 +30,15 @@ Positions and cell are refined at the selected fixed moments. A minimum frequenc
 
 ### Magnetic exchange and magnetovolume coupling
 
-Exchange uses the DFT structure and signed reference moments. Prophet-Spin uses a bilinear readout. The two mMACE models use energy mapping at fixed DFT moment magnitudes. Isotropic strains give the volume derivative dJ/dlnV. Each task averages sign agreement and numerical accuracy. The sign thresholds are 0.2 meV for exchange and 1 meV for the derivative. The [runner guide](https://github.com/kairosmaterial/Magbench/blob/main/preview240/RUNNER.md) gives the error scales and weights.
+Exchange uses the DFT structure and signed reference moments. Prophet-Spin uses a bilinear readout. MagPT and both mMACE models use energy mapping at fixed DFT moment magnitudes. Isotropic strains give the volume derivative dJ/dlnV. Each task averages sign agreement and numerical accuracy. The sign thresholds are 0.2 meV for exchange and 1 meV for the derivative. The [runner guide](https://github.com/kairosmaterial/Magbench/blob/main/preview240/RUNNER.md) gives the error scales and weights.
 
 ## MagBench-PES
 
 The three test sets have no chemical formula in common. Models receive the signed final DFT moments. Ordering uses pairs with a DFT gap above 1 meV/atom. Energy-difference MAE measures the absolute error of state energy differences in meV/atom. The independent set uses a fixed ferromagnetic reference for energy differences and all eligible pairs in the selected groups for ordering.
+
+### MagPT coverage
+
+Every element must occur in MagPT training and every site with a nonzero reference moment must have spin support. For MagBench-PES this condition applies across all states of a structure. MagPT uses collinear moments along the Cartesian z axis. Unsupported materials receive zero on each applicable task. Unsupported pairs count as incorrect for order accuracy. Energy-difference MAE is defined only on the supported subset.
 
 ## Archive · protocol v0.2.1
 

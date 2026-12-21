@@ -7,8 +7,8 @@ from leaderboard.tasks import entries, validate, home, pes_page
 
 def test_current_records():
     models, sets = entries(ROOT)
-    assert list(models) == ['prophet-spin', 'mmace-public', 'mmace-fine-tuned']
-    for (_, scores), target in zip(models.values(), [(.598,160,29),(.335,118,24),(.321,113,19)]):
+    assert list(models) == ['prophet-spin', 'mmace-public', 'mmace-fine-tuned', 'magpt']
+    for (_, scores), target in zip(models.values(), [(.598,160,29),(.335,118,24),(.321,113,19),(.084,22,13)]):
         groups = scores['ground_state_breakdown']
         assert (round(scores['total_score'], 3), groups['original']['hits'],
                 groups['nonmagnetic']['hits']) == target
@@ -48,7 +48,7 @@ def test_release_and_checkpoint_disclosures():
     from leaderboard.tasks import model_page
     models, sets = entries(ROOT)
     assert 'pretraining data of the public mMACE checkpoint' in pes_page(models, sets)
-    pages = {key: model_page(*entry) for key, entry in models.items()}
+    pages = {key: model_page(*entry, models, sets) for key, entry in models.items()}
     assert all('Awaiting public release' in text for text in pages.values())
     assert 'prophet-spin-v2l.html' in pages['prophet-spin']
     assert 'PSDI v2.0' in pages['mmace-public']
@@ -70,3 +70,64 @@ def test_external_replay(tmp_path, capsys):
         verify(sample, dict(size=2))
     with pytest.raises(ValueError, match='SHA256'):
         verify(sample, dict(size=3, sha256='0'*64))
+
+
+def test_magpt_denominators():
+    from leaderboard.tasks import TASKS, subset_scores, model_page
+    models, sets = entries(ROOT)
+    card, scores = models['magpt']
+    coverage = card['coverage']
+    ids = set(coverage['materials'])
+    assert len(ids) == 47
+    expected = {
+        'prophet-spin': .631880246365144,
+        'mmace-public': .29947439885599336,
+        'mmace-fine-tuned': .2852145099317032,
+        'magpt': .45770347787820487,
+    }
+    for key, (_, result) in models.items():
+        means, total = subset_scores(result, ids)
+        assert total == pytest.approx(expected[key], abs=1e-12)
+        for task, count in zip(TASKS, (47, 31, 24, 25, 19)):
+            values = [r['scores'][task] for r in result['materials']
+                      if r['id'] in ids and r['scores'][task] is not None]
+            assert len(values) == count
+            assert means[task] == pytest.approx(sum(values) / count, abs=1e-12)
+            if key == 'magpt':
+                full = sum(values) / TASKS[task][1]
+                assert result['dimensions'][task]['mean_material_score'] == pytest.approx(full, abs=1e-12)
+    with pytest.raises(ValueError, match='hull'):
+        validate(scores)
+    bad = copy.deepcopy(scores)
+    next(r for r in bad['materials'] if r['id'] not in ids)['scores']['ground_state'] = 1
+    with pytest.raises(ValueError, match='unsupported'):
+        validate(bad, coverage)
+    counts = [(26, 457, 2644, 371), (8, 83, 4653, 48), (34, 603, 5497, 474)]
+    for group, (structures, pairs, full, correct) in zip(sets, counts):
+        subset = group['magpt_subset']
+        row = group['results']['magpt']
+        assert (subset['structures'], subset['pairs'], subset['full_pairs']) == (structures, pairs, full)
+        assert subset['axes']['z']['correct'] == correct
+        assert row['order_percent'] == 100 * correct / full
+        assert row['mae_meV_atom'] is None
+    for page in (home(models), pes_page(models, sets)):
+        assert '47 of 240' in page and 'scoring zero' in page
+        assert 'subset-tasks' not in page
+    assert pes_page(models, sets).count('>—</td>') == 3
+    page = model_page(card, scores, models, sets)
+    for section in ('subset-tasks', 'subset-pes', 'subset-axes'):
+        assert section in page
+
+
+def test_magpt_replay(monkeypatch, capsys):
+    import os
+    from pathlib import Path
+    from preview240.replay import replay
+    preview = ROOT / 'preview240'
+    results = os.getenv('MAGBENCH_240_RESULTS')
+    targets = Path(os.getenv('MAGBENCH_240_TARGETS', preview / 'targets'))
+    if not results or not (targets / 'hull_pool.json').exists():
+        pytest.skip('External results and prepared targets are required')
+    monkeypatch.syspath_prepend(str(preview))
+    replay(preview / 'entries/magpt', targets, Path(results))
+    assert 'magpt 0.08421591380648077' in capsys.readouterr().out

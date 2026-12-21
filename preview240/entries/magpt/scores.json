@@ -1,0 +1,4913 @@
+{
+  "total_score": 0.08421591380648077,
+  "maximum_score": 1.0,
+  "dimensions": {
+    "ground_state": {
+      "materials": 240,
+      "mean_material_score": 0.14583333333333334,
+      "weight": 0.2,
+      "weighted_score": 0.02916666666666667
+    },
+    "hull": {
+      "materials": 191,
+      "mean_material_score": 0.06379990213394665,
+      "weight": 0.2,
+      "weighted_score": 0.01275998042678933,
+      "sign_weighted_score": 0.00942408376963351,
+      "accuracy_weighted_score": 0.0033358966571558225
+    },
+    "phonons": {
+      "materials": 111,
+      "mean_material_score": 0.1368563928596499,
+      "weight": 0.2,
+      "weighted_score": 0.02737127857192998,
+      "stability_weighted_score": 0.014414414414414415,
+      "spectrum_weighted_score": 0.012956864157515569
+    },
+    "J": {
+      "materials": 172,
+      "mean_material_score": 0.03619652655401149,
+      "weight": 0.2,
+      "weighted_score": 0.0072393053108022985,
+      "sign_weighted_score": 0.00671511627906977,
+      "accuracy_weighted_score": 0.000524189031732531
+    },
+    "magnetovolume": {
+      "materials": 133,
+      "mean_material_score": 0.03839341415146244,
+      "weight": 0.2,
+      "weighted_score": 0.0076786828302924885,
+      "sign_weighted_score": 0.007393483709273183,
+      "accuracy_weighted_score": 0.00028519912101930426
+    }
+  },
+  "materials": [
+    {
+      "id": "001",
+      "name": "AlFe2B2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "002",
+      "name": "AlCr2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "004",
+      "name": "BaCr2As2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "005",
+      "name": "BaFe2As2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "006",
+      "name": "BaMn2As2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "007",
+      "name": "BaMn2Bi2",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": 0.500114214736567,
+        "phonons": 0.9514565618146769,
+        "J": 0.30802589078569587,
+        "magnetovolume": 0.32210024206500143
+      },
+      "weighted_contribution_to_total": 0.003913880193465686,
+      "details": {
+        "ground_state": {
+          "seed_index": 1,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -11149.783602260479,
+          "selected_energy_eV": -11149.783602260479,
+          "max_relative_moment_error": 0.030670023736052886
+        },
+        "hull": {
+          "system": "Ba-Bi-Mn",
+          "selected_energy_eV": -11149.783602260479,
+          "model_hull_eV_atom": -2230.0161856018603,
+          "competitors": 51,
+          "decomposition": {
+            "mp-35-GGA": 0.4,
+            "mp-567379-GGA": 0.10000000000000003,
+            "mp-569529-GGA": 0.5
+          },
+          "predicted_eV_atom": 0.0594651497644918,
+          "reference_eV_atom": 0.1804247854942549,
+          "absolute_error_meV_atom": 120.9596357297631,
+          "sign_match": true,
+          "sign_contribution": 0.5,
+          "accuracy_contribution": 0.00011421473656708
+        },
+        "J": {
+          "normalized_RMS": 3.920258714910517,
+          "sign_matches": 2,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 0.55,
+          "sign_contribution": 0.275,
+          "accuracy_contribution": 0.03302589078569587
+        },
+        "magnetovolume": {
+          "normalized_RMS": 4.499794018164143,
+          "sign_matches": 3,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 0.6,
+          "sign_contribution": 0.3,
+          "accuracy_contribution": 0.02210024206500147
+        },
+        "phonons": {
+          "stable": true,
+          "minimum_frequency_THz": -6.176625599938899e-08,
+          "W1_THz": 0.1473409135363726,
+          "stability_contribution": 0.5,
+          "spectrum_contribution": 0.4514565618146768
+        }
+      }
+    },
+    {
+      "id": "008",
+      "name": "BaMn2Ge2",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": 0.6623466562808749,
+        "phonons": null,
+        "J": 0.24860113948304935,
+        "magnetovolume": 0.543690816726246
+      },
+      "weighted_contribution_to_total": 0.002633541309431186,
+      "details": {
+        "ground_state": {
+          "seed_index": 1,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -11553.08728624259,
+          "selected_energy_eV": -11553.08728624259,
+          "max_relative_moment_error": 0.07530279909436793
+        },
+        "hull": {
+          "system": "Ba-Ge-Mn",
+          "selected_energy_eV": -11553.08728624259,
+          "model_hull_eV_atom": -2310.6515930587784,
+          "competitors": 72,
+          "decomposition": {
+            "mp-2611-GGA": 0.6000000000000001,
+            "mp-35-GGA": 0.4
+          },
+          "predicted_eV_atom": 0.0341358102605227,
+          "reference_eV_atom": 0.05036431450000123,
+          "absolute_error_meV_atom": 16.228504239478525,
+          "sign_match": true,
+          "sign_contribution": 0.5,
+          "accuracy_contribution": 0.1623466562808749
+        },
+        "J": {
+          "normalized_RMS": 4.40499967396478,
+          "sign_matches": 2,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 0.45,
+          "sign_contribution": 0.225,
+          "accuracy_contribution": 0.023601139483049344
+        },
+        "magnetovolume": {
+          "normalized_RMS": 3.5165261149861466,
+          "sign_matches": 5,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 1.0,
+          "sign_contribution": 0.5,
+          "accuracy_contribution": 0.04369081672624596
+        }
+      }
+    },
+    {
+      "id": "009",
+      "name": "BaMn2P2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "010",
+      "name": "BaMn2Sb2",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": 0.7825137640116435,
+        "phonons": 0.9581651333099852,
+        "J": 0.3123260765191723,
+        "magnetovolume": 0.3194035225552752
+      },
+      "weighted_contribution_to_total": 0.0042226190426542,
+      "details": {
+        "ground_state": {
+          "seed_index": 1,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -11641.81734178988,
+          "selected_energy_eV": -11641.81734178988,
+          "max_relative_moment_error": 0.0434562515189005
+        },
+        "hull": {
+          "system": "Ba-Mn-Sb",
+          "selected_energy_eV": -11641.81734178988,
+          "model_hull_eV_atom": -2328.4666898728487,
+          "competitors": 65,
+          "decomposition": {
+            "mp-1182123-GGA": 0.6000000000000001,
+            "mp-35-GGA": 0.4
+          },
+          "predicted_eV_atom": 0.02642151487270894,
+          "reference_eV_atom": 0.018185445494250274,
+          "absolute_error_meV_atom": 8.236069378458666,
+          "sign_match": true,
+          "sign_contribution": 0.5,
+          "accuracy_contribution": 0.28251376401164346
+        },
+        "J": {
+          "normalized_RMS": 3.7436723201322617,
+          "sign_matches": 2,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 0.55,
+          "sign_contribution": 0.275,
+          "accuracy_contribution": 0.037326076519172274
+        },
+        "magnetovolume": {
+          "normalized_RMS": 4.6875376037693846,
+          "sign_matches": 3,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 0.6,
+          "sign_contribution": 0.3,
+          "accuracy_contribution": 0.019403522555275207
+        },
+        "phonons": {
+          "stable": true,
+          "minimum_frequency_THz": -4.214514867269282e-08,
+          "W1_THz": 0.1260604221782898,
+          "stability_contribution": 0.5,
+          "spectrum_contribution": 0.45816513330998526
+        }
+      }
+    },
+    {
+      "id": "011",
+      "name": "Ba2NiWO6",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "013",
+      "name": "BaMnO3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "014",
+      "name": "BaNa2V2CoO8",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "015",
+      "name": "BaNi2As2O8",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "016",
+      "name": "BaNi2P2O8",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "017",
+      "name": "CaCo2P2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "018",
+      "name": "CaFe2As2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "019",
+      "name": "CaMn2Ge2",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": 0.8320047619461988,
+        "phonons": null,
+        "J": 0.28930779221190267,
+        "magnetovolume": 0.10943483295716204
+      },
+      "weighted_contribution_to_total": 0.00220551057627703,
+      "details": {
+        "ground_state": {
+          "seed_index": 1,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -11842.053820010262,
+          "selected_energy_eV": -11842.053820010262,
+          "max_relative_moment_error": 0.06276489271671555
+        },
+        "hull": {
+          "system": "Ca-Ge-Mn",
+          "selected_energy_eV": -11842.053820010262,
+          "model_hull_eV_atom": -2368.4017668716583,
+          "competitors": 67,
+          "decomposition": {
+            "mp-19824-GGA": 1.0
+          },
+          "predicted_eV_atom": -0.008997130394163833,
+          "reference_eV_atom": -0.014904371999999277,
+          "absolute_error_meV_atom": 5.907241605835445,
+          "sign_match": true,
+          "sign_contribution": 0.5,
+          "accuracy_contribution": 0.3320047619461987
+        },
+        "J": {
+          "normalized_RMS": 5.127055118036691,
+          "sign_matches": 3,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 0.55,
+          "sign_contribution": 0.275,
+          "accuracy_contribution": 0.014307792211902641
+        },
+        "magnetovolume": {
+          "normalized_RMS": 5.72778730939146,
+          "sign_matches": 1,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 0.2,
+          "sign_contribution": 0.1,
+          "accuracy_contribution": 0.00943483295716203
+        }
+      }
+    },
+    {
+      "id": "021",
+      "name": "Ca2FeOsO6",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "022",
+      "name": "Ca3Ru2O7",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "023",
+      "name": "CaMnBi2",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": 0.5001195470951317,
+        "phonons": null,
+        "J": 0.3634390188596684,
+        "magnetovolume": 0.2000000136439352
+      },
+      "weighted_contribution_to_total": 0.0020803741334801274,
+      "details": {
+        "ground_state": {
+          "seed_index": 1,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -16950.03370384553,
+          "selected_energy_eV": -16950.03370384553,
+          "max_relative_moment_error": 0.03967219485300451
+        },
+        "hull": {
+          "system": "Bi-Ca-Mn",
+          "selected_energy_eV": -16950.03370384553,
+          "model_hull_eV_atom": -2118.758549824408,
+          "competitors": 53,
+          "decomposition": {
+            "mp-1077466-GGA": 0.75,
+            "mp-35-GGA": 0.25
+          },
+          "predicted_eV_atom": 0.004336843716828298,
+          "reference_eV_atom": 0.12463817676724176,
+          "absolute_error_meV_atom": 120.30133305041346,
+          "sign_match": true,
+          "sign_contribution": 0.5,
+          "accuracy_contribution": 0.00011954709513171944
+        },
+        "J": {
+          "normalized_RMS": 3.701284677397597,
+          "sign_matches": 3,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 0.65,
+          "sign_contribution": 0.325,
+          "accuracy_contribution": 0.03843901885966838
+        },
+        "magnetovolume": {
+          "normalized_RMS": 25.127164953035688,
+          "sign_matches": 2,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 0.4,
+          "sign_contribution": 0.2,
+          "accuracy_contribution": 1.3643935179811835e-08
+        }
+      }
+    },
+    {
+      "id": "024",
+      "name": "CaMnGe",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": 0.007615140777051147,
+        "phonons": 0.9678262962954667,
+        "J": 0.25896275023777965,
+        "magnetovolume": 0.3101389319342022
+      },
+      "weighted_contribution_to_total": 0.00335263227798604,
+      "details": {
+        "ground_state": {
+          "seed_index": 1,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -12896.079326089202,
+          "selected_energy_eV": -12896.079326089202,
+          "max_relative_moment_error": 0.05115401474572621
+        },
+        "hull": {
+          "system": "Ca-Ge-Mn",
+          "selected_energy_eV": -12896.079326089202,
+          "model_hull_eV_atom": -2149.3016236914495,
+          "competitors": 67,
+          "decomposition": {
+            "mp-20235-GGA": 1.0
+          },
+          "predicted_eV_atom": -0.04493065675069374,
+          "reference_eV_atom": 0.015438479022988894,
+          "absolute_error_meV_atom": 60.369135773682636,
+          "sign_match": false,
+          "sign_contribution": 0.0,
+          "accuracy_contribution": 0.007615140777051147
+        },
+        "J": {
+          "normalized_RMS": 5.801842790594947,
+          "sign_matches": 2,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 0.5,
+          "sign_contribution": 0.25,
+          "accuracy_contribution": 0.008962750237779624
+        },
+        "magnetovolume": {
+          "normalized_RMS": 5.62395050729423,
+          "sign_matches": 3,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 0.6,
+          "sign_contribution": 0.3,
+          "accuracy_contribution": 0.010138931934202242
+        },
+        "phonons": {
+          "stable": true,
+          "minimum_frequency_THz": -1.898173167909006e-07,
+          "W1_THz": 0.09595513771002293,
+          "stability_contribution": 0.5,
+          "spectrum_contribution": 0.4678262962954667
+        }
+      }
+    },
+    {
+      "id": "025",
+      "name": "CaMnSi",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "027",
+      "name": "CoRh2O4",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "028",
+      "name": "Co3O4",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "029",
+      "name": "CoBiO3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "030",
+      "name": "CoBr2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "031",
+      "name": "CoCl2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "032",
+      "name": "CoF2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "033",
+      "name": "CoO",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "034",
+      "name": "CoPS3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "035",
+      "name": "Cr2As",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "036",
+      "name": "Cr2FeS4",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "037",
+      "name": "Cr2MoO6",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "038",
+      "name": "Cr2O3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "039",
+      "name": "Cr2TeO6",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "040",
+      "name": "Cr2WO6",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "041",
+      "name": "CrBr3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "042",
+      "name": "CrCl2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "043",
+      "name": "CrCl3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "044",
+      "name": "CrI3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "045",
+      "name": "CrInO3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "046",
+      "name": "CrN",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "047",
+      "name": "CrPS4",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "048",
+      "name": "CrSBr",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "049",
+      "name": "CrSb",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": 0.5000000000000843,
+        "phonons": null,
+        "J": 0.23711785506059724,
+        "magnetovolume": 0.3000091244282166
+      },
+      "weighted_contribution_to_total": 0.0020837535193680375,
+      "details": {
+        "ground_state": {
+          "seed_index": 1,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -9785.74530340158,
+          "selected_energy_eV": -9785.74530340158,
+          "max_relative_moment_error": 0.19879050505416407
+        },
+        "hull": {
+          "system": "Cr-Sb",
+          "selected_energy_eV": -9785.74530340158,
+          "model_hull_eV_atom": -2446.077983574537,
+          "competitors": 23,
+          "decomposition": {
+            "mp-22498-GGA": 0.75,
+            "mp-90-GGA": 0.25
+          },
+          "predicted_eV_atom": -0.4543422758579254,
+          "reference_eV_atom": -0.030029101250000245,
+          "absolute_error_meV_atom": 424.3131746079252,
+          "sign_match": true,
+          "sign_contribution": 0.5,
+          "accuracy_contribution": 8.430837005253607e-14
+        },
+        "J": {
+          "normalized_RMS": 5.366721834800164,
+          "sign_matches": 2,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 0.45,
+          "sign_contribution": 0.225,
+          "accuracy_contribution": 0.012117855060597225
+        },
+        "magnetovolume": {
+          "normalized_RMS": 15.741834414273798,
+          "sign_matches": 3,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 0.6,
+          "sign_contribution": 0.3,
+          "accuracy_contribution": 9.124428216583462e-06
+        }
+      }
+    },
+    {
+      "id": "050",
+      "name": "CrSbS3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "051",
+      "name": "CrSbSe3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "054",
+      "name": "CsMnBi",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": 0.6225555962611085,
+        "phonons": 0.9797230566192432,
+        "J": 0.3546136531785084,
+        "magnetovolume": 0.1670995660891486
+      },
+      "weighted_contribution_to_total": 0.003914109778905371,
+      "details": {
+        "ground_state": {
+          "seed_index": 5,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -23314.650698532398,
+          "selected_energy_eV": -23314.650698532398,
+          "max_relative_moment_error": 0.0463227819716586
+        },
+        "hull": {
+          "system": "Bi-Cs-Mn",
+          "selected_energy_eV": -23314.650698532398,
+          "model_hull_eV_atom": -1943.0526979289928,
+          "competitors": 45,
+          "decomposition": {
+            "mp-1205121-GGA": 0.6666666666666666,
+            "mp-35-GGA": 0.3333333333333333
+          },
+          "predicted_eV_atom": 0.1651397179596188,
+          "reference_eV_atom": 0.18542463527298825,
+          "absolute_error_meV_atom": 20.284917313369455,
+          "sign_match": true,
+          "sign_contribution": 0.5,
+          "accuracy_contribution": 0.12255559626110851
+        },
+        "J": {
+          "normalized_RMS": 4.077593715557094,
+          "sign_matches": 3,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 0.65,
+          "sign_contribution": 0.325,
+          "accuracy_contribution": 0.02961365317850837
+        },
+        "magnetovolume": {
+          "normalized_RMS": 10.173680503653806,
+          "sign_matches": 1,
+          "parameters": 5,
+          "sign_parameters": 3,
+          "weighted_sign_accuracy": 0.3333333333333333,
+          "sign_contribution": 0.16666666666666666,
+          "accuracy_contribution": 0.00043289942248194715
+        },
+        "phonons": {
+          "stable": true,
+          "minimum_frequency_THz": -1.6633580899742487e-07,
+          "W1_THz": 0.059726314362212075,
+          "stability_contribution": 0.5,
+          "spectrum_contribution": 0.4797230566192432
+        }
+      }
+    },
+    {
+      "id": "055",
+      "name": "CsMnP",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "056",
+      "name": "CsNiF3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "057",
+      "name": "CuBi2O4",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "059",
+      "name": "CuO",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "060",
+      "name": "EuO",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "061",
+      "name": "EuS",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "062",
+      "name": "Fe2As",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "064",
+      "name": "Fe2O3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "065",
+      "name": "Fe2TeO6",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "066",
+      "name": "FeBr2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "067",
+      "name": "FeCl2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "068",
+      "name": "FeCuO2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "069",
+      "name": "FeCuS2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "070",
+      "name": "FeF2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "071",
+      "name": "FeGe",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "072",
+      "name": "FeGe2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "073",
+      "name": "FeHO2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "074",
+      "name": "FeI2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "075",
+      "name": "FePS3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "076",
+      "name": "FePSe3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "077",
+      "name": "FeSn",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "078",
+      "name": "FeSn2",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": 0.8575509911066592,
+        "phonons": 0.9568112935278523,
+        "J": 0.4746182696544625,
+        "magnetovolume": 0.3106967576743756
+      },
+      "weighted_contribution_to_total": 0.004474371677323085,
+      "details": {
+        "ground_state": {
+          "seed_index": 5,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -30787.42023123883,
+          "selected_energy_eV": -30787.42023123883,
+          "max_relative_moment_error": 0.10432185264313425
+        },
+        "hull": {
+          "system": "Fe-Sn",
+          "selected_energy_eV": -30787.42023123883,
+          "model_hull_eV_atom": -2565.6308635949945,
+          "competitors": 28,
+          "decomposition": {
+            "mp-21260-GGA": 0.6666666666666666,
+            "mp-7162-GGA": 0.3333333333333333
+          },
+          "predicted_eV_atom": 0.012510991758517775,
+          "reference_eV_atom": 0.00767320083333356,
+          "absolute_error_meV_atom": 4.8377909251842155,
+          "sign_match": true,
+          "sign_contribution": 0.5,
+          "accuracy_contribution": 0.3575509911066592
+        },
+        "J": {
+          "normalized_RMS": 4.344126827166606,
+          "sign_matches": 4,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 0.9,
+          "sign_contribution": 0.45,
+          "accuracy_contribution": 0.024618269654462486
+        },
+        "magnetovolume": {
+          "normalized_RMS": 5.546682626415717,
+          "sign_matches": 3,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 0.6,
+          "sign_contribution": 0.3,
+          "accuracy_contribution": 0.010696757674375633
+        },
+        "phonons": {
+          "stable": true,
+          "minimum_frequency_THz": -2.4658246564249654e-07,
+          "W1_THz": 0.13032977668393253,
+          "stability_contribution": 0.5,
+          "spectrum_contribution": 0.4568112935278523
+        }
+      }
+    },
+    {
+      "id": "079",
+      "name": "K2NiF4",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "080",
+      "name": "KCoF3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "081",
+      "name": "KCuF3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "082",
+      "name": "KFeS2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "083",
+      "name": "KMnAs",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "084",
+      "name": "KMnBi",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": 0.7169265181080737,
+        "phonons": 0.9514771777437958,
+        "J": 0.3566021707292953,
+        "magnetovolume": 0.10937512166631863
+      },
+      "weighted_contribution_to_total": 0.0038775425765520087,
+      "details": {
+        "ground_state": {
+          "seed_index": 1,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -12019.945168029792,
+          "selected_energy_eV": -12019.945168029792,
+          "max_relative_moment_error": 0.041390575753611145
+        },
+        "hull": {
+          "system": "Bi-K-Mn",
+          "selected_energy_eV": -12019.945168029792,
+          "model_hull_eV_atom": -2003.4487018585448,
+          "competitors": 61,
+          "decomposition": {
+            "mp-31104-GGA": 0.6666666666666666,
+            "mp-35-GGA": 0.3333333333333333
+          },
+          "predicted_eV_atom": 0.1245071869129788,
+          "reference_eV_atom": 0.13655440360632287,
+          "absolute_error_meV_atom": 12.047216693344076,
+          "sign_match": true,
+          "sign_contribution": 0.5,
+          "accuracy_contribution": 0.21692651810807376
+        },
+        "J": {
+          "normalized_RMS": 3.9838325303334257,
+          "sign_matches": 3,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 0.65,
+          "sign_contribution": 0.325,
+          "accuracy_contribution": 0.03160217072929529
+        },
+        "magnetovolume": {
+          "normalized_RMS": 5.736946871365614,
+          "sign_matches": 1,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 0.2,
+          "sign_contribution": 0.1,
+          "accuracy_contribution": 0.00937512166631862
+        },
+        "phonons": {
+          "stable": true,
+          "minimum_frequency_THz": -1.5737979773270018e-07,
+          "W1_THz": 0.14727503384353274,
+          "stability_contribution": 0.5,
+          "spectrum_contribution": 0.45147717774379575
+        }
+      }
+    },
+    {
+      "id": "085",
+      "name": "KMnF3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "086",
+      "name": "KMnP",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "087",
+      "name": "KMnSb",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": 0.9701456238935009,
+        "phonons": 0.9561368662602754,
+        "J": 0.35817023765422334,
+        "magnetovolume": 0.20970387991100425
+      },
+      "weighted_contribution_to_total": 0.004303782954610772,
+      "details": {
+        "ground_state": {
+          "seed_index": 1,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -12512.072206590448,
+          "selected_energy_eV": -12512.072206590448,
+          "max_relative_moment_error": 0.05163414951415784
+        },
+        "hull": {
+          "system": "K-Mn-Sb",
+          "selected_energy_eV": -12512.072206590448,
+          "model_hull_eV_atom": -2085.4412709754597,
+          "competitors": 70,
+          "decomposition": {
+            "mp-1536-GGA": 0.6666666666666666,
+            "mp-35-GGA": 0.3333333333333333
+          },
+          "predicted_eV_atom": 0.0319032103848258,
+          "reference_eV_atom": 0.0327914144396555,
+          "absolute_error_meV_atom": 0.8882040548296999,
+          "sign_match": true,
+          "sign_contribution": 0.5,
+          "accuracy_contribution": 0.47014562389350084
+        },
+        "J": {
+          "normalized_RMS": 3.9139668411597577,
+          "sign_matches": 3,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 0.65,
+          "sign_contribution": 0.325,
+          "accuracy_contribution": 0.03317023765422333
+        },
+        "magnetovolume": {
+          "normalized_RMS": 5.687222587961974,
+          "sign_matches": 2,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 0.4,
+          "sign_contribution": 0.2,
+          "accuracy_contribution": 0.009703879911004257
+        },
+        "phonons": {
+          "stable": true,
+          "minimum_frequency_THz": -2.1947092908592072e-07,
+          "W1_THz": 0.13246131732167613,
+          "stability_contribution": 0.5,
+          "spectrum_contribution": 0.45613686626027533
+        }
+      }
+    },
+    {
+      "id": "088",
+      "name": "KNiF3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "089",
+      "name": "KV2Se2O",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "090",
+      "name": "La2CoO4",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "091",
+      "name": "LaCrO3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "093",
+      "name": "LaMnAsO",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "094",
+      "name": "LaMnSbO",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "096",
+      "name": "LiMn6Sn6",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "098",
+      "name": "Li2CuW2O8",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "099",
+      "name": "Li2CuO2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "101",
+      "name": "LiCrGe2O6",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "102",
+      "name": "LiCrTe2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "103",
+      "name": "LiFe2F6",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "104",
+      "name": "LiMnAs",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "105",
+      "name": "LiMnPO4",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "107",
+      "name": "Mn2As",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "108",
+      "name": "Mn2Au",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": 0.0005043101964596263,
+        "phonons": 0.0,
+        "J": 0.28936414440002667,
+        "magnetovolume": 0.3000004936784774
+      },
+      "weighted_contribution_to_total": 0.0016214599041088702,
+      "details": {
+        "ground_state": {
+          "seed_index": 1,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -9945.78835370967,
+          "selected_energy_eV": -9945.78835370967,
+          "max_relative_moment_error": 0.013493059260990616
+        },
+        "hull": {
+          "system": "Au-Mn",
+          "selected_energy_eV": -9945.78835370967,
+          "model_hull_eV_atom": -3315.3417534024375,
+          "competitors": 23,
+          "decomposition": {
+            "mp-11252-GGA": 0.5,
+            "mp-35-GGA": 0.5
+          },
+          "predicted_eV_atom": 0.07896883254761633,
+          "reference_eV_atom": -0.020565177298851545,
+          "absolute_error_meV_atom": 99.53400984646788,
+          "sign_match": false,
+          "sign_contribution": 0.0,
+          "accuracy_contribution": 0.0005043101964596263
+        },
+        "J": {
+          "normalized_RMS": 5.12138412844626,
+          "sign_matches": 2,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 0.55,
+          "sign_contribution": 0.275,
+          "accuracy_contribution": 0.014364144400026643
+        },
+        "magnetovolume": {
+          "normalized_RMS": 19.949924913945065,
+          "sign_matches": 3,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 0.6,
+          "sign_contribution": 0.3,
+          "accuracy_contribution": 4.936784774389346e-07
+        },
+        "phonons": {
+          "stable": false,
+          "minimum_frequency_THz": -1.2088848146819209,
+          "W1_THz": null,
+          "stability_contribution": 0.0,
+          "spectrum_contribution": 0.0
+        }
+      }
+    },
+    {
+      "id": "109",
+      "name": "Mn2Sb",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "110",
+      "name": "Mn3As2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "112",
+      "name": "Mn3GaC",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "115",
+      "name": "Mn5Ge3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "116",
+      "name": "MnBi",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": 0.5613536002617701,
+        "phonons": 0.9694662985633005,
+        "J": 0.32542188309497183,
+        "magnetovolume": 0.3206692585114482
+      },
+      "weighted_contribution_to_total": 0.0040285312236767795,
+      "details": {
+        "ground_state": {
+          "seed_index": 0,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -10382.988046477913,
+          "selected_energy_eV": -10382.988046477913,
+          "max_relative_moment_error": 0.06877415025457917
+        },
+        "hull": {
+          "system": "Bi-Mn",
+          "selected_energy_eV": -10382.988046477913,
+          "model_hull_eV_atom": -2595.8990968836597,
+          "competitors": 25,
+          "decomposition": {
+            "mp-35-GGA": 0.5,
+            "mp-567379-GGA": 0.5
+          },
+          "predicted_eV_atom": 0.15208526418155088,
+          "reference_eV_atom": 0.1823523460344827,
+          "absolute_error_meV_atom": 30.26708185293181,
+          "sign_match": true,
+          "sign_contribution": 0.5,
+          "accuracy_contribution": 0.06135360026177002
+        },
+        "J": {
+          "normalized_RMS": 10.210869100214374,
+          "sign_matches": 3,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 0.65,
+          "sign_contribution": 0.325,
+          "accuracy_contribution": 0.0004218830949718255
+        },
+        "magnetovolume": {
+          "normalized_RMS": 4.596369555295076,
+          "sign_matches": 3,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 0.6,
+          "sign_contribution": 0.3,
+          "accuracy_contribution": 0.02066925851144817
+        },
+        "phonons": {
+          "stable": true,
+          "minimum_frequency_THz": -6.684988618422246e-08,
+          "W1_THz": 0.09090649960836024,
+          "stability_contribution": 0.5,
+          "spectrum_contribution": 0.4694662985633004
+        }
+      }
+    },
+    {
+      "id": "118",
+      "name": "MnCoGe",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "120",
+      "name": "MnF2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "122",
+      "name": "MnO",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "123",
+      "name": "MnPS3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "124",
+      "name": "MnPSe3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "125",
+      "name": "MnS",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "126",
+      "name": "MnS2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "128",
+      "name": "MnWO4",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "129",
+      "name": "NaMnAs",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "130",
+      "name": "NaMnBi",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": 0.6287839297671707,
+        "phonons": 0.9341186451317112,
+        "J": 0.33033126336213053,
+        "magnetovolume": 0.26329843995368674
+      },
+      "weighted_contribution_to_total": 0.0039548861070093835,
+      "details": {
+        "ground_state": {
+          "seed_index": 1,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -12871.977114095862,
+          "selected_energy_eV": -12871.977114095862,
+          "max_relative_moment_error": 0.0402562541880705
+        },
+        "hull": {
+          "system": "Bi-Mn-Na",
+          "selected_energy_eV": -12871.977114095862,
+          "model_hull_eV_atom": -2145.4310803965054,
+          "competitors": 45,
+          "decomposition": {
+            "mp-22924-GGA": 0.6666666666666666,
+            "mp-35-GGA": 0.3333333333333333
+          },
+          "predicted_eV_atom": 0.10156138052843744,
+          "reference_eV_atom": 0.12113113568965517,
+          "absolute_error_meV_atom": 19.569755161217728,
+          "sign_match": true,
+          "sign_contribution": 0.5,
+          "accuracy_contribution": 0.12878392976717062
+        },
+        "J": {
+          "normalized_RMS": 6.551306832295812,
+          "sign_matches": 3,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 0.65,
+          "sign_contribution": 0.325,
+          "accuracy_contribution": 0.005331263362130548
+        },
+        "magnetovolume": {
+          "normalized_RMS": 5.232599177363163,
+          "sign_matches": 2,
+          "parameters": 5,
+          "sign_parameters": 4,
+          "weighted_sign_accuracy": 0.5,
+          "sign_contribution": 0.25,
+          "accuracy_contribution": 0.01329843995368672
+        },
+        "phonons": {
+          "stable": true,
+          "minimum_frequency_THz": -2.6908032630779276e-07,
+          "W1_THz": 0.20383870809155769,
+          "stability_contribution": 0.5,
+          "spectrum_contribution": 0.4341186451317112
+        }
+      }
+    },
+    {
+      "id": "131",
+      "name": "NaMnP",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "132",
+      "name": "NaMnSb",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": 0.7723949272430989,
+        "phonons": 0.9084806435577244,
+        "J": 0.34119121552461623,
+        "magnetovolume": 0.31118746150181764
+      },
+      "weighted_contribution_to_total": 0.004143710934996492,
+      "details": {
+        "ground_state": {
+          "seed_index": 1,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -13364.169584489788,
+          "selected_energy_eV": -13364.169584489788,
+          "max_relative_moment_error": 0.03769649547231075
+        },
+        "hull": {
+          "system": "Mn-Na-Sb",
+          "selected_energy_eV": -13364.169584489788,
+          "model_hull_eV_atom": -2227.389295308488,
+          "competitors": 56,
+          "decomposition": {
+            "mp-35-GGA": 0.3333333333333333,
+            "mp-7944-GGA": 0.6666666666666665
+          },
+          "predicted_eV_atom": -0.036302106476796325,
+          "reference_eV_atom": -0.027539823893677706,
+          "absolute_error_meV_atom": 8.762282583118619,
+          "sign_match": true,
+          "sign_contribution": 0.5,
+          "accuracy_contribution": 0.2723949272430989
+        },
+        "J": {
+          "normalized_RMS": 4.9486448924907,
+          "sign_matches": 3,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 0.65,
+          "sign_contribution": 0.325,
+          "accuracy_contribution": 0.016191215524616234
+        },
+        "magnetovolume": {
+          "normalized_RMS": 5.481973471977259,
+          "sign_matches": 3,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 0.6,
+          "sign_contribution": 0.3,
+          "accuracy_contribution": 0.011187461501817628
+        },
+        "phonons": {
+          "stable": true,
+          "minimum_frequency_THz": -3.184712992253673e-07,
+          "W1_THz": 0.291660379074331,
+          "stability_contribution": 0.5,
+          "spectrum_contribution": 0.40848064355772445
+        }
+      }
+    },
+    {
+      "id": "133",
+      "name": "NaOsO3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "134",
+      "name": "Nb3VS6",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "135",
+      "name": "Ni3TeO6",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "136",
+      "name": "NiBr2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "137",
+      "name": "NiCl2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "138",
+      "name": "NiO",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "139",
+      "name": "NiPS3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "140",
+      "name": "NiSO4",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "141",
+      "name": "NiWO4",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "142",
+      "name": "Rb2MnF4",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "144",
+      "name": "RbFeS2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "145",
+      "name": "RbFeSe2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "146",
+      "name": "RbMnAs",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "147",
+      "name": "RbMnBi",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": 0.5156073968663132,
+        "phonons": 0.9810193834206425,
+        "J": 0.3068377034106813,
+        "magnetovolume": 0.3001485568999971
+      },
+      "weighted_contribution_to_total": 0.003948978099956184,
+      "details": {
+        "ground_state": {
+          "seed_index": 5,
+          "gap_meV_atom": 0.02134839693705241,
+          "lowest_energy_eV": -23715.75733716914,
+          "selected_energy_eV": -23715.757080988376,
+          "max_relative_moment_error": 0.04530244598202591
+        },
+        "hull": {
+          "system": "Bi-Mn-Rb",
+          "selected_energy_eV": -23715.757080988376,
+          "model_hull_eV_atom": -1976.4253238781898,
+          "competitors": 58,
+          "decomposition": {
+            "mp-31105-GGA": 0.6666666666666666,
+            "mp-35-GGA": 0.3333333333333333
+          },
+          "predicted_eV_atom": 0.11223379582520465,
+          "reference_eV_atom": 0.1622500583979889,
+          "absolute_error_meV_atom": 50.01626257278424,
+          "sign_match": true,
+          "sign_contribution": 0.5,
+          "accuracy_contribution": 0.015607396866313164
+        },
+        "J": {
+          "normalized_RMS": 3.9731199178855845,
+          "sign_matches": 2,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 0.55,
+          "sign_contribution": 0.275,
+          "accuracy_contribution": 0.031837703410681234
+        },
+        "magnetovolume": {
+          "normalized_RMS": 11.716696764208445,
+          "sign_matches": 3,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 0.6,
+          "sign_contribution": 0.3,
+          "accuracy_contribution": 0.00014855689999709537
+        },
+        "phonons": {
+          "stable": true,
+          "minimum_frequency_THz": -6.492775998776542e-08,
+          "W1_THz": 0.055833064090807634,
+          "stability_contribution": 0.5,
+          "spectrum_contribution": 0.48101938342064254
+        }
+      }
+    },
+    {
+      "id": "148",
+      "name": "RbMnCl3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "149",
+      "name": "RbMnF3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "150",
+      "name": "RbMnP",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "151",
+      "name": "RbNiF3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "152",
+      "name": "ScCrO3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "153",
+      "name": "ScFe2",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": 0.6608187801584107,
+        "phonons": 0.9076907331855323,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0031607689697280344,
+      "details": {
+        "ground_state": {
+          "seed_index": 0,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -32550.1440408961,
+          "selected_energy_eV": -32550.1440408961,
+          "max_relative_moment_error": 0.10831805858770975
+        },
+        "hull": {
+          "system": "Fe-Sc",
+          "selected_energy_eV": -32550.1440408961,
+          "model_hull_eV_atom": -2712.551876451704,
+          "competitors": 27,
+          "decomposition": {
+            "mp-540-GGA": 1.0
+          },
+          "predicted_eV_atom": 0.03987304369593403,
+          "reference_eV_atom": 0.023508121666665716,
+          "absolute_error_meV_atom": 16.364922029268314,
+          "sign_match": true,
+          "sign_contribution": 0.5,
+          "accuracy_contribution": 0.1608187801584106
+        },
+        "phonons": {
+          "stable": true,
+          "minimum_frequency_THz": -1.015011095726754e-07,
+          "W1_THz": 0.29445293016101765,
+          "stability_contribution": 0.5,
+          "spectrum_contribution": 0.4076907331855323
+        }
+      }
+    },
+    {
+      "id": "154",
+      "name": "SrCr2As2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "155",
+      "name": "SrMn2As2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "156",
+      "name": "SrRu2O6",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "157",
+      "name": "Sr2CoClO3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "158",
+      "name": "Sr2CoTeO6",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "160",
+      "name": "Sr2FeOsO6",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "161",
+      "name": "Sr2MnTeO6",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "162",
+      "name": "Sr2NiTeO6",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "163",
+      "name": "Sr2NiWO6",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "164",
+      "name": "Sr2ScOsO6",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "165",
+      "name": "SrFeO2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "166",
+      "name": "SrMnBi2",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": 0.00017640817650588456,
+        "phonons": null,
+        "J": 0.3094110168770767,
+        "magnetovolume": 0.20798514718628294
+      },
+      "weighted_contribution_to_total": 0.0015060579259486488,
+      "details": {
+        "ground_state": {
+          "seed_index": 1,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -16707.046501121054,
+          "selected_energy_eV": -16707.046501121054,
+          "max_relative_moment_error": 0.029036802302361667
+        },
+        "hull": {
+          "system": "Bi-Mn-Sr",
+          "selected_energy_eV": -16707.046501121054,
+          "model_hull_eV_atom": -2088.378024230541,
+          "competitors": 49,
+          "decomposition": {
+            "mp-29207-GGA": 1.0
+          },
+          "predicted_eV_atom": -0.0027884095907211304,
+          "reference_eV_atom": 0.11189953989224133,
+          "absolute_error_meV_atom": 114.68794948296247,
+          "sign_match": false,
+          "sign_contribution": 0.0,
+          "accuracy_contribution": 0.00017640817650588456
+        },
+        "J": {
+          "normalized_RMS": 3.860985664109615,
+          "sign_matches": 2,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 0.55,
+          "sign_contribution": 0.275,
+          "accuracy_contribution": 0.03441101687707671
+        },
+        "magnetovolume": {
+          "normalized_RMS": 5.968465284293777,
+          "sign_matches": 2,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 0.4,
+          "sign_contribution": 0.2,
+          "accuracy_contribution": 0.007985147186282933
+        }
+      }
+    },
+    {
+      "id": "167",
+      "name": "SrRuO3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "168",
+      "name": "TiMnO3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "169",
+      "name": "TiNiO3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "170",
+      "name": "TlCrO3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "171",
+      "name": "V2CoO6",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "172",
+      "name": "V2O3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "173",
+      "name": "V2WO6",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "174",
+      "name": "VClO",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "175",
+      "name": "VP2Pb2O9",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "176",
+      "name": "YMn2Ge2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "177",
+      "name": "YMn2Si2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "179",
+      "name": "YVO3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "180",
+      "name": "YbMnBi2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "181",
+      "name": "YbMnSb2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "182",
+      "name": "MnPd2",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": 0.5673930288696657,
+        "phonons": 0.9658967627665394,
+        "J": 0.4364454005293297,
+        "magnetovolume": 0.5013819147619082
+      },
+      "weighted_contribution_to_total": 0.004429269105219697,
+      "details": {
+        "ground_state": {
+          "seed_index": 5,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -41349.487791611056,
+          "selected_energy_eV": -41349.487791611056,
+          "max_relative_moment_error": 0.03195136088057581
+        },
+        "hull": {
+          "system": "Mn-Pd",
+          "selected_energy_eV": -41349.487791611056,
+          "model_hull_eV_atom": -3445.778272614984,
+          "competitors": 20,
+          "decomposition": {
+            "mp-1102640-GGA": 1.0
+          },
+          "predicted_eV_atom": -0.01237668593739727,
+          "reference_eV_atom": -0.04128925416666718,
+          "absolute_error_meV_atom": 28.912568229269908,
+          "sign_match": true,
+          "sign_contribution": 0.5,
+          "accuracy_contribution": 0.06739302886966572
+        },
+        "J": {
+          "normalized_RMS": 3.0245511674904475,
+          "sign_matches": 4,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 0.75,
+          "sign_contribution": 0.375,
+          "accuracy_contribution": 0.0614454005293297
+        },
+        "magnetovolume": {
+          "normalized_RMS": 8.499115653280901,
+          "sign_matches": 4,
+          "parameters": 5,
+          "sign_parameters": 4,
+          "weighted_sign_accuracy": 1.0,
+          "sign_contribution": 0.5,
+          "accuracy_contribution": 0.0013819147619082218
+        },
+        "phonons": {
+          "stable": true,
+          "minimum_frequency_THz": -8.712645537109594e-08,
+          "W1_THz": 0.10191778881722204,
+          "stability_contribution": 0.5,
+          "spectrum_contribution": 0.4658967627665393
+        }
+      }
+    },
+    {
+      "id": "183",
+      "name": "MnTe",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "184",
+      "name": "Ca2NiOsO6",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "185",
+      "name": "La2NiO4",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "187",
+      "name": "NaFeSi2O6",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "189",
+      "name": "Ba2CoGe2O7",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "190",
+      "name": "Ca3Mn2O7",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "191",
+      "name": "CaIrO3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "192",
+      "name": "Cu2SeO4",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "193",
+      "name": "CuF2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "194",
+      "name": "Gd2CuO4",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "195",
+      "name": "K2ReI6",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "197",
+      "name": "LaFeO3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "199",
+      "name": "LiCoPO4",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "200",
+      "name": "LiFeSi2O6",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "201",
+      "name": "LiFePO4",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "203",
+      "name": "Mn2AlB2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "204",
+      "name": "Mn3Si2Te6",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "206",
+      "name": "MnGeN2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "207",
+      "name": "MnSiN2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "208",
+      "name": "Nb2Co4O9",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": null,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "210",
+      "name": "NdFeO3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "211",
+      "name": "NiF2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "214",
+      "name": "Sr2YRuO6",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "215",
+      "name": "Ta2Mn4O9",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "216",
+      "name": "TbCrO3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "217",
+      "name": "TbFeO3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "218",
+      "name": "YCrO3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "219",
+      "name": "YFeO3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": 0.0,
+        "magnetovolume": 0.0
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "221",
+      "name": "Fe_bcc",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": 0.04471102308216224,
+        "phonons": 0.9638469418229407,
+        "J": 0.32501508571678894,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0029947368332633242,
+      "details": {
+        "ground_state": {
+          "seed_index": 0,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -6820.19931433074,
+          "selected_energy_eV": -6820.19931433074,
+          "max_relative_moment_error": 0.18751013013517112
+        },
+        "hull": {
+          "system": "Fe",
+          "selected_energy_eV": -6820.19931433074,
+          "model_hull_eV_atom": -3410.0661496990538,
+          "competitors": 10,
+          "decomposition": {
+            "mp-13-GGA": 1.0
+          },
+          "predicted_eV_atom": -0.033507466316223145,
+          "reference_eV_atom": 0.0013247899999999646,
+          "absolute_error_meV_atom": 34.83225631622311,
+          "sign_match": false,
+          "sign_contribution": 0.0,
+          "accuracy_contribution": 0.04471102308216224
+        },
+        "J": {
+          "normalized_RMS": 15.016457227520238,
+          "sign_matches": 3,
+          "parameters": 5,
+          "sign_parameters": 5,
+          "weighted_sign_accuracy": 0.65,
+          "sign_contribution": 0.325,
+          "accuracy_contribution": 1.5085716788929527e-05
+        },
+        "phonons": {
+          "stable": true,
+          "minimum_frequency_THz": -1.2484724123652295e-07,
+          "W1_THz": 0.10827926518321423,
+          "stability_contribution": 0.5,
+          "spectrum_contribution": 0.4638469418229407
+        }
+      }
+    },
+    {
+      "id": "222",
+      "name": "Co_hcp",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": 0.8214331255894609,
+        "phonons": 0.9702543512199103,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.003441678770090402,
+      "details": {
+        "ground_state": {
+          "seed_index": 0,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -8327.301528701866,
+          "selected_energy_eV": -8327.301528701866,
+          "max_relative_moment_error": 0.05678679632894204
+        },
+        "hull": {
+          "system": "Co",
+          "selected_energy_eV": -8327.301528701866,
+          "model_hull_eV_atom": -4163.643249576134,
+          "competitors": 8,
+          "decomposition": {
+            "mp-54-GGA": 1.0
+          },
+          "predicted_eV_atom": -0.007514774799346924,
+          "reference_eV_atom": -0.0011406800000006712,
+          "absolute_error_meV_atom": 6.374094799346253,
+          "sign_match": true,
+          "sign_contribution": 0.5,
+          "accuracy_contribution": 0.32143312558946086
+        },
+        "phonons": {
+          "stable": true,
+          "minimum_frequency_THz": 7.240232652468103e-08,
+          "W1_THz": 0.08848680195368429,
+          "stability_contribution": 0.5,
+          "spectrum_contribution": 0.4702543512199103
+        }
+      }
+    },
+    {
+      "id": "223",
+      "name": "Co_fcc",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": 0.6607119631558979,
+        "phonons": 0.8686894621815424,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0030903845590960735,
+      "details": {
+        "ground_state": {
+          "seed_index": 0,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -16654.56125380533,
+          "selected_energy_eV": -16654.56125380533,
+          "max_relative_moment_error": 0.045441760053242394
+        },
+        "hull": {
+          "system": "Co",
+          "selected_energy_eV": -16654.56125380533,
+          "model_hull_eV_atom": -4163.643249576134,
+          "competitors": 8,
+          "decomposition": {
+            "mp-54-GGA": 1.0
+          },
+          "predicted_eV_atom": 0.002936124801635742,
+          "reference_eV_atom": 0.01931063249999987,
+          "absolute_error_meV_atom": 16.374507698364127,
+          "sign_match": true,
+          "sign_contribution": 0.5,
+          "accuracy_contribution": 0.16071196315589786
+        },
+        "phonons": {
+          "stable": true,
+          "minimum_frequency_THz": -1.458020886011037e-07,
+          "W1_THz": 0.43952191272655966,
+          "stability_contribution": 0.5,
+          "spectrum_contribution": 0.3686894621815424
+        }
+      }
+    },
+    {
+      "id": "224",
+      "name": "Ni_fcc",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": 0.0,
+        "phonons": 0.0,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "225",
+      "name": "FeP2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "226",
+      "name": "FeAs2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "227",
+      "name": "FeS2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "228",
+      "name": "CoP3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "229",
+      "name": "CoAs3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "230",
+      "name": "CoSb3",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0008333333333333334,
+      "details": {
+        "ground_state": {
+          "seed_index": 10,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -46347.14737962009,
+          "selected_energy_eV": -46347.14737962009,
+          "max_abs_moment_muB": 0.007134747053685985
+        }
+      }
+    },
+    {
+      "id": "231",
+      "name": "LiCoO2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "232",
+      "name": "NaCoO2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "233",
+      "name": "RuAl2",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0008333333333333334,
+      "details": {
+        "ground_state": {
+          "seed_index": 29,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -5756.434347075023,
+          "selected_energy_eV": -5756.434347075023,
+          "max_abs_moment_muB": 0.023701007371407026
+        }
+      }
+    },
+    {
+      "id": "234",
+      "name": "RuGa3",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0008333333333333334,
+      "details": {
+        "ground_state": {
+          "seed_index": 16,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -35972.05017123264,
+          "selected_energy_eV": -35972.05017123264,
+          "max_abs_moment_muB": 0.004347774897957119
+        }
+      }
+    },
+    {
+      "id": "235",
+      "name": "TiPtSn",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0008333333333333334,
+      "details": {
+        "ground_state": {
+          "seed_index": 23,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -14640.327466121682,
+          "selected_energy_eV": -14640.327466121682,
+          "max_abs_moment_muB": 0.002372176119031221
+        }
+      }
+    },
+    {
+      "id": "236",
+      "name": "ZrPtSn",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0008333333333333334,
+      "details": {
+        "ground_state": {
+          "seed_index": 3,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -14166.188859382291,
+          "selected_energy_eV": -14166.188859382291,
+          "max_abs_moment_muB": 0.005616275485945865
+        }
+      }
+    },
+    {
+      "id": "237",
+      "name": "BaTiO3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "238",
+      "name": "NbSi2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "239",
+      "name": "TaSi2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "240",
+      "name": "NbP",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "241",
+      "name": "NbAs",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "242",
+      "name": "TaP",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "243",
+      "name": "TaAs",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "244",
+      "name": "NbSb2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "245",
+      "name": "PtSn4",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "246",
+      "name": "PdSn4",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0008333333333333334,
+      "details": {
+        "ground_state": {
+          "seed_index": 5,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -24522.593262319944,
+          "selected_energy_eV": -24522.593262319944,
+          "max_abs_moment_muB": 0.0009841369535589116
+        }
+      }
+    },
+    {
+      "id": "247",
+      "name": "Cu",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0008333333333333334,
+      "details": {
+        "ground_state": {
+          "seed_index": 0,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -10306.640892495074,
+          "selected_energy_eV": -10306.640892495074,
+          "max_abs_moment_muB": 0.006575571056509908
+        }
+      }
+    },
+    {
+      "id": "248",
+      "name": "Ag",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0008333333333333334,
+      "details": {
+        "ground_state": {
+          "seed_index": 0,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -8435.522485840378,
+          "selected_energy_eV": -8435.522485840378,
+          "max_abs_moment_muB": 0.004387119441609055
+        }
+      }
+    },
+    {
+      "id": "249",
+      "name": "CuAlO2",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "250",
+      "name": "SrTiO3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "251",
+      "name": "Si",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "252",
+      "name": "MgO",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "253",
+      "name": "LaAlO3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "254",
+      "name": "ZnS",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "255",
+      "name": "CdS",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "256",
+      "name": "InP",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "257",
+      "name": "ZnSe",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "258",
+      "name": "CdTe",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "259",
+      "name": "MgS",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "260",
+      "name": "Au",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0008333333333333334,
+      "details": {
+        "ground_state": {
+          "seed_index": 0,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -8038.361212112979,
+          "selected_energy_eV": -8038.361212112979,
+          "max_abs_moment_muB": 0.005395142630698304
+        }
+      }
+    },
+    {
+      "id": "261",
+      "name": "Ge",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "262",
+      "name": "Zn",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0008333333333333334,
+      "details": {
+        "ground_state": {
+          "seed_index": 1,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -11375.08642172521,
+          "selected_energy_eV": -11375.08642172521,
+          "max_abs_moment_muB": 0.000640439765553761
+        }
+      }
+    },
+    {
+      "id": "263",
+      "name": "Cd",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0008333333333333334,
+      "details": {
+        "ground_state": {
+          "seed_index": 1,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -9540.684176461597,
+          "selected_energy_eV": -9540.684176461597,
+          "max_abs_moment_muB": 0.00017010182708616494
+        }
+      }
+    },
+    {
+      "id": "264",
+      "name": "Al2O3",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "265",
+      "name": "GaAs",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "266",
+      "name": "C",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "267",
+      "name": "SiC",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "268",
+      "name": "PbTe",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "269",
+      "name": "PbSe",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "270",
+      "name": "InSb",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0008333333333333334,
+      "details": {
+        "ground_state": {
+          "seed_index": 0,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -8561.72036679403,
+          "selected_energy_eV": -8561.72036679403,
+          "max_abs_moment_muB": 0.0016025648488279213
+        }
+      }
+    },
+    {
+      "id": "271",
+      "name": "InAs",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    },
+    {
+      "id": "272",
+      "name": "Sb",
+      "ground_state_pass": true,
+      "scores": {
+        "ground_state": 1.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0008333333333333334,
+      "details": {
+        "ground_state": {
+          "seed_index": 1,
+          "gap_meV_atom": 0.0,
+          "lowest_energy_eV": -4948.208572202896,
+          "selected_energy_eV": -4948.208572202896,
+          "max_abs_moment_muB": 0.0008643150638869753
+        }
+      }
+    },
+    {
+      "id": "273",
+      "name": "Te",
+      "ground_state_pass": false,
+      "scores": {
+        "ground_state": 0.0,
+        "hull": null,
+        "phonons": null,
+        "J": null,
+        "magnetovolume": null
+      },
+      "weighted_contribution_to_total": 0.0,
+      "details": {
+        "gate": "ground_state_incorrect_or_missing"
+      }
+    }
+  ],
+  "ground_state_breakdown": {
+    "original": {
+      "hits": 22,
+      "count": 191,
+      "accuracy": 0.11518324607329843
+    },
+    "nonmagnetic": {
+      "hits": 13,
+      "count": 49,
+      "accuracy": 0.2653061224489796
+    }
+  },
+  "hull_protocol": {
+    "competitors": 513,
+    "missing": 8911,
+    "energy_convention": "raw_plus_MP2020",
+    "target": "selected_stage_one",
+    "reference": "original_relaxation"
+  },
+  "protocol_version": "0.3.0-preview.1"
+}

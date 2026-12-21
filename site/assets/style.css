@@ -29,20 +29,25 @@
 .results th,.results td{font-size:15px;line-height:1.4;white-space:normal;padding:16px 9px;border-bottom:1px solid var(--hairline);vertical-align:middle;text-align:right}
 .results th:first-child{text-align:left;width:33%}
 .results thead th{font-size:13px;color:#51445b;font-weight:600;background:var(--tint);vertical-align:bottom}
-#task-board th:first-child{width:18%}
+.stacked th:first-child{width:18%}
 #task-board th:nth-child(2){width:7%}
 #task-board th:nth-child(7){width:13%}
+.current code{overflow-wrap:anywhere}
+@media(min-width:1121px){
+ #subset-tasks th:first-child{width:22%}
+ #subset-pes th:first-child,#subset-axes th:first-child{width:32%}
+}
 @media(max-width:1120px){
- #task-board,#task-board tbody,#task-board tr{display:block}
- #task-board thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
- #task-board tbody{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:24px}
- #task-board th:first-child{display:block;width:100%;text-align:left;background:var(--tint)}
- #task-board td{display:flex;justify-content:space-between;gap:6px}
- #task-board td::before{content:attr(data-label);text-align:left;font-size:14px}
- #task-board th,#task-board td{padding:10px 6px}
+ .stacked,.stacked tbody,.stacked tr{display:block}
+ .stacked thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .stacked tbody{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:24px}
+ .current .stacked th:first-child{display:block;width:100%;text-align:left;background:var(--tint)}
+ .stacked td{display:flex;justify-content:space-between;gap:6px}
+ .stacked td::before{content:attr(data-label);text-align:left;font-size:14px}
+ .stacked th,.stacked td{padding:10px 6px}
 }
 @media(max-width:600px){
  .current{padding:24px 0 42px}
- .current .results:not(#task-board) th,.current .results:not(#task-board) td{font-size:13px;padding:10px 4px;overflow-wrap:anywhere}
- .current .results:not(#task-board) th:first-child{width:38%}
+ .current .results:not(.stacked) th,.current .results:not(.stacked) td{font-size:13px;padding:10px 4px;overflow-wrap:anywhere}
+ .current .results:not(.stacked) th:first-child{width:38%}
 }
