@@ -161,7 +161,7 @@ def test_site_counts_come_from_score_records(checkout,tmp_path):
         settings['awaiting_publication'][key]['score_sha256']=digest
     (checkout/'benchmark.json').write_text(json.dumps(settings))
     build(root=checkout,output=tmp_path/'output')
-    text=(tmp_path/'output/index.html').read_text()
+    text=(tmp_path/'output/archive.html').read_text()
     assert f'<strong>{ground_count}</strong>' in text
     model=(tmp_path/'output/models/prophet-spin-v2l.html').read_text()
     assert f'/ {ground_count} ground-state passes' in model

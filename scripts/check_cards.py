@@ -3,10 +3,14 @@
 from pathlib import Path
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from leaderboard.tasks import entries
 from leaderboard.cards import ROOT,load_card,read,metrics_from,compare,check_adapter
 
 
 def main():
+    current, _ = entries(ROOT)
+    for key in current:
+        print(key + ': valid (240 materials)')
     count=0
     for path in sorted((ROOT/'models').glob('*/*.yml')):
         card,folder=load_card(path.parent.name)

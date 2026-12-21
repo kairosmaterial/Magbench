@@ -1,8 +1,32 @@
 # MagBench
 
-> **[MagBench 240 preview](https://github.com/kairosmaterial/Magbench/tree/main/preview240)** adds 49 nonmagnetic controls and builds a separate hull from each model’s predictions for 9,424 competing phases. The published 191-material leaderboard and its replay commands below remain on v0.2.1. Scores across these protocols are not interchangeable.
+[MagBench-Tasks](https://kairosmaterial.github.io/Magbench/) and [MagBench-PES](https://kairosmaterial.github.io/Magbench/pes.html) evaluate magnetic interatomic potentials.
 
-MagBench is a five-dimensional benchmark for magnetic interatomic potentials. A model is evaluated on 191 magnetic materials for the magnetic ground state, MP hull with spin, Phonons with spin, exchange parameters J, and the volume dependence of J.
+## MagBench-Tasks
+
+Protocol 0.3.0-preview.1 covers 191 magnetic materials and 49 non-magnetic controls. Each task contributes 20% of the total. The table shows task means and ground-state pass counts.
+
+| Model | Total | Ground state (240) | Phase stability (191) | Phonons (111) | Exchange (172) | Magnetovolume (133) | Magnetic / 191 | Controls / 49 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| [Prophet-Spin](preview240/entries/prophet-spin/card.json) | 0.598 | 0.788 | 0.641 | 0.770 | 0.425 | 0.367 | 160 | 29 |
+| [mMACE (public)](preview240/entries/mmace-public/card.json) | 0.335 | 0.592 | 0.239 | 0.388 | 0.244 | 0.214 | 118 | 24 |
+| [mMACE (fine-tuned)](preview240/entries/mmace-fine-tuned/card.json) | 0.321 | 0.550 | 0.207 | 0.369 | 0.220 | 0.258 | 113 | 19 |
+
+Prophet-Spin predicts moments at each geometry with its moment head. Both mMACE entries minimise the energy with respect to the moments. The public entry uses PSDI v2.0. The benchmark authors fine-tuned PSDI v1.0 on ELEMENTA-Spin for 320,954 of 402,753 scheduled updates. The fine-tuned weights have not yet been released.
+
+The [protocol](PROTOCOL.md) describes selection and the model-specific hull with 9,424 fixed competitors. The [runner guide](preview240/RUNNER.md) documents the optional head route.
+
+The [model records](preview240/entries/) include cards, scores and checksums. The prediction files are awaiting public release. [Score replay](preview240/RUNNER.md#score-replay) requires external predictions and the prepared targets.
+
+## MagBench-PES
+
+Models receive signed final DFT moments. The three sets cover 188 core materials, 112 independent compounds and 387 structures with compositions absent from Prophet-Spin training. We did not screen the third set against the pretraining data of the public mMACE checkpoint. [Results](preview240/pes.json) give the percentage of state pairs ordered correctly for DFT gaps above 1 meV/atom and the mean absolute error of energy differences in meV/atom.
+
+We plan to deposit ELEMENTA-Spin, the split, the third MagBench-PES set and the evaluation results on Hugging Face on publication.
+
+## 191-material archive
+
+The remaining instructions and results refer to the [earlier leaderboard](https://kairosmaterial.github.io/Magbench/archive.html), protocol v0.2.1 and data v0.2.3. The scores are not interchangeable with MagBench-Tasks.
 
 This repository contains the evaluation code. The benchmark data (inputs, DFT reference targets, raw reference calculations and reference results) are hosted on Hugging Face: https://huggingface.co/datasets/kairosmaterial/Magbench.
 
@@ -24,7 +48,7 @@ This repository contains the evaluation code. The benchmark data (inputs, DFT re
 | Phonons with spin | 111 | Displaced supercells, reference sampling points, DFT frequencies and force constants |
 | Magnetic exchange J | 172 | Exchange bonds, shells, energy-mapping designs and DFT J |
 
-In the dataset, `inputs/` is used for model inference and `targets/` for scoring. The current data version is v0.2.3; the scoring protocol is v0.2.1.
+In the dataset, `inputs/` is used for model inference and `targets/` for scoring. The archive data version is v0.2.3; the scoring protocol is v0.2.1.
 
 ```sh
 huggingface-cli download kairosmaterial/Magbench --repo-type dataset --local-dir data
@@ -69,9 +93,9 @@ The complete per-material scores are in `results/prophet_spin_v1s/scores.json` o
 
 The code in this repository is released under the MIT License (see [LICENSE](LICENSE)). The benchmark data are released under CC BY 2.0 (see the dataset page).
 
-## Leaderboard
+## Archived leaderboard
 
-Site address: [kairosmaterial.github.io/Magbench/](https://kairosmaterial.github.io/Magbench/).
+Site address: [kairosmaterial.github.io/Magbench/archive.html](https://kairosmaterial.github.io/Magbench/archive.html).
 
 The static site compares owner-approved result records using data v0.2.3. Listed records have prediction artefacts for scorer replay; public weights and some inference code await release.
 

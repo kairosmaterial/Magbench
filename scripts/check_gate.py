@@ -54,12 +54,15 @@ def check_gate(site, password, output=None):
                 for width in (1440,390):
                     browser.call('Emulation.setDeviceMetricsOverride',{'width':width,'height':1000 if width==1440 else 844,'deviceScaleFactor':1,'mobile':False})
                     clear();navigate('index.html');wait('document.querySelector("#gate")?.hidden===false')
-                    assert browser.js('!document.querySelector("#leaderboard")');no_overflow();screenshot(f'sign-in-{width}.png',width)
+                    assert browser.js('!document.querySelector("#task-board")');no_overflow();screenshot(f'sign-in-{width}.png',width)
                     wrong='invalid-site-entry'
                     while wrong==password:wrong+='-invalid'
                     submit(wrong);wait('document.querySelector("#message")?.textContent==="Incorrect password"')
-                    assert browser.js('!document.querySelector("#leaderboard")')
-                    submit(password);wait('document.querySelectorAll("#leaderboard tbody tr").length>0')
+                    assert browser.js('!document.querySelector("#task-board")')
+                    submit(password);wait('document.querySelectorAll("#task-board tbody tr").length>0')
+                    no_overflow();screenshot(f'tasks-{width}.png',width)
+                    navigate('pes.html');wait('!!document.querySelector("#pes-2")');no_overflow()
+                    navigate('archive.html');wait('document.querySelectorAll("#leaderboard tbody tr").length>0')
                     expected=browser.js('JSON.parse(document.querySelector("#page-data").textContent).models.length')
                     wait('document.querySelectorAll(".plot-mark").length==='+str(expected));time.sleep(.5)
                     no_overflow();screenshot(f'unlocked-leaderboard-{width}.png',width)

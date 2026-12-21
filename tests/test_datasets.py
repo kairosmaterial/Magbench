@@ -111,7 +111,7 @@ def test_dataset_payload_pages_and_parameter_format(tmp_path):
         content=(tmp_path/name).read_text()
         assert 'datasets.html' in content
     assert 'MP hull with spin' in (tmp_path/'protocol.html').read_text()
-    assert 'Phonons with spin' in (tmp_path/'index.html').read_text()
+    assert 'Phonons with spin' in (tmp_path/'archive.html').read_text()
 
 
 @pytest.mark.parametrize('change',[{'usage':'validation'},{'unknown':1}])
