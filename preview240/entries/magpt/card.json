@@ -1,6 +1,6 @@
 {
   "name": "MagPT",
-  "training": "The MagPT authors retrained the public checkpoint on 399,168 frames. They used constrained noncollinear PBE calculations with spin-orbit coupling in ABACUS. The published input specifies no Hubbard U.",
+  "training": "The MagPT authors trained the released model (model/MagPT_399168.pth) on only the 399,168 frames they released from the full dataset of 912,492 entries. They used constrained noncollinear PBE calculations with spin-orbit coupling in ABACUS. The published input specifies no Hubbard U.",
   "weights": "MagPT_399168.pth from the MagPT repository.",
   "moments": "We minimised energy using moment gradients at fixed geometry, then relaxed moments, positions and cell together.",
   "exchange": "Energy mapping at fixed DFT moment magnitudes, repeated under isotropic strain for magnetovolume coupling.",
