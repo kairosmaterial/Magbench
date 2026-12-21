@@ -75,6 +75,9 @@ def test_current_training_links(tmp_path):
     for key in ('prophet-spin', 'mmace-fine-tuned'):
         assert f'href="models/{key}.html"' in page
         assert 'datasets.html#elementa-spin' in (tmp_path/f'models/{key}.html').read_text()
+    elements = load_datasets(ROOT)['elementa-spin']['elements']
+    assert len(elements) == 85
+    assert page.count('<p>Elements · ' + ', '.join(elements) + '</p>') == 1
     assert '8,674,525' in page and '85 elements' in page
     assert 'ELEMENTA-Spin v' not in page
     for url in ('https://huggingface.co/datasets/kairosmaterial/ELEMENTA','https://huggingface.co/datasets/facebook/OMAT24','https://figshare.com/articles/dataset/Materials_Project_Trjectory_MPtrj_Dataset/23713842'):

@@ -51,6 +51,8 @@ def dataset_body(records, models):
             for model, name, stage in usage[key])
         blocks += f'<section id="{esc(key)}"><h2>{esc(record["name"])}</h2>'
         blocks += f'<p>{links}</p>' + paragraphs(record['description'])
+        if record.get('elements'):
+            blocks += '<p>Elements · ' + esc(', '.join(record['elements'])) + '</p>'
         if 'states_per_geometry' in record['magnetic']:
             blocks += '<p>States per geometry · ' + esc(record['magnetic']['states_per_geometry']) + '</p>'
         if 'notes' in record:

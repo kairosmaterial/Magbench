@@ -13,7 +13,14 @@ from leaderboard.site import ROOT, build
 
 
 class Links(HTMLParser):
-    def __init__(self):super().__init__();self.links=[]
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.links = []
+        self.text = []
+
+    def handle_data(self, data):
+        self.text.append(data)
+
     def handle_starttag(self,tag,attributes):
         self.links.extend(v for k,v in attributes if k in ('src','href') and v)
 
@@ -42,6 +49,12 @@ def test_every_internal_link_works_under_repository_subpath(tmp_path):
             url=urljoin(base,str(page.relative_to(output)))
             with urlopen(url) as response:
                 assert response.status==200;parser=Links();parser.feed(response.read().decode())
+            parser.close()
+            visible = ''.join(parser.text)
+            assert not re.search(r'&(?:lt|gt|amp)', visible, re.I), page
+            if page.name == 'protocol.html':
+                assert visible.count('< 0.05 eV/Å') == 2
+                assert '< 0.001 eV' in visible and '< 0.05 μB' in visible
             for link in parser.links:
                 if urlsplit(link).scheme:continue
                 assert not link.startswith('/')

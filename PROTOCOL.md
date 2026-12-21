@@ -34,10 +34,10 @@ A candidate must satisfy all four limits at the same step. Energy and moment cha
 
 | Quantity | Required value |
 |---|---:|
-| Maximum atomic force | &lt. 0.05 eV/Å |
-| Maximum generalised cell force | &lt. 0.05 eV/Å |
-| Absolute change in total cell energy | &lt. 0.001 eV |
-| Maximum absolute change in a site moment | &lt. 0.05 μB |
+| Maximum atomic force | &lt; 0.05 eV/Å |
+| Maximum generalised cell force | &lt; 0.05 eV/Å |
+| Absolute change in total cell energy | &lt; 0.001 eV |
+| Maximum absolute change in a site moment | &lt; 0.05 μB |
 
 Consider only converged candidates within 1 meV/atom of the lowest converged energy, including the boundary. Select the first match in order of increasing energy, breaking ties by seed index. A magnetic match requires the experimental signs under one symmetry permutation and optional global reversal. Under that same permutation, each magnetic-site magnitude must meet the supplied minimum (the larger of 0.001 μB and 10% of the reference magnitude) and be within 25% of its DFT value. Controls require every absolute site moment to be at most 0.05 μB.
 
