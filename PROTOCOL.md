@@ -143,11 +143,17 @@ The additional energy MAE is the mean absolute per-atom error over all states, w
 
 ### Files and commands
 
-The MagBench-PES data files are not yet public. From the repository root, with the matching Prophet-Spin runtime and the data available, run
+All three MagBench-PES sets are available in [kairosmaterial/Magbench on Hugging Face](https://huggingface.co/datasets/kairosmaterial/Magbench/tree/97b0a734c8a2c502cb11eab9b1c06c2c52faf49b/pes). Download the inputs, targets and manifest from the repository root.
 
 ```bash
-python -m pes predict --data pes-data --checkpoint checkpoint.pt --output predictions --batch-size 32 --efs
-python -m pes score --data pes-data --predictions predictions
+hf download kairosmaterial/Magbench --repo-type dataset --revision 97b0a734c8a2c502cb11eab9b1c06c2c52faf49b --include "pes/*" --local-dir data
+```
+
+The Prophet-Spin checkpoint and its matching runtime are not public. For now, run prediction with your own checkpoint and adapter. Replace `my_model:factory` with your adapter factory.
+
+```bash
+python -m pes predict --adapter my_model:factory --data data/pes --checkpoint checkpoint.pt --output predictions --batch-size 32
+python -m pes score --data data/pes --predictions predictions
 ```
 
 Each set uses one JSON Lines file under each of `inputs/` and `targets/`. The input fields are `id`, `cell`, `numbers`, `positions` and `moments`. Targets contain `id`, `structure`, `group`, `reference`, `energy`, `forces` and, when available, `stress`. Predictions start with a metadata line and give an energy or an explicit unsupported reason for every ID in order. A missing row invalidates the file. The runner guide gives units and adapter details.

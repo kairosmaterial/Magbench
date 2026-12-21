@@ -14,7 +14,13 @@ Describe how the checkpoint was trained, its source and licence, the moment conv
 
 ## MagBench-PES
 
-The data files are not yet public. See the [runner guide](https://github.com/kairosmaterial/Magbench/blob/main/preview240/RUNNER.md#magbench-pes) for the `python -m pes predict` and `python -m pes score` commands. Provide the three prediction files separately for review. Use the full-set scores and include the common MagPT subset results.
+All three MagBench-PES sets are available in [kairosmaterial/Magbench on Hugging Face](https://huggingface.co/datasets/kairosmaterial/Magbench/tree/97b0a734c8a2c502cb11eab9b1c06c2c52faf49b/pes). Download the inputs, targets and manifest from the repository root.
+
+```bash
+hf download kairosmaterial/Magbench --repo-type dataset --revision 97b0a734c8a2c502cb11eab9b1c06c2c52faf49b --include "pes/*" --local-dir data
+```
+
+See the [runner guide](https://github.com/kairosmaterial/Magbench/blob/main/preview240/RUNNER.md#magbench-pes) for the `python -m pes predict` and `python -m pes score` commands. Provide the three prediction files separately for review. Use the full-set scores and include the common MagPT subset results.
 
 In [the PES results](https://github.com/kairosmaterial/Magbench/blob/main/preview240/pes.json), include the model key in each set's results. Report order accuracy as a percentage and energy-difference MAE in meV/atom. MagPT has a separate coverage rule and no full-set MAE.
 

@@ -20,6 +20,8 @@ With those files, run `python replay.py --results /path/to/results` from `previe
 
 Use the prepared inputs, hull_inputs and targets directories. Run these commands from preview240 after preparation.
 
+The bundled Tasks runtime supports checkpoints with the exact tensor names, shapes and data types of its direct-exchange or LoRA architecture. It lacks the magnetic density readout used by the Prophet-Spin entry. That checkpoint and its matching runtime are not public.
+
 Install the runner in a Linux CUDA environment. The reference run used Python 3.11.15, PyTorch 2.5.1+cu121, e3nn 0.5.8, torch-scatter 2.1.2+pt25cu121, OpenEquivariance 0.5.4, ASE 3.28.0, and Phonopy 4.1.0. The runtime also needs Ninja and a CUDA development toolchain for first-use kernel compilation. Set `CUDA_HOME` to the toolkit location. For the reference PyTorch 2.5 and OpenEquivariance 0.5.4 combination, run `python benchmark_runner/operations/patch_oeq_fp32_portable.py` once in the dedicated evaluation environment.
 
 ```bash
@@ -62,15 +64,29 @@ A missing required parameter makes that material's entire corresponding dimensio
 
 ## MagBench-PES
 
-The data files are not yet public. The commands below assume a local copy under `pes-data/`. Run them from the repository root with Python 3.11 or later. Scoring requires only NumPy. Prediction also requires ASE and the model dependencies.
+All three MagBench-PES sets are available in [kairosmaterial/Magbench on Hugging Face](https://huggingface.co/datasets/kairosmaterial/Magbench/tree/97b0a734c8a2c502cb11eab9b1c06c2c52faf49b/pes). Download the inputs, targets and manifest from the repository root.
+
+```bash
+hf download kairosmaterial/Magbench --repo-type dataset --revision 97b0a734c8a2c502cb11eab9b1c06c2c52faf49b --include "pes/*" --local-dir data
+```
+
+Use Python 3.11 or later. Scoring requires only NumPy. Prediction also requires ASE and the model dependencies.
+
+The Prophet-Spin checkpoint and its matching runtime are not public. For now, run prediction with your own checkpoint and adapter. Replace `my_model:factory` with the Python module and factory for your adapter.
+
+```bash
+python -m pes predict --adapter my_model:factory --data data/pes \
+  --checkpoint checkpoint.pt --output predictions
+python -m pes score --data data/pes --predictions predictions
+```
 
 For Prophet-Spin, put the matching model runtime on the Python path ahead of any Tasks vendor directory. The checkpoint requires the magnetic density readout and strict weight loading. Supply the energy checkpoint alone. The model receives signed final DFT moments at fixed geometry. There is no moment prediction or relaxation.
 
 ```bash
 export PYTHONPATH="/path/to/model-runtime${PYTHONPATH:+:$PYTHONPATH}"
-python -m pes predict --data pes-data --checkpoint checkpoint.pt \
+python -m pes predict --data data/pes --checkpoint checkpoint.pt \
   --output predictions --device cuda --batch-size 32 --efs
-python -m pes score --data pes-data --predictions predictions
+python -m pes score --data data/pes --predictions predictions
 ```
 
 Both commands default to all three sets. Add `--set core`, `--set independent` or `--set third` to select one. Omit `--efs` for energy alone. Add `--resume` to repeat a prediction command after interruption. The runner checks the metadata and reuses complete rows in input order. Use a separate output directory for each model and axis.
