@@ -93,9 +93,26 @@ class Integration(unittest.TestCase):
    path=Path(root)/'hull_energies.json'
    write(path,energies)
    r=scoring.evaluate(T,pred,root)
-   self.assertEqual([r['dimensions'][k]['materials'] for k in ['ground_state','hull','phonons','J','magnetovolume']],[240,191,111,172,133])
+   self.assertEqual([r['dimensions'][k]['materials'] for k in ['ground_state','hull','phonons','J','magnetovolume']],[240,190,111,168,131])
+   cfg=read(T/'scoring.json')
+   manifest=read(D/'inputs'/'manifest.json')
+   self.assertEqual(manifest['version'],r['protocol_version'])
+   self.assertEqual(manifest['cohorts'],cfg['cohorts'])
+   self.assertEqual(set(cfg['cohorts']['hull']),set(h)-{'080'})
+   self.assertTrue(set(cfg['cohorts']['magnetovolume']) <= set(cfg['cohorts']['J']))
+   rows={row['id']:row for row in r['materials']}
+   for key in ('033','080','108','208'):
+    self.assertTrue(rows[key]['ground_state_pass'])
+    scores=rows[key]['scores']
+    self.assertIsNone(scores['J'])
+    self.assertIsNone(scores['magnetovolume'])
+    self.assertEqual(scores['hull'] is None,key=='080')
+    self.assertEqual(scores['phonons'] is not None,key=='108')
+   with self.assertRaisesRegex(ValueError,'No scored targets'):
+    scoring.evaluate(T,pred,root,hull_system='Co-F-K')
+   self.assertEqual(r['ground_state_breakdown']['original']['hits'],191)
    self.assertAlmostEqual(r['dimensions']['hull']['mean_material_score'],1)
-   assert max(x['details']['hull']['absolute_error_meV_atom'] for x in r['materials'] if x['id'] in h)<1e-7
+   assert max(x['details']['hull']['absolute_error_meV_atom'] for x in r['materials'] if x['id'] in cfg['cohorts']['hull'])<1e-7
    for k in set(gs)-set(h):
     n=len(gs[k]['reference_magmoms_muB'])
     pred[k]={'converged_candidates':[dict(energy_eV=0.,seed_index=0,magmoms_muB=[1,-1]+[0.]*(n-2)),dict(energy_eV=n*.001,seed_index=1,magmoms_muB=[.05]*n)]}

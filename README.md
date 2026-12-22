@@ -4,14 +4,14 @@
 
 ## MagBench-Tasks
 
-Protocol 0.3.0-preview.1 covers 191 magnetic materials and 49 non-magnetic controls. Each task contributes 20% of the total. The table shows task means and ground-state pass counts.
+Protocol 0.3.0-preview.2 covers 191 magnetic materials and 49 non-magnetic controls. Each task contributes 20% of the total. The table shows task means and ground-state pass counts.
 
-| Model | Total | Ground state (240) | Phase stability (191) | Phonons (111) | Exchange (172) | Magnetovolume (133) | Magnetic / 191 | Controls / 49 |
+| Model | Total | Ground state (240) | Phase stability (190) | Phonons (111) | Exchange (168) | Magnetovolume (131) | Magnetic / 191 | Controls / 49 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| [Prophet-Spin](preview240/entries/prophet-spin/card.json) | 0.598 | 0.788 | 0.641 | 0.770 | 0.425 | 0.367 | 160 | 29 |
-| [mMACE (public)](preview240/entries/mmace-public/card.json) | 0.335 | 0.592 | 0.239 | 0.388 | 0.244 | 0.214 | 118 | 24 |
-| [mMACE (fine-tuned)](preview240/entries/mmace-fine-tuned/card.json) | 0.321 | 0.550 | 0.207 | 0.369 | 0.220 | 0.258 | 113 | 19 |
-| [MagPT](preview240/entries/magpt/card.json) | 0.084 | 0.146 | 0.064 | 0.137 | 0.036 | 0.038 | 22 | 13 |
+| [Prophet-Spin](preview240/entries/prophet-spin/card.json) | 0.600 | 0.788 | 0.644 | 0.770 | 0.430 | 0.369 | 160 | 29 |
+| [mMACE (public)](preview240/entries/mmace-public/card.json) | 0.335 | 0.592 | 0.240 | 0.388 | 0.244 | 0.212 | 118 | 24 |
+| [mMACE (fine-tuned)](preview240/entries/mmace-fine-tuned/card.json) | 0.321 | 0.550 | 0.208 | 0.369 | 0.221 | 0.256 | 113 | 19 |
+| [MagPT](preview240/entries/magpt/card.json) | 0.084 | 0.146 | 0.064 | 0.137 | 0.035 | 0.037 | 22 | 13 |
 
 MagPT supports 47 of 240 materials and 457 of 2,644 core pairs, 83 of 4,653 independent pairs and 603 of 5,497 pairs in the third set, with all other materials and pairs scoring zero.
 

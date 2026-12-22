@@ -1,5 +1,5 @@
 {
-  "total_score": 0.08421591380648077,
+  "total_score": 0.08377017066412952,
   "maximum_score": 1.0,
   "dimensions": {
     "ground_state": {
@@ -9,12 +9,12 @@
       "weighted_score": 0.02916666666666667
     },
     "hull": {
-      "materials": 191,
-      "mean_material_score": 0.06379990213394665,
+      "materials": 190,
+      "mean_material_score": 0.06413569109254637,
       "weight": 0.2,
-      "weighted_score": 0.01275998042678933,
-      "sign_weighted_score": 0.00942408376963351,
-      "accuracy_weighted_score": 0.0033358966571558225
+      "weighted_score": 0.012827138218509275,
+      "sign_weighted_score": 0.009473684210526315,
+      "accuracy_weighted_score": 0.0033534540079829577
     },
     "phonons": {
       "materials": 111,
@@ -25,20 +25,20 @@
       "spectrum_weighted_score": 0.012956864157515569
     },
     "J": {
-      "materials": 172,
-      "mean_material_score": 0.03619652655401149,
+      "materials": 168,
+      "mean_material_score": 0.035335942993392565,
       "weight": 0.2,
-      "weighted_score": 0.0072393053108022985,
-      "sign_weighted_score": 0.00671511627906977,
-      "accuracy_weighted_score": 0.000524189031732531
+      "weighted_score": 0.007067188598678513,
+      "sign_weighted_score": 0.00654761904761905,
+      "accuracy_weighted_score": 0.0005195695510594643
     },
     "magnetovolume": {
-      "materials": 133,
-      "mean_material_score": 0.03839341415146244,
+      "materials": 131,
+      "mean_material_score": 0.0366894930417254,
       "weight": 0.2,
-      "weighted_score": 0.0076786828302924885,
-      "sign_weighted_score": 0.007393483709273183,
-      "accuracy_weighted_score": 0.00028519912101930426
+      "weighted_score": 0.00733789860834508,
+      "sign_weighted_score": 0.007048346055979643,
+      "accuracy_weighted_score": 0.00028955255236543496
     }
   },
   "materials": [
@@ -133,7 +133,7 @@
         "J": 0.30802589078569587,
         "magnetovolume": 0.32210024206500143
       },
-      "weighted_contribution_to_total": 0.003913880193465686,
+      "weighted_contribution_to_total": 0.00393255908004566,
       "details": {
         "ground_state": {
           "seed_index": 1,
@@ -197,7 +197,7 @@
         "J": 0.24860113948304935,
         "magnetovolume": 0.543690816726246
       },
-      "weighted_contribution_to_total": 0.002633541309431186,
+      "weighted_contribution_to_total": 0.0026565563930371905,
       "details": {
         "ground_state": {
           "seed_index": 1,
@@ -269,7 +269,7 @@
         "J": 0.3123260765191723,
         "magnetovolume": 0.3194035225552752
       },
-      "weighted_contribution_to_total": 0.0042226190426542,
+      "weighted_contribution_to_total": 0.004242911419408718,
       "details": {
         "ground_state": {
           "seed_index": 1,
@@ -444,7 +444,7 @@
         "J": 0.28930779221190267,
         "magnetovolume": 0.10943483295716204
       },
-      "weighted_contribution_to_total": 0.00220551057627703,
+      "weighted_contribution_to_total": 0.0022206179387906223,
       "details": {
         "ground_state": {
           "seed_index": 1,
@@ -531,7 +531,7 @@
         "J": 0.3634390188596684,
         "magnetovolume": 0.2000000136439352
       },
-      "weighted_contribution_to_total": 0.0020803741334801274,
+      "weighted_contribution_to_total": 0.002097783992777804,
       "details": {
         "ground_state": {
           "seed_index": 1,
@@ -587,7 +587,7 @@
         "J": 0.25896275023777965,
         "magnetovolume": 0.3101389319342022
       },
-      "weighted_contribution_to_total": 0.00335263227798604,
+      "weighted_contribution_to_total": 0.003366963976439334,
       "details": {
         "ground_state": {
           "seed_index": 1,
@@ -758,7 +758,7 @@
         "ground_state": 0.0,
         "hull": 0.0,
         "phonons": null,
-        "J": 0.0,
+        "J": null,
         "magnetovolume": null
       },
       "weighted_contribution_to_total": 0.0,
@@ -1017,7 +1017,7 @@
         "J": 0.23711785506059724,
         "magnetovolume": 0.3000091244282166
       },
-      "weighted_contribution_to_total": 0.0020837535193680375,
+      "weighted_contribution_to_total": 0.002099961481193862,
       "details": {
         "ground_state": {
           "seed_index": 1,
@@ -1105,7 +1105,7 @@
         "J": 0.3546136531785084,
         "magnetovolume": 0.1670995660891486
       },
-      "weighted_contribution_to_total": 0.003914109778905371,
+      "weighted_contribution_to_total": 0.00393119473457578,
       "details": {
         "ground_state": {
           "seed_index": 5,
@@ -1504,7 +1504,7 @@
         "J": 0.4746182696544625,
         "magnetovolume": 0.3106967576743756
       },
-      "weighted_contribution_to_total": 0.004474371677323085,
+      "weighted_contribution_to_total": 0.004499370844303971,
       "details": {
         "ground_state": {
           "seed_index": 5,
@@ -1578,9 +1578,9 @@
       "ground_state_pass": false,
       "scores": {
         "ground_state": 0.0,
-        "hull": 0.0,
+        "hull": null,
         "phonons": null,
-        "J": 0.0,
+        "J": null,
         "magnetovolume": null
       },
       "weighted_contribution_to_total": 0.0,
@@ -1647,7 +1647,7 @@
         "J": 0.3566021707292953,
         "magnetovolume": 0.10937512166631863
       },
-      "weighted_contribution_to_total": 0.0038775425765520087,
+      "weighted_contribution_to_total": 0.0038938774316106223,
       "details": {
         "ground_state": {
           "seed_index": 1,
@@ -1742,7 +1742,7 @@
         "J": 0.35817023765422334,
         "magnetovolume": 0.20970387991100425
       },
-      "weighted_contribution_to_total": 0.004303782954610772,
+      "weighted_contribution_to_total": 0.00432386011696665,
       "details": {
         "ground_state": {
           "seed_index": 1,
@@ -2042,10 +2042,10 @@
         "ground_state": 1.0,
         "hull": 0.0005043101964596263,
         "phonons": 0.0,
-        "J": 0.28936414440002667,
-        "magnetovolume": 0.3000004936784774
+        "J": null,
+        "magnetovolume": null
       },
-      "weighted_contribution_to_total": 0.0016214599041088702,
+      "weighted_contribution_to_total": 0.000833864186171712,
       "details": {
         "ground_state": {
           "seed_index": 1,
@@ -2069,24 +2069,6 @@
           "sign_match": false,
           "sign_contribution": 0.0,
           "accuracy_contribution": 0.0005043101964596263
-        },
-        "J": {
-          "normalized_RMS": 5.12138412844626,
-          "sign_matches": 2,
-          "parameters": 5,
-          "sign_parameters": 5,
-          "weighted_sign_accuracy": 0.55,
-          "sign_contribution": 0.275,
-          "accuracy_contribution": 0.014364144400026643
-        },
-        "magnetovolume": {
-          "normalized_RMS": 19.949924913945065,
-          "sign_matches": 3,
-          "parameters": 5,
-          "sign_parameters": 5,
-          "weighted_sign_accuracy": 0.6,
-          "sign_contribution": 0.3,
-          "accuracy_contribution": 4.936784774389346e-07
         },
         "phonons": {
           "stable": false,
@@ -2172,7 +2154,7 @@
         "J": 0.32542188309497183,
         "magnetovolume": 0.3206692585114482
       },
-      "weighted_contribution_to_total": 0.0040285312236767795,
+      "weighted_contribution_to_total": 0.004047996374187018,
       "details": {
         "ground_state": {
           "seed_index": 0,
@@ -2379,7 +2361,7 @@
         "J": 0.33033126336213053,
         "magnetovolume": 0.26329843995368674
       },
-      "weighted_contribution_to_total": 0.0039548861070093835,
+      "weighted_contribution_to_total": 0.003973541667112724,
       "details": {
         "ground_state": {
           "seed_index": 1,
@@ -2458,7 +2440,7 @@
         "J": 0.34119121552461623,
         "magnetovolume": 0.31118746150181764
       },
-      "weighted_contribution_to_total": 0.004143710934996492,
+      "weighted_contribution_to_total": 0.004164558065185706,
       "details": {
         "ground_state": {
           "seed_index": 1,
@@ -2729,7 +2711,7 @@
         "J": 0.3068377034106813,
         "magnetovolume": 0.3001485568999971
       },
-      "weighted_contribution_to_total": 0.003948978099956184,
+      "weighted_contribution_to_total": 0.00396720550611733,
       "details": {
         "ground_state": {
           "seed_index": 5,
@@ -2872,7 +2854,7 @@
         "J": null,
         "magnetovolume": null
       },
-      "weighted_contribution_to_total": 0.0031607689697280344,
+      "weighted_contribution_to_total": 0.003164410847822046,
       "details": {
         "ground_state": {
           "seed_index": 0,
@@ -3092,7 +3074,7 @@
         "J": 0.3094110168770767,
         "magnetovolume": 0.20798514718628294
       },
-      "weighted_contribution_to_total": 0.0015060579259486488,
+      "weighted_contribution_to_total": 0.0015194000506708152,
       "details": {
         "ground_state": {
           "seed_index": 1,
@@ -3371,7 +3353,7 @@
         "J": 0.4364454005293297,
         "magnetovolume": 0.5013819147619082
       },
-      "weighted_contribution_to_total": 0.004429269105219697,
+      "weighted_contribution_to_total": 0.004455990110632014,
       "details": {
         "ground_state": {
           "seed_index": 5,
@@ -3734,8 +3716,8 @@
         "ground_state": 0.0,
         "hull": 0.0,
         "phonons": null,
-        "J": 0.0,
-        "magnetovolume": 0.0
+        "J": null,
+        "magnetovolume": null
       },
       "weighted_contribution_to_total": 0.0,
       "details": {
@@ -3881,7 +3863,7 @@
         "J": 0.32501508571678894,
         "magnetovolume": null
       },
-      "weighted_contribution_to_total": 0.0029947368332633242,
+      "weighted_contribution_to_total": 0.0030039814456858083,
       "details": {
         "ground_state": {
           "seed_index": 0,
@@ -3934,7 +3916,7 @@
         "J": null,
         "magnetovolume": null
       },
-      "weighted_contribution_to_total": 0.003441678770090402,
+      "weighted_contribution_to_total": 0.0034462058195563125,
       "details": {
         "ground_state": {
           "seed_index": 0,
@@ -3978,7 +3960,7 @@
         "J": null,
         "magnetovolume": null
       },
-      "weighted_contribution_to_total": 0.0030903845590960735,
+      "weighted_contribution_to_total": 0.003094025848504483,
       "details": {
         "ground_state": {
           "seed_index": 0,
@@ -4909,5 +4891,5 @@
     "target": "selected_stage_one",
     "reference": "original_relaxation"
   },
-  "protocol_version": "0.3.0-preview.1"
+  "protocol_version": "0.3.0-preview.2"
 }

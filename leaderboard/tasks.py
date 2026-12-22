@@ -9,12 +9,12 @@ from pathlib import Path
 
 TASKS = {
     'ground_state': ('Magnetic ground state', 240),
-    'hull': ('Magnetic phase stability', 191),
+    'hull': ('Magnetic phase stability', 190),
     'phonons': ('Phonon spectrum', 111),
-    'J': ('Magnetic exchange', 172),
-    'magnetovolume': ('Magnetovolume coupling', 133),
+    'J': ('Magnetic exchange', 168),
+    'magnetovolume': ('Magnetovolume coupling', 131),
 }
-VERSION = '0.3.0-preview.1'
+VERSION = '0.3.0-preview.2'
 
 
 def read(path):
@@ -209,7 +209,7 @@ def comparisons(models, sets):
         means, total = subset_scores(scores, supported)
         rows.append([escape(card['name']), display(total), *(display(means[k]) for k in TASKS)])
     headers = ['Model', 'Total', 'Ground state (47)', 'Phase stability (31)', 'Phonons (24)',
-               'Exchange (25)', 'Magnetovolume (19)']
+               'Exchange (24)', 'Magnetovolume (18)']
     body = '<h2>MagBench-Tasks on supported materials</h2>'
     body += '<p>All four models are scored on the same 31 magnetic materials and 16 controls. Each task uses the count in its heading.</p>'
     body += table(headers, rows, 'subset-tasks')

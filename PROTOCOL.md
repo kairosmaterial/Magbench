@@ -2,15 +2,17 @@
 
 ## MagBench-Tasks
 
-Protocol 0.3.0-preview.1 uses 191 magnetic materials with experimentally established collinear structures and 49 controls reported as non-magnetic in bulk measurements. Each task score averages the material scores over its fixed cohort. The total is the arithmetic mean of the five task scores.
+Protocol 0.3.0-preview.2 uses 191 magnetic materials with experimentally established collinear structures and 49 controls reported as non-magnetic in bulk measurements. Each task score averages the material scores over its fixed cohort. The total is the arithmetic mean of the five task scores.
 
 | Task | Materials | Weight |
 |---|---:|---:|
 | Magnetic ground state | 240 | 20% |
-| Magnetic phase stability | 191 | 20% |
+| Magnetic phase stability | 190 | 20% |
 | Phonon spectrum | 111 | 20% |
-| Magnetic exchange | 172 | 20% |
-| Magnetovolume coupling | 133 | 20% |
+| Magnetic exchange | 168 | 20% |
+| Magnetovolume coupling | 131 | 20% |
+
+Preview.2 excludes KCoF₃ (080) from phase stability, CoO (033), KCoF₃ (080), Mn₂Au (108) and Nb₂Co₄O₉ (208) from exchange, and Mn₂Au and Nb₂Co₄O₉ from magnetovolume coupling. These entries remain in the ground-state task. Excluded scores are null and do not enter the task mean.
 
 ## Inputs and selection
 

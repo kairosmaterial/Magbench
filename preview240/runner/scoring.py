@@ -155,10 +155,17 @@ def evaluate(reference,predictions,prediction_root,*,ground_only=False,already_c
         else:
             from self_hull import ModelHull
         engine = ModelHull(reference, prediction_root, cfg['hull'], already_corrected, hull_system, partial)
-        if set(engine.mapping) != cohort_sets['hull'] or set(hull) != cohort_sets['hull']:
+        # Retain the original references and frozen competitor pool for replay.
+        active = cohort_sets['hull']
+        excluded = set(cfg['hull'].get('excluded_targets', []))
+        if (excluded & active or set(engine.mapping) != active | excluded
+                or set(hull) != active | excluded):
             raise ValueError('Inconsistent hull membership')
         if hull_system is not None:
-            materials = [r for r in materials if engine.mapping.get(r['id']) == hull_system]
+            materials = [r for r in materials if r['id'] in active
+                         and engine.mapping[r['id']] == hull_system]
+            if not materials:
+                raise ValueError(f'No scored targets for {hull_system}')
     canonical={}
     for key,value in predictions.items():
         k=f'{int(key):03d}'
