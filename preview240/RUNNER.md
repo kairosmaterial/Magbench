@@ -5,10 +5,10 @@ Each task contributes 20% of the total. The 49 non-magnetic controls enter only 
 | Task | Materials |
 |---|---:|
 | Ground state | 240 |
-| Phase stability | 191 |
+| Phase stability | 190 |
 | Phonons | 111 |
-| Exchange | 172 |
-| Magnetovolume coupling | 133 |
+| Exchange | 168 |
+| Magnetovolume coupling | 131 |
 
 ## Score replay
 

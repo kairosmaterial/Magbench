@@ -8,7 +8,7 @@ from leaderboard.tasks import entries, validate, home, pes_page
 def test_current_records():
     models, sets = entries(ROOT)
     assert list(models) == ['prophet-spin', 'mmace-public', 'mmace-fine-tuned', 'magpt']
-    for (_, scores), target in zip(models.values(), [(.598,160,29),(.335,118,24),(.321,113,19),(.084,22,13)]):
+    for (_, scores), target in zip(models.values(), [(.600,160,29),(.335,118,24),(.321,113,19),(.084,22,13)]):
         groups = scores['ground_state_breakdown']
         assert (round(scores['total_score'], 3), groups['original']['hits'],
                 groups['nonmagnetic']['hits']) == target
@@ -80,15 +80,15 @@ def test_magpt_denominators():
     ids = set(coverage['materials'])
     assert len(ids) == 47
     expected = {
-        'prophet-spin': .631880246365144,
-        'mmace-public': .29947439885599336,
-        'mmace-fine-tuned': .2852145099317032,
-        'magpt': .45770347787820487,
+        'prophet-spin': .6301387859155628,
+        'mmace-public': .2990488153279006,
+        'mmace-fine-tuned': .28322679511816884,
+        'magpt': .4570201931459875,
     }
     for key, (_, result) in models.items():
         means, total = subset_scores(result, ids)
         assert total == pytest.approx(expected[key], abs=1e-12)
-        for task, count in zip(TASKS, (47, 31, 24, 25, 19)):
+        for task, count in zip(TASKS, (47, 31, 24, 24, 18)):
             values = [r['scores'][task] for r in result['materials']
                       if r['id'] in ids and r['scores'][task] is not None]
             assert len(values) == count

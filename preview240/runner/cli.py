@@ -43,7 +43,7 @@ def main():
  if head_path is not None and not head_path.exists():
   if a.moment_head:raise FileNotFoundError(head_path)
   head_path=None
- fingerprint=dict(moment_head_sha256=digest(head_path) if head_path else None,checkpoint_sha256=digest(a.checkpoint),input_sha256=input_hash.hexdigest(),settings=cfg,runner_version='0.3.0-preview.1',exchange_method=a.exchange_method)
+ fingerprint=dict(moment_head_sha256=digest(head_path) if head_path else None,checkpoint_sha256=digest(a.checkpoint),input_sha256=input_hash.hexdigest(),settings=cfg,runner_version='0.3.0-preview.2',exchange_method=a.exchange_method)
  if a.head_decides_ground:
   if head_path is None:p.error('--head-decides-ground requires a moment head')
   fingerprint['head_decides_ground']=True

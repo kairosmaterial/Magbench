@@ -1,5 +1,5 @@
 {
-  "protocol_version": "0.3.0-preview.1",
+  "protocol_version": "0.3.0-preview.2",
   "weights": {
     "ground_state": 0.2,
     "hull": 0.2,
@@ -322,7 +322,6 @@
       "077",
       "078",
       "079",
-      "080",
       "081",
       "082",
       "083",
@@ -581,7 +580,6 @@
       "030",
       "031",
       "032",
-      "033",
       "034",
       "036",
       "037",
@@ -621,7 +619,6 @@
       "077",
       "078",
       "079",
-      "080",
       "081",
       "082",
       "083",
@@ -644,7 +641,6 @@
       "104",
       "105",
       "107",
-      "108",
       "109",
       "112",
       "115",
@@ -719,7 +715,6 @@
       "204",
       "206",
       "207",
-      "208",
       "210",
       "211",
       "214",
@@ -794,7 +789,6 @@
       "103",
       "104",
       "105",
-      "108",
       "116",
       "120",
       "122",
@@ -855,7 +849,6 @@
       "204",
       "206",
       "207",
-      "208",
       "210",
       "211",
       "214",
@@ -903,7 +896,10 @@
       "excluded_no_moments.json": "aedaed76120a333bc6d53314c62f8064dada5017cb59ec0ea0c753df9bd095c7"
     },
     "submission": "hull_energies.json next to predictions.json, mapping entry_id to finite total eV/cell",
-    "correction": "MP2020 on target and pool unless --already-corrected"
+    "correction": "MP2020 on target and pool unless --already-corrected",
+    "excluded_targets": [
+      "080"
+    ]
   },
   "phonons": {
     "stability_threshold_THz": -0.1,

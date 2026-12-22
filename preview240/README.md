@@ -1,16 +1,16 @@
 # MagBench 240 preview
 
-Protocol 0.3.0-preview.1 weights each task at 20%. Use a separate environment and run directory. Four [entries](entries/) include cards, scores and file hashes. Their predictions are awaiting public release. See [score replay](RUNNER.md#score-replay) for the external file layout.
+Protocol 0.3.0-preview.2 weights each task at 20%. Use a separate environment and run directory. Four [entries](entries/) include cards, scores and file hashes. Their predictions are awaiting public release. See [score replay](RUNNER.md#score-replay) for the external file layout.
 
 MagPT covers 47 materials. The replay checks the complete set of 513 competitors for its covered systems and assigns zero to excluded materials on each applicable task. The other entries use the entire pool.
 
 | Task | Materials | Evaluation |
 |---|---:|---|
 | Ground state | 240 | 191 magnetic materials plus 49 nonmagnetic controls |
-| Model hull | 191 | Selected ground-state energy against 9,424 fixed competitors |
+| Model hull | 190 | Selected ground-state energy against 9,424 fixed competitors |
 | Phonons | 111 | Selected model configuration and matching seed |
-| Exchange J | 172 | Signed DFT moments and DFT geometry |
-| Volume dependence of J | 133 | Same DFT branch and volume designs |
+| Exchange J | 168 | Signed DFT moments and DFT geometry |
+| Volume dependence of J | 131 | Same DFT branch and volume designs |
 
 ## Reproduce the checks
 
