@@ -1,6 +1,6 @@
 # MagBench 240 preview
 
-Protocol 0.3.0-preview.2 weights each task at 20%. Use a separate environment and run directory. Four [entries](entries/) include cards, scores and file hashes. Their predictions are awaiting public release. See [score replay](RUNNER.md#score-replay) for the external file layout.
+Protocol 0.3.0-preview.2 weights each task at 20%. Use a separate environment and run directory. Three [MagBench-Tasks entries](entries/) include cards, scores and file hashes. Their predictions are awaiting public release. See [score replay](RUNNER.md#score-replay) for the external file layout.
 
 MagPT covers 47 materials. The replay checks the complete set of 513 competitors for its covered systems and assigns zero to excluded materials on each applicable task. The other entries use the entire pool.
 

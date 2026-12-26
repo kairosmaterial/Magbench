@@ -12,7 +12,7 @@ Each task contributes 20% of the total. The 49 non-magnetic controls enter only 
 
 ## Score replay
 
-The listed entries have scores and checksums in `entries/`. Their predictions are awaiting public release. Replay requires those external files and the prepared targets. Under a local `results/` directory, each entry uses its card directory name and contains the external files listed in its `sha256.json`. MagPT supplies the 513 competitors required for its covered systems. The remaining entries supply all 9,424.
+The MagBench-Tasks entries have scores and checksums in `entries/`. Their predictions are awaiting public release. Replay requires those external files and the prepared targets. Under a local `results/` directory, each entry uses its card directory name and contains the external files listed in its `sha256.json`. MagPT supplies the 513 competitors required for its covered systems. The remaining entries supply all 9,424.
 
 With those files, run `python replay.py --results /path/to/results` from `preview240/`, or set `MAGBENCH_240_RESULTS` to that directory. Missing predictions cause a skip message for the entry. A size, checksum or score mismatch fails the replay.
 

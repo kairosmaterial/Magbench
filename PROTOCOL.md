@@ -24,7 +24,7 @@ Fix the first magnetic sign to +1 to remove global-reversal duplicates. For up t
 
 The default seed amplitude is 3 μB. Inactive sites remain zero. With a moment predictor, use its amplitudes while preserving the candidate signs. Without one, optimize the moments at fixed geometry under the sign bounds using the delivered projected Adam procedure. Its defaults are 500 steps, learning rate 0.04, projected-gradient tolerance 0.001 eV/μB, beta1=0.9, beta2=0.999, epsilon=1e-8, and moment bound ±8 μB. Positive/negative seed signs constrain moments to [0,8]/[-8,0]. Zero signs fix them to zero. Return the lowest-energy visited moments if the step cap is reached. Evaluate screening energies at the resulting moments.
 
-Prophet-Spin uses the moment head at each geometry. Screening uses signed 5 μB seeds with the element lookup and keeps the predicted magnitudes without a floor. Relaxation keeps the seeds fixed while the head predicts the moments again at each geometry. Both mMACE entries and MagPT minimise energy with respect to moments.
+Prophet-Spin uses the moment head at each geometry. Screening uses signed 5 μB seeds with the element lookup and keeps the predicted magnitudes without a floor. Relaxation keeps the seeds fixed while the head predicts the moments again at each geometry. Public mMACE and MagPT minimise energy with respect to moments.
 
 Sort by energy, breaking ties by seed index, and take the first three states. A magnetic material fails before joint relaxation if none has reference-equivalent signs under a recorded crystal symmetry permutation or global reversal. This precheck tests signs only. The permutations are precomputed with spglib at 0.01 Å symmetry tolerance.
 
@@ -83,7 +83,7 @@ E = E0 + sum_unique_physical_bonds J_k * s_i * s_j,   s_i = ±1.
 
 Each periodic physical bond is counted once. Positive J favors antiferromagnetism. Bond entries are `[atom_i,atom_j,integer_shift_of_j,parameter_index]` with zero-based indices. Parameter arrays follow the supplied `parameter_index` order. J already includes the moment magnitude product.
 
-The runner supports energy mapping and an equivalent exchange readout. Prophet-Spin uses a bilinear readout. Both mMACE entries and MagPT use energy mapping. The default requests `exchange-head`. Unsupported readout falls back to energy mapping. Each prediction records the route actually used.
+The runner supports energy mapping and an equivalent exchange readout. Prophet-Spin uses a bilinear readout. Public mMACE and MagPT use energy mapping. The default requests `exchange-head`. Unsupported readout falls back to energy mapping. Each prediction records the route actually used.
 
 For energy mapping, map fixed DFT moment magnitudes from the starting cell to each unchanged design geometry, then multiply by each prescribed state sign. The lattice transform must be integer within 0.003 and the same-species sites must match within 0.25 Å after periodic wrapping. A signed design site with magnitude below 0.001 μB fails. Evaluate every prescribed state at fixed moments. Build the matrix from one offset column per `offset_cells` entry and the supplied state features, dividing features and total energy by that state's atom count. Scale columns by their norm with a floor of 1e-12. Require full matrix rank at tolerance 1e-9. Solve least squares with `rcond=1e-10`, undo the column scaling, discard offset coefficients, and multiply energy coefficients by 1000 for meV.
 

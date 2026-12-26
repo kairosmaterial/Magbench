@@ -4,6 +4,8 @@ Use a separate directory under `preview240/entries/<key>/` for each evaluated ch
 
 ## Entry files
 
+For MagBench-PES only, set `pes_only` to `true` in `card.json` and include the results in `preview240/pes.json`. Omit the task methods, `head_decides_ground`, `scores.json` and `sha256.json`. The full format below applies to MagBench-Tasks.
+
 | File | Contents |
 |---|---|
 | `card.json` | Model name, training data, weights, moment and exchange methods, and release status |

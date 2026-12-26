@@ -2,13 +2,17 @@ import copy
 import numpy as np
 import pytest
 from leaderboard.site import ROOT
-from leaderboard.tasks import entries, validate, home, pes_page
+from leaderboard.tasks import entries, validate, home, pes_page, task_entries
 
 
 def test_current_records():
     models, sets = entries(ROOT)
     assert list(models) == ['prophet-spin', 'mmace-public', 'mmace-fine-tuned', 'magpt']
-    for (_, scores), target in zip(models.values(), [(.600,160,29),(.335,118,24),(.298,100,24),(.084,22,13)]):
+    tasks = task_entries(models)
+    assert [k for k, _ in tasks] == ['prophet-spin', 'mmace-public', 'magpt']
+    assert 'mmace-fine-tuned' not in home(models)
+    assert pes_page(models, sets).count('models/mmace-fine-tuned.html') == 3
+    for (_, (_, scores)), target in zip(tasks, [(.600,160,29),(.335,118,24),(.084,22,13)]):
         groups = scores['ground_state_breakdown']
         assert (round(scores['total_score'], 3), groups['original']['hits'],
                 groups['nonmagnetic']['hits']) == target
@@ -54,6 +58,9 @@ def test_release_and_checkpoint_disclosures():
     assert 'PSDI v2.0' in pages['mmace-public']
     assert 'PSDI v1.0' in pages['mmace-fine-tuned']
     tuned = pages['mmace-fine-tuned']
+    assert 'href="../pes.html"' in tuned
+    assert '<table' not in tuned and 'MagBench-Tasks' not in tuned
+    assert 'Ground-state' not in tuned and 'Exchange' not in tuned
     assert 'PSDI v2.0' not in tuned
     assert '402,753 updates (13 epochs)' in tuned
 
@@ -84,10 +91,9 @@ def test_magpt_denominators():
     expected = {
         'prophet-spin': .6301387859155628,
         'mmace-public': .2990488153279006,
-        'mmace-fine-tuned': 0.34277063930573737,
         'magpt': .4570201931459875,
     }
-    for key, (_, result) in models.items():
+    for key, (_, result) in task_entries(models):
         means, total = subset_scores(result, ids)
         assert total == pytest.approx(expected[key], abs=1e-12)
         for task, count in zip(TASKS, (47, 31, 24, 24, 18)):
@@ -121,7 +127,15 @@ def test_magpt_denominators():
         assert section in page
 
 
-@pytest.mark.parametrize('key', sorted(entries(ROOT)[0]))
+def test_pes_only_replay(tmp_path, capsys):
+    from preview240.replay import replay
+    folder = ROOT / 'preview240/entries/mmace-fine-tuned'
+    assert {p.name for p in folder.iterdir()} == {'card.json'}
+    replay(folder, tmp_path, tmp_path)
+    assert not capsys.readouterr().out
+
+
+@pytest.mark.parametrize('key', [k for k, _ in task_entries(entries(ROOT)[0])])
 def test_current_replay(key, monkeypatch, capsys):
     import os
     from pathlib import Path
