@@ -10,12 +10,12 @@ Protocol 0.3.0-preview.2 covers 191 magnetic materials and 49 non-magnetic contr
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | [Prophet-Spin](preview240/entries/prophet-spin/card.json) | 0.600 | 0.788 | 0.644 | 0.770 | 0.430 | 0.369 | 160 | 29 |
 | [mMACE (public)](preview240/entries/mmace-public/card.json) | 0.335 | 0.592 | 0.240 | 0.388 | 0.244 | 0.212 | 118 | 24 |
-| [mMACE (fine-tuned)](preview240/entries/mmace-fine-tuned/card.json) | 0.321 | 0.550 | 0.208 | 0.369 | 0.221 | 0.256 | 113 | 19 |
+| [mMACE (fine-tuned)](preview240/entries/mmace-fine-tuned/card.json) | 0.298 | 0.517 | 0.214 | 0.405 | 0.180 | 0.174 | 100 | 24 |
 | [MagPT](preview240/entries/magpt/card.json) | 0.084 | 0.146 | 0.064 | 0.137 | 0.035 | 0.037 | 22 | 13 |
 
 MagPT supports 47 of 240 materials and 457 of 2,644 core pairs, 83 of 4,653 independent pairs and 603 of 5,497 pairs in the third set, with all other materials and pairs scoring zero.
 
-Prophet-Spin predicts moments at each geometry with its moment head. MagPT and both mMACE entries minimise the energy with respect to the moments. The public entry uses PSDI v2.0. The benchmark authors fine-tuned PSDI v1.0 on ELEMENTA-Spin for 320,954 of 402,753 scheduled updates. The fine-tuned weights have not yet been released.
+Prophet-Spin predicts moments at each geometry with its moment head. MagPT and both mMACE entries minimise the energy with respect to the moments. The public entry uses PSDI v2.0. The benchmark authors fine-tuned PSDI v1.0 on ELEMENTA-Spin for 402,753 updates (13 epochs). The fine-tuned weights have not yet been released.
 
 The [protocol](PROTOCOL.md) describes selection and the model-specific hull with 9,424 fixed competitors. The [runner guide](preview240/RUNNER.md) documents the optional head route.
 
