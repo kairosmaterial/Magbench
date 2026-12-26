@@ -14,8 +14,8 @@
         "mae_meV_atom": 25.72
       },
       "mmace-fine-tuned": {
-        "order_percent": 74.47049924357034,
-        "mae_meV_atom": 19.401537714991235
+        "order_percent": 77.57186081694402,
+        "mae_meV_atom": 12.848428262283484
       },
       "magpt": {
         "order_percent": 14.031770045385779,
@@ -38,7 +38,7 @@
         },
         "mmace-fine-tuned": {
           "correct": 339,
-          "mae_meV_atom": 25.196951237347115
+          "mae_meV_atom": 21.596699089833066
         },
         "magpt": {
           "correct": 371,
@@ -76,8 +76,8 @@
         "mae_meV_atom": 33.21
       },
       "mmace-fine-tuned": {
-        "order_percent": 70.49215559853857,
-        "mae_meV_atom": 18.347657504530027
+        "order_percent": 67.97764882871266,
+        "mae_meV_atom": 13.177747638690212
       },
       "magpt": {
         "order_percent": 1.0315925209542232,
@@ -99,8 +99,8 @@
           "mae_meV_atom": 44.535102483987664
         },
         "mmace-fine-tuned": {
-          "correct": 22,
-          "mae_meV_atom": 66.9248653250237
+          "correct": 28,
+          "mae_meV_atom": 40.962897920443716
         },
         "magpt": {
           "correct": 48,
@@ -138,8 +138,8 @@
         "mae_meV_atom": 18.41
       },
       "mmace-fine-tuned": {
-        "order_percent": 52.155721302528654,
-        "mae_meV_atom": 21.829889204876157
+        "order_percent": 61.542659632526835,
+        "mae_meV_atom": 16.445929155603633
       },
       "magpt": {
         "order_percent": 8.622885210114609,
@@ -161,8 +161,8 @@
           "mae_meV_atom": 22.880656887117887
         },
         "mmace-fine-tuned": {
-          "correct": 336,
-          "mae_meV_atom": 25.72908503808495
+          "correct": 403,
+          "mae_meV_atom": 19.712035768841467
         },
         "magpt": {
           "correct": 474,

@@ -8,7 +8,7 @@ from leaderboard.tasks import entries, validate, home, pes_page
 def test_current_records():
     models, sets = entries(ROOT)
     assert list(models) == ['prophet-spin', 'mmace-public', 'mmace-fine-tuned', 'magpt']
-    for (_, scores), target in zip(models.values(), [(.600,160,29),(.335,118,24),(.321,113,19),(.084,22,13)]):
+    for (_, scores), target in zip(models.values(), [(.600,160,29),(.335,118,24),(.298,100,24),(.084,22,13)]):
         groups = scores['ground_state_breakdown']
         assert (round(scores['total_score'], 3), groups['original']['hits'],
                 groups['nonmagnetic']['hits']) == target
@@ -53,7 +53,9 @@ def test_release_and_checkpoint_disclosures():
     assert 'separate moment head' in pages['prophet-spin']
     assert 'PSDI v2.0' in pages['mmace-public']
     assert 'PSDI v1.0' in pages['mmace-fine-tuned']
-    assert 'PSDI v2.0' not in pages['mmace-fine-tuned']
+    tuned = pages['mmace-fine-tuned']
+    assert 'PSDI v2.0' not in tuned
+    assert '402,753 updates (13 epochs)' in tuned
 
 
 def test_external_replay(tmp_path, capsys):
@@ -82,7 +84,7 @@ def test_magpt_denominators():
     expected = {
         'prophet-spin': .6301387859155628,
         'mmace-public': .2990488153279006,
-        'mmace-fine-tuned': .28322679511816884,
+        'mmace-fine-tuned': 0.34277063930573737,
         'magpt': .4570201931459875,
     }
     for key, (_, result) in models.items():

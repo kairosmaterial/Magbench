@@ -1,7 +1,7 @@
 {
   "name": "mMACE (fine-tuned)",
-  "training": "The benchmark authors fine-tuned the PSDI v1.0 MatPES-PBE checkpoint on the Prophet-Spin training set, ELEMENTA-Spin, for 320,954 of 402,753 scheduled updates. Training used energies, forces and stresses.",
-  "weights": "Final exponential moving average. The fine-tuned weights have not yet been released.",
+  "training": "The benchmark authors fine-tuned the PSDI v1.0 MatPES-PBE checkpoint on ELEMENTA-Spin for 402,753 updates (13 epochs). They fitted elemental energy offsets to 111,762 training frames and kept them fixed. The energy, force and stress weights were 1, 10 and 5 for the first 302,065 updates and 100, 10 and 5 for the remaining 100,688. Training used random global spin rotations and no paired energy loss.",
+  "weights": "Final exponential moving average (decay 0.99) from one seed. The fine-tuned weights have not yet been released.",
   "moments": "Energy minimisation at fixed geometry, then joint relaxation of moments, positions and cell.",
   "exchange": "Energy mapping",
   "head_decides_ground": false,
@@ -13,7 +13,7 @@
   "prediction_status": "Awaiting public release",
   "base_version": "v1.0",
   "base_sha256": "bdf6b8ccad5585eefd49ef5bcc4d8fab260abc04626ec4940d49a3dea310acb6",
-  "checkpoint_sha256": "db79647e01a890c7261bc8600c523f83c4865148edc304d98b03d9900a2c9e76",
+  "checkpoint_sha256": "c57fe15acc6120198545466472bb660f541679ecd6cd91f28aa8d06b26ef5531",
   "training_sets": [
     {
       "dataset_key": "elementa-spin",
