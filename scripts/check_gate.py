@@ -64,7 +64,7 @@ def check_gate(site, password, output=None):
                     submit(password);wait('document.querySelectorAll("#task-board tbody tr").length>0')
                     no_overflow();screenshot(f'tasks-{width}.png',width)
                     expected = browser.js('document.querySelectorAll("#task-board tbody tr").length')
-                    assert expected == 4
+                    assert expected == 3
                     assert browser.js('!!localStorage.getItem("magbench-site-key")')
                     for name in ('pes', 'protocol', 'submit', 'runner', 'datasets',
                                  'models/prophet-spin', 'models/mmace-public',

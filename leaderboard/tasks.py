@@ -73,14 +73,21 @@ def entries(root):
         if not d.is_dir():
             continue
         card = read(d/'card.json')
-        for field in ('name', 'training', 'weights', 'moments', 'exchange'):
+        pes_only = card.get('pes_only') is True
+        fields = ('name', 'training', 'weights')
+        for field in fields if pes_only else fields + ('moments', 'exchange'):
             if not isinstance(card[field], str) or not card[field].strip():
                 raise ValueError(f'Missing {field} in {d.name}')
-        if not isinstance(card['head_decides_ground'], bool):
+        if not pes_only and not isinstance(card['head_decides_ground'], bool):
             raise ValueError('Specify the moment route')
         if 'citation' in card and not all(card[k].startswith('https://') for k in
                                          ('paper', 'base_checkpoint', 'base_licence')):
             raise ValueError('Missing public reference')
+        if pes_only:
+            if (d/'scores.json').exists() or (d/'sha256.json').exists():
+                raise ValueError(f'Unexpected Tasks files for {d.name}')
+            result[d.name] = card, None
+            continue
         hashes = read(d/'sha256.json')
         if set(hashes) != {'scores.json', 'phonons.jsonl', 'predictions.json', 'hull_energies.json'}:
             raise ValueError('Incomplete prediction manifest')
@@ -115,7 +122,12 @@ def entries(root):
                     raise ValueError('Invalid MagPT full-set metric')
             elif not (0 <= row['order_percent'] <= 100 and 0 <= row['mae_meV_atom'] < math.inf):
                 raise ValueError('Invalid PES metric')
-    return dict(sorted(result.items(), key=lambda pair: -pair[1][1]['total_score'])), pes
+    return {key: result[key] for key in pes[0]['results']}, pes
+
+
+def task_entries(models):
+    scored = ((key, entry) for key, entry in models.items() if entry[1] is not None)
+    return sorted(scored, key=lambda pair: -pair[1][1]['total_score'])
 
 
 def display(score):
@@ -146,7 +158,7 @@ def home(models):
     headers = ['Model', 'Total', *(f'{name} ({n})' for name, n in TASKS.values()),
                'Magnetic passes / 191', 'Control passes / 49']
     rows = []
-    for key, (card, scores) in models.items():
+    for key, (card, scores) in task_entries(models):
         dims = scores['dimensions']
         groups = scores['ground_state_breakdown']
         rows.append([link(key, card), f"{scores['total_score']:.3f}",
@@ -205,13 +217,13 @@ def subset_scores(scores, supported):
 def comparisons(models, sets):
     supported = set(models['magpt'][0]['coverage']['materials'])
     rows = []
-    for card, scores in models.values():
+    for _, (card, scores) in task_entries(models):
         means, total = subset_scores(scores, supported)
         rows.append([escape(card['name']), display(total), *(display(means[k]) for k in TASKS)])
     headers = ['Model', 'Total', 'Ground state (47)', 'Phase stability (31)', 'Phonons (24)',
                'Exchange (24)', 'Magnetovolume (18)']
     body = '<h2>MagBench-Tasks on supported materials</h2>'
-    body += '<p>All four models are scored on the same 31 magnetic materials and 16 controls. Each task uses the count in its heading.</p>'
+    body += '<p>All three models are scored on the same 31 magnetic materials and 16 controls. Each task uses the count in its heading.</p>'
     body += table(headers, rows, 'subset-tasks')
     body += '<h2>MagBench-PES on supported structures</h2>'
     body += '<p>All models use the same structures and pairs within each set. Each cell gives order accuracy (%) / energy-difference MAE (meV/atom). MagPT uses z.</p>'
@@ -233,8 +245,12 @@ def comparisons(models, sets):
 
 
 def model_page(card, scores, models=None, sets=None, datasets=None):
-    s = scores['ground_state_breakdown']
-    body = f"""<section class="current"><h1>{escape(card['name'])}</h1>
+    body = f'<section class="current"><h1>{escape(card["name"])}</h1>'
+    if scores is None:
+        body += '<p><a href="../pes.html">MagBench-PES results</a></p>'
+    else:
+        s = scores['ground_state_breakdown']
+        body += f"""
     <p>MagBench-Tasks · {VERSION} · Total {scores['total_score']:.3f}</p>
     <p>Ground-state passes · {s['original']['hits']} of 191 magnetic materials ·
     {s['nonmagnetic']['hits']} of 49 controls</p>"""
@@ -246,6 +262,8 @@ def model_page(card, scores, models=None, sets=None, datasets=None):
     for label, field in [('Training', 'training'), ('Weights', 'weights'),
                          ('Predictions', 'prediction_status'), ('Ground-state moments', 'moments'),
                          ('Exchange and volume coupling', 'exchange')]:
+        if scores is None and field in ('moments', 'exchange'):
+            continue
         value = escape(card[field])
         if field == 'training' and datasets:
             for ref in card.get('training_sets', []):
@@ -279,6 +297,8 @@ def model_page(card, scores, models=None, sets=None, datasets=None):
         body += f"""<h2>References</h2><p><a href="{escape(card['paper'])}">{escape(card['citation'])}</a></p>
         <p><a href="{escape(card['base_checkpoint'])}">Public checkpoint · Junwen Yin, PSDI {escape(card['base_version'])}</a> ·
         <a href="{escape(card['base_licence'])}">CC BY 4.0</a></p>"""
+    if scores is None:
+        return body + '</section>'
     rows = [[task, n, display(scores['dimensions'][key]['mean_material_score'])]
             for key, (task, n) in TASKS.items()]
     title = 'MagBench-Tasks on all 240 materials' if 'coverage' in card else 'Task scores'

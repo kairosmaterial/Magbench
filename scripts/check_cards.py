@@ -9,5 +9,6 @@ from leaderboard.site import ROOT
 
 if __name__ == '__main__':
     models, _ = entries(ROOT)
-    for key in models:
-        print(key + ': valid (240 materials)')
+    for key, (_, scores) in models.items():
+        scope = 'MagBench-PES only' if scores is None else '240 materials'
+        print(f'{key}: valid ({scope})')

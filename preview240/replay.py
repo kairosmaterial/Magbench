@@ -20,6 +20,8 @@ def verify(path, record):
 
 
 def replay(folder, targets, results):
+    if json.loads((folder / 'card.json').read_bytes()).get('pes_only') is True:
+        return
     manifest = json.loads((folder / 'sha256.json').read_bytes())
     verify(folder / 'scores.json', manifest['scores.json'])
     if results is None:
